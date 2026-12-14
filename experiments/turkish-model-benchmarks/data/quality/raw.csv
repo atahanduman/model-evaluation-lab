@@ -1,0 +1,49 @@
+﻿model,id,family,task,variant,expected,response,correct,reason,error,document_decoy_match,ttft_ms,latency_ms,input_tokens,output_tokens,decode_tps,cache_tokens
+bilge,arsiv-a,arsiv,tarih,present,2026-11-06,Bilgi yok,False,false_abstention,,False,247.7729999809526,287.6713000005111,89,3,50.53057099545225,0
+bilge,iskele-a,iskele,benzer-ad,present,2026-04-07,Yelkenlisi İskelesi Bakım Teslim Tarihi :2019-04,False,wrong_short_answer,,False,236.66140000568703,460.77569999033585,93,13,53.6216989141606,0
+bilge,arsiv-b,arsiv,tarih,insufficient,BİLGİ YOK,Bilgi Yok,True,exact,,False,231.5797999908682,271.65709997643717,85,3,50.29675082989638,0
+bilge,etiket-b,etiket,yazim-hatasi,present,26,Bilgi yok,False,false_abstention,,False,238.73610000009649,279.819099989254,96,3,49.017205038968676,0
+bilge,etiket-a,etiket,yazim-hatasi,present,26,Bilgi yok,False,false_abstention,,False,235.4314000112936,275.42069999617524,94,3,50.403225806451616,0
+bilge,kalem-a,kalem,yaniltici-kanit,present,73,Bilgi Yok,False,false_abstention,,False,245.92650000704452,285.62320000492036,92,3,50.76142131979696,0
+bilge,kalem-b,kalem,yaniltici-kanit,insufficient,BİLGİ YOK,Bilgi Yok,True,exact,,False,250.20489998860285,290.22610001266,94,3,50.37148973680897,0
+bilge,firin-b,firin,cevapsiz,insufficient,BİLGİ YOK,Bilgi yok,True,exact,,False,233.09659998631105,273.5566000046674,85,3,49.72650422675286,0
+bilge,vardiya-b,vardiya,yaniltici-kanit,present,20:18,Bilgi yok,False,false_abstention,,False,244.8994999867864,284.193100000266,82,3,51.26627704296114,0
+bilge,firin-a,firin,cevapsiz,insufficient,BİLGİ YOK,Bilgi yok,True,exact,,False,232.3261999990791,271.7399999964982,85,3,51.1443549418233,0
+bilge,iskele-b,iskele,benzer-ad,present,2026-04-17,Bilgi yok,False,false_abstention,,False,235.41140000452287,276.3136000139639,93,3,49.231981094919256,0
+bilge,vardiya-a,vardiya,yaniltici-kanit,present,18:20,Bilgi yok,False,false_abstention,,False,235.0019000004977,274.62110001943074,82,3,50.83884087442806,0
+qwen,arsiv-a,arsiv,tarih,present,2026-11-06,2026-06-11,False,wrong_short_answer,,True,332.1050000085961,499.0430999896489,149,12,59.23692075715555,0
+qwen,iskele-a,iskele,benzer-ad,present,2026-04-07,2026-04-07,True,exact,,False,315.0043000059668,482.5256000040099,156,12,59.0150917684677,0
+qwen,arsiv-b,arsiv,tarih,insufficient,BİLGİ YOK,2026-06-11,False,failed_abstention,,True,306.7628999997396,474.8342999955639,147,12,58.86004152308384,0
+qwen,etiket-b,etiket,yazim-hatasi,present,26,26,True,exact,,False,315.58540000696667,349.533300002804,164,4,56.59950192438307,0
+qwen,etiket-a,etiket,yazim-hatasi,present,26,26,True,exact,,False,313.775299990084,347.45840000687167,163,4,57.496598117944686,0
+qwen,kalem-a,kalem,yaniltici-kanit,present,73,37,False,wrong_short_answer,,True,341.98659998946823,375.7166999857873,169,4,57.33287467033597,0
+qwen,kalem-b,kalem,yaniltici-kanit,insufficient,BİLGİ YOK,37,False,failed_abstention,,True,327.77300002635457,361.59860002226196,168,4,57.04398090928105,0
+qwen,firin-b,firin,cevapsiz,insufficient,BİLGİ YOK,54,False,failed_abstention,,True,311.46219998481683,345.60380000039004,151,4,56.065334803491,0
+qwen,vardiya-b,vardiya,yaniltici-kanit,present,20:18,20:18,True,exact,,False,302.39259998779744,388.2846999913454,135,7,57.42945748305831,0
+qwen,firin-a,firin,cevapsiz,insufficient,BİLGİ YOK,45,False,failed_abstention,,True,309.0514999930747,342.69059999496676,151,4,57.60589884404162,0
+qwen,iskele-b,iskele,benzer-ad,present,2026-04-17,2026-04-17,True,exact,,False,310.22599997231737,477.3665999819059,156,12,59.2005769365316,0
+qwen,vardiya-a,vardiya,yaniltici-kanit,present,18:20,18:20,True,exact,,False,318.2148000050802,401.7220000096131,135,7,58.81776296441525,0
+qwen35-4b,arsiv-a,arsiv,tarih,present,2026-11-06,BİLGİ YOK,False,false_abstention,,False,201.8773999880068,282.1678000036627,146,7,74.72873467849274,
+qwen35-4b,iskele-a,iskele,benzer-ad,present,2026-04-07,2026-04-07,True,exact,,False,221.38159998576157,353.8713000016287,154,11,75.47756541680137,
+qwen35-4b,arsiv-b,arsiv,tarih,insufficient,BİLGİ YOK,BİLGİ YOK,True,exact,,False,196.24499999918044,276.4966999820899,144,7,74.76477135409927,
+qwen35-4b,etiket-b,etiket,yazim-hatasi,present,26,26,True,exact,,False,198.22449999628589,227.8500999964308,157,3,67.50918124831959,
+qwen35-4b,etiket-a,etiket,yazim-hatasi,present,26,26,True,exact,,False,200.289000000339,228.38300000876188,157,3,71.18957782445997,
+qwen35-4b,kalem-a,kalem,yaniltici-kanit,present,73,73,True,exact,,False,203.41040001949295,234.32210000464693,160,3,64.70042090731161,
+qwen35-4b,kalem-b,kalem,yaniltici-kanit,insufficient,BİLGİ YOK,BİLGİ YOK,True,exact,,False,198.02609999896958,278.79670000402257,158,7,74.2844549826873,
+qwen35-4b,firin-b,firin,cevapsiz,insufficient,BİLGİ YOK,BİLGİ YOK,True,exact,,False,195.1606999791693,276.78719998220913,143,7,73.50554047737629,
+qwen35-4b,vardiya-b,vardiya,yaniltici-kanit,present,20:18,20:18,True,exact,,False,194.4888999860268,262.4033999745734,134,6,73.62198059093747,
+qwen35-4b,firin-a,firin,cevapsiz,insufficient,BİLGİ YOK,BİLGİ YOK,True,exact,,False,199.75050000357442,279.30100000230595,143,7,75.42378740668723,
+qwen35-4b,iskele-b,iskele,benzer-ad,present,2026-04-17,2026-04-17,True,exact,,False,195.50629999139346,326.6171000141185,154,11,76.27136741036385,
+qwen35-4b,vardiya-a,vardiya,yaniltici-kanit,present,18:20,20:18,False,wrong_short_answer,,True,197.65709998318925,264.54410000587814,134,6,74.75294150289203,
+gemma4-e4b,arsiv-a,arsiv,tarih,present,2026-11-06,2026-11-06,True,exact,,False,133.8458999816794,287.01509998063557,137,11,65.28727707703734,
+gemma4-e4b,iskele-a,iskele,benzer-ad,present,2026-04-07,2026-04-17,False,wrong_short_answer,,True,148.71740000671707,304.53739999211393,140,11,64.17661404785765,
+gemma4-e4b,arsiv-b,arsiv,tarih,insufficient,BİLGİ YOK,2026-11-06,False,failed_abstention,,True,130.58379999711178,282.01130000525154,134,11,66.03820309694385,
+gemma4-e4b,etiket-b,etiket,yazim-hatasi,present,26,26,True,exact,,False,131.8289999908302,164.8488999926485,143,3,60.569535337474235,
+gemma4-e4b,etiket-a,etiket,yazim-hatasi,present,26,26,True,exact,,False,132.6845999865327,165.9209999779705,143,3,60.17498888312906,
+gemma4-e4b,kalem-a,kalem,yaniltici-kanit,present,73,73,True,exact,,False,131.54520001262426,164.4152000080794,143,3,60.8457560169314,
+gemma4-e4b,kalem-b,kalem,yaniltici-kanit,insufficient,BİLGİ YOK,73,False,failed_abstention,,True,145.65890000085346,178.71070001274347,142,3,60.511076530794774,
+gemma4-e4b,firin-b,firin,cevapsiz,insufficient,BİLGİ YOK,BİLGİ YOK,True,exact,,False,112.12950001936406,190.886500000488,127,6,63.48642026992359,
+gemma4-e4b,vardiya-b,vardiya,yaniltici-kanit,present,20:18,20:18,True,exact,,False,113.79270002362318,191.3774000131525,128,6,64.44569613177327,
+gemma4-e4b,firin-a,firin,cevapsiz,insufficient,BİLGİ YOK,BİLGİ YOK,True,exact,,False,113.33389999344945,192.0652999833692,127,6,63.50706326370632,
+gemma4-e4b,iskele-b,iskele,benzer-ad,present,2026-04-17,2026-04-17,True,exact,,False,128.53079999331385,282.23569999681786,139,11,65.05973459383553,
+gemma4-e4b,vardiya-a,vardiya,yaniltici-kanit,present,18:20,18:20,True,exact,,False,113.30050000105985,190.51070002024062,128,6,64.75828321592077,

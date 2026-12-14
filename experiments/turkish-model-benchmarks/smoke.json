@@ -1,0 +1,15 @@
+{
+  "archived_binary_match": true,
+  "arm": "equal_tokens",
+  "cached_tokens": 0,
+  "document": "mixed_log",
+  "historical_measurements_changed": false,
+  "input_ids_sha256": "614e362f90720125470d635f2b4cf984c10bd36b55c55234128c9f14229b075f",
+  "input_tokens": 512,
+  "model": "bilge",
+  "output_text_matches_archived": true,
+  "output_tokens": 24,
+  "repeat": 1,
+  "status": "LIVE_AMD_SMOKE_PASSED",
+  "target": 512
+}

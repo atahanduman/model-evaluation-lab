@@ -1,0 +1,7 @@
+# Kaynak ve hak notları
+
+Performans korpusunun dört belgesi laboratuvar için yazılmış sentetik metinlerden oluşturuldu. Orijinal oluşturucu, önceki karma korpustaki yalnızca `lab-authored` satırları seçer. Buna laboratuvarın sentetik ileri görev ve grounding kayıtları eklenir. FLORES-200 ve TurBLiMP girdileri bu iki koşuda kullanılmadı. Önceki sentetik kaynaklar farklı belgelerde tekrar edebilir. 14 Aralık vakaları altı yeni sentetik aileden gelir. Alan etiketleri, örnek kayıtlar, tarihler ve bağlamlar deney için yazıldı.
+
+Paket yerel olarak paylaşım öncesi kontrol edildi. Yalnız allowlist'teki deney metinleri, yapay model yanıtları, ölçüm alanları, yeniden üretim kodu ve dokümantasyon alındı. Müşteri verisi, cihaz veya kişi dizinleri, erişim anahtarları, özel depo işaretleri, kaynak sunucu günlükleri ve ağırlıklar yer almıyor. Arşiv model yanıtları TÜBİTAK veya model sağlayıcısının görüşünü temsil etmez.
+
+**[Built with Bilge](https://bilge.gov.tr/license)**. Deneyde kullanılan BİLGE türevi, model kartında belirtilen TÜBİTAK BİLGE Community License 1.0 ile tanımlıdır. [Sabit BİLGE model kartı](https://huggingface.co/BILGEM-AI/Bilge-9B-base/tree/80a1afcddd45b33cebad7924d3233316d33dde88) · [Kullanılan GGUF kartı](https://huggingface.co/OrkhonAI/Orkhon-Bilge-9B-base-GGUF/tree/5945afddb3a87c5accd174a0a9d5f2c65d021ddf). Diğer eser ve model lisans etiketleri manifestte ilgili pinned repo ile birlikte kayıtlıdır. Model veya tokenizer artefaktı dağıtılmıyor. Bu yerel taslak test metinleri veya kod için yeni bir açık lisans beyanı oluşturmuyor.

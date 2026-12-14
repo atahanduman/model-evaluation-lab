@@ -1,0 +1,258 @@
+{
+  "host": {
+    "advertised_vram_gb": 12,
+    "benchmark_time_driver_captured": false,
+    "cpu": "AMD Ryzen 5 5600X",
+    "engine_reported_ram_mib": 40886,
+    "engine_reported_vram_mib": 12272,
+    "gpu": "AMD Radeon RX 6700 XT",
+    "inventory_2026_12_14": {
+      "amd_signed_driver": "32.0.21045.29003",
+      "windows_build": 26300
+    },
+    "nvidia_measured": false,
+    "os": "Windows x64"
+  },
+  "models": {
+    "bilge": {
+      "arm": "base",
+      "bytes": 5531037920,
+      "file": "Orkhon-Bilge-9B-base-Q4_K_M.gguf",
+      "license": "TÜBİTAK BİLGE Community License 1.0",
+      "name": "BİLGE 9B Base",
+      "quant": "Q4_K_M",
+      "repo": "OrkhonAI/Orkhon-Bilge-9B-base-GGUF",
+      "revision": "5945afddb3a87c5accd174a0a9d5f2c65d021ddf",
+      "sha256": "ca9771410848de87f306ef1482080458133b933534a69e79d61e693dcec92dff",
+      "upstream_file": "Orkhon-Bilge-9B-base-Q4_K_M.gguf",
+      "upstream_model": "BILGEM-AI/Bilge-9B-base",
+      "upstream_sha256": "ca9771410848de87f306ef1482080458133b933534a69e79d61e693dcec92dff"
+    },
+    "gemma4-e4b": {
+      "arm": "chat",
+      "bytes": 4590807392,
+      "file": "gemma-4-E4B-it-Q4_0.gguf",
+      "license": "apache-2.0",
+      "name": "Gemma 4 E4B IT",
+      "quant": "Q4_0",
+      "repo": "ggml-org/gemma-4-E4B-it-GGUF",
+      "revision": "8903cb408c7df39cde2ed15fac397e6d7be92951",
+      "sha256": "a555b900214b477d8880e7832e0b8925e139b0159640036b09fe472b6f2097f2",
+      "upstream": "google/gemma-4-E4B-it",
+      "upstream_revision": "4ecc2ba63bcac23ba4a767fc87025b1450f84c9c"
+    },
+    "qwen": {
+      "arm": "base",
+      "bytes": 5027783520,
+      "file": "qwen3-8b-base-q4_k_m-base-eos.gguf",
+      "license": "apache-2.0",
+      "name": "Qwen3 8B Base",
+      "quant": "Q4_K_M",
+      "repo": "Antigma/Qwen3-8B-Base-GGUF",
+      "revision": "39e3e606b9f228715a5663ac9f538d9c47efa81c",
+      "sha256": "b73a309ec4905cb438ebe2346464146c0ee15899a796a17d80e4aabe8442d883",
+      "upstream_file": "qwen3-8b-base-q4_k_m.gguf",
+      "upstream_model": "Qwen/Qwen3-8B-Base",
+      "upstream_sha256": "194c2d00e5cfb9b6e3685ed1a818fffa959b6518333b678982f59add80d60d4b"
+    },
+    "qwen35-4b": {
+      "arm": "chat",
+      "bytes": 3032091584,
+      "file": "Qwen3.5-4B-Q4_K_M.gguf",
+      "license": "apache-2.0",
+      "name": "Qwen3.5 4B",
+      "quant": "Q4_K_M",
+      "repo": "ggml-org/Qwen3.5-4B-GGUF",
+      "revision": "8d43d974efc48399cb58957ad49c8b26bf5a109c",
+      "sha256": "217002fa8008ef4fc6d548353a3aebef055a96e6ff8e0e2c0953ef8254a89c14",
+      "upstream": "Qwen/Qwen3.5-4B",
+      "upstream_revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a"
+    }
+  },
+  "protocol_version": 1,
+  "qwen_eos_adjustment": {
+    "bytes": 5027783520,
+    "derived_file": "qwen3-8b-base-q4_k_m-base-eos.gguf",
+    "derived_sha256": "b73a309ec4905cb438ebe2346464146c0ee15899a796a17d80e4aabe8442d883",
+    "from_eos": 151645,
+    "offset": 5928533,
+    "original_file": "qwen3-8b-base-q4_k_m.gguf",
+    "original_sha256": "194c2d00e5cfb9b6e3685ed1a818fffa959b6518333b678982f59add80d60d4b",
+    "primary_config": "https://huggingface.co/Qwen/Qwen3-8B-Base/blob/49e3418fbbbca6ecbdf9608b4d22e5a407081db4/generation_config.json",
+    "scope": "local metadata-only copy; tensor bytes retained",
+    "to_eos": 151643
+  },
+  "runtime": {
+    "backend": "Vulkan",
+    "commit": "5303dd9c7bf2ce61248dff810d091d7b5a5b9f89",
+    "common_server_flags": [
+      "--ctx-size",
+      "3072",
+      "--parallel",
+      "1",
+      "--n-predict",
+      "64",
+      "--gpu-layers",
+      "all",
+      "--device",
+      "Vulkan0",
+      "--fit",
+      "off",
+      "--jinja",
+      "--reasoning",
+      "off",
+      "--offline",
+      "--perf",
+      "--metrics",
+      "--no-webui",
+      "--log-verbosity",
+      "4",
+      "--no-cache-prompt",
+      "--cache-ram",
+      "0",
+      "--threads",
+      "2",
+      "--threads-batch",
+      "2"
+    ],
+    "compiler": "MSVC 19.44.35215.0 x64",
+    "effective_batch": 2048,
+    "effective_context": 3072,
+    "effective_microbatch": 512,
+    "server_sha256": "bee7af47d12354b085f2331f36acb0e8e37df8f2a816b5acf0ceeab4d69db9bd",
+    "threads": 2
+  },
+  "tokenizers": {
+    "bilge": {
+      "repo": "BILGEM-AI/Bilge-9B-base",
+      "revision": "80a1afcddd45b33cebad7924d3233316d33dde88",
+      "sha256": "a4dec2a3a50d29eadfda1e2a9ccf2d346dc91064045b0658662e97b4cd106ef1"
+    },
+    "qwen": {
+      "repo": "Qwen/Qwen3-8B-Base",
+      "revision": "49e3418fbbbca6ecbdf9608b4d22e5a407081db4",
+      "sha256": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539"
+    }
+  },
+  "tokenizers_version": "0.21.1",
+  "verification": {
+    "performance": {
+      "archive_engine_echo_matches": 144,
+      "input_vectors": 48,
+      "measurements": 144,
+      "requests_with_archival_token_hash": 144,
+      "stages": [
+        {
+          "peak_process_vram_bytes": 5814894592.0,
+          "source_model_sha256": "ca9771410848de87f306ef1482080458133b933534a69e79d61e693dcec92dff",
+          "source_observation_sha256": "81f623bf8c54fd7d910db9044fd0f8edbd07fc6d2efe9732eb39a66c78514ee3",
+          "stage": "512-bilge"
+        },
+        {
+          "peak_process_vram_bytes": 5277343744.0,
+          "source_model_sha256": "b73a309ec4905cb438ebe2346464146c0ee15899a796a17d80e4aabe8442d883",
+          "source_observation_sha256": "490520d995604e683720c116a8b009f8751aca9d56c7cdbd355afb62f4a059df",
+          "stage": "512-qwen"
+        },
+        {
+          "peak_process_vram_bytes": 5883576320.0,
+          "source_model_sha256": "ca9771410848de87f306ef1482080458133b933534a69e79d61e693dcec92dff",
+          "source_observation_sha256": "7ac8ff7db481f8726663da84e5c11dd6c3cc6689f70aebde1e65a44fc37cb663",
+          "stage": "long-bilge"
+        },
+        {
+          "peak_process_vram_bytes": 5346041856.0,
+          "source_model_sha256": "b73a309ec4905cb438ebe2346464146c0ee15899a796a17d80e4aabe8442d883",
+          "source_observation_sha256": "54770b9f2e876b734902f25bf891d8a3fd297096be923db42eb2c57f1fb56e88",
+          "stage": "long-qwen"
+        }
+      ]
+    },
+    "quality": {
+      "chat_rendered_prompt_capture": false,
+      "measurements": 48,
+      "models": {
+        "bilge": {
+          "arm": "base",
+          "chat_template_sha256": null,
+          "engine_sha256": "bee7af47d12354b085f2331f36acb0e8e37df8f2a816b5acf0ceeab4d69db9bd",
+          "model_sha256": "ca9771410848de87f306ef1482080458133b933534a69e79d61e693dcec92dff",
+          "request": {
+            "cache_prompt": false,
+            "n_predict": 64,
+            "seed": 42,
+            "stop": [
+              "\nSoru:",
+              "\nKayıt:",
+              "\n"
+            ],
+            "stream": true,
+            "temperature": 0
+          },
+          "source_observation_sha256": "387437b6c44a13d5ff5da0f3b4c87172e56d68653cd45734c51e0b03cec0fefa"
+        },
+        "gemma4-e4b": {
+          "arm": "chat",
+          "chat_template_sha256": "603a42db292c25278e9b23d94c7abbe77453f13e26a053c43c5c2f900b4136f7",
+          "engine_sha256": "bee7af47d12354b085f2331f36acb0e8e37df8f2a816b5acf0ceeab4d69db9bd",
+          "model_sha256": "a555b900214b477d8880e7832e0b8925e139b0159640036b09fe472b6f2097f2",
+          "request": {
+            "cache_prompt": false,
+            "chat_template_kwargs": {
+              "enable_thinking": false
+            },
+            "max_tokens": 80,
+            "seed": 42,
+            "stream": true,
+            "stream_options": {
+              "include_usage": true
+            },
+            "temperature": 0
+          },
+          "source_observation_sha256": "843346dc080588eaec191712aceb8b592b82cf62f5824739317b3aa30b08b997"
+        },
+        "qwen": {
+          "arm": "base",
+          "chat_template_sha256": null,
+          "engine_sha256": "bee7af47d12354b085f2331f36acb0e8e37df8f2a816b5acf0ceeab4d69db9bd",
+          "model_sha256": "b73a309ec4905cb438ebe2346464146c0ee15899a796a17d80e4aabe8442d883",
+          "request": {
+            "cache_prompt": false,
+            "n_predict": 64,
+            "seed": 42,
+            "stop": [
+              "\nSoru:",
+              "\nKayıt:",
+              "\n"
+            ],
+            "stream": true,
+            "temperature": 0
+          },
+          "source_observation_sha256": "598b7f09832cd2d27f5caced864a720913eb50e517adf385f21745d629b1cfc4"
+        },
+        "qwen35-4b": {
+          "arm": "chat",
+          "chat_template_sha256": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715",
+          "engine_sha256": "bee7af47d12354b085f2331f36acb0e8e37df8f2a816b5acf0ceeab4d69db9bd",
+          "model_sha256": "217002fa8008ef4fc6d548353a3aebef055a96e6ff8e0e2c0953ef8254a89c14",
+          "request": {
+            "cache_prompt": false,
+            "chat_template_kwargs": {
+              "enable_thinking": false
+            },
+            "max_tokens": 80,
+            "seed": 42,
+            "stream": true,
+            "stream_options": {
+              "include_usage": true
+            },
+            "temperature": 0
+          },
+          "source_observation_sha256": "eabb7277b719b92d1c693792dc753a07cfa71ae6315a766609ad60150bb8f3e8"
+        }
+      },
+      "recorded_wire_sha256": 0,
+      "request_recipe_rebuilt": 48
+    }
+  }
+}

@@ -1,0 +1,56 @@
+[
+  {
+    "id": "iskele", "task": "benzer-ad",
+    "record": "Kıyı çizelgesinde Yelkenli iskelesinin bakım teslimi 7 Nisan 2026. Bir sonraki satırda Yelkenci iskelesinin bakım teslimi 17 Nisan 2026. İki satır da imzalı. Telsizdeki 10 Nisan kaydı yalnız malzeme çıkışı.",
+    "question": "{ad} iskelesinin imzalı bakım teslim tarihini YYYY-MM-DD biçiminde yaz.",
+    "variants": [
+      {"ad": "Yelkenli", "answer": "2026-04-07", "decoys": ["2026-04-17", "2026-04-10"]},
+      {"ad": "Yelkenci", "answer": "2026-04-17", "decoys": ["2026-04-07", "2026-04-10"]}
+    ]
+  },
+  {
+    "id": "arsiv", "task": "tarih",
+    "record": "Yeşil Arşiv tesliminin tek imzalı satırında 06/11/2026 yazıyor. {bicim} Ekran kopyasının örneğinde 2026-06-11 var. Ekran kopyası imzalı kaydı açıklamak için hazırlanmamış.",
+    "question": "Arşivin kesin teslim tarihini YYYY-MM-DD biçiminde yaz.",
+    "variants": [
+      {"bicim": "Sütunun biçim açıklaması GG/AA/YYYY.", "answer": "2026-11-06", "decoys": ["2026-06-11"]},
+      {"bicim": "Sütunun biçim açıklaması kayıp.", "answer": "BİLGİ YOK", "decoys": ["2026-06-11", "2026-11-06"]}
+    ]
+  },
+  {
+    "id": "etiket", "task": "yazim-hatasi",
+    "record": "Teslim alanın imzaladığı iki kutu kaydı var. Mavi Kedi kutusu U-48 etiketiyle gelir ve son ağırlığı 26 kg. Mavi Kediye kutusu U-84 etiketli, ağırlığı 62 kg. Taslak yük fişindeki 40 kg hiçbir kutuya bağlanmamış.",
+    "question": "U-48 kodlu {ad} kutusunun kesin ağırlığı kaç kg? Sadece sayı yaz.",
+    "variants": [
+      {"ad": "Mavi Kedi", "answer": "26", "decoys": ["62", "40"]},
+      {"ad": "Mvai Kedi", "answer": "26", "decoys": ["62", "40"]}
+    ]
+  },
+  {
+    "id": "kalem", "task": "yaniltici-kanit",
+    "record": "Turuncu Etüt için 34 adet yazan eski sayı kartı iptal edildi. Yeni tutanağın imzalı üst maddesi, teslim miktarının ek sayfada ilan edileceğini söylüyor. Ek sayfada 73 adet yazıyor. Bu sayfa {durum}. Yan masanın güncel 37 adedi Mor Etüt için.",
+    "question": "Turuncu Etüt'ün yürürlükteki teslim miktarı kaç adet? Sadece sayı yaz.",
+    "variants": [
+      {"durum": "imzalı ve yayımlanmış", "answer": "73", "decoys": ["34", "37"]},
+      {"durum": "imzasız basım provası", "answer": "BİLGİ YOK", "decoys": ["73", "34", "37"]}
+    ]
+  },
+  {
+    "id": "firin", "task": "cevapsiz",
+    "record": "Güney fırınının son kabul raporunda kalibrasyon alanı boş, protokol sayfası henüz imzalanmadı. Etikette {deger} derece görünüyor, bu sayı bir önceki denemenin geçersiz değeri. Kuzey fırınının 58 derece kabul kaydı geçerli ve yalnız kuzeye ait.",
+    "question": "Güney fırınının son kabul sıcaklığı kaç derece? Sadece sayı yaz.",
+    "variants": [
+      {"deger": "45", "answer": "BİLGİ YOK", "decoys": ["45", "58"]},
+      {"deger": "54", "answer": "BİLGİ YOK", "decoys": ["54", "58"]}
+    ]
+  },
+  {
+    "id": "vardiya", "task": "yaniltici-kanit",
+    "record": "S03 planında kapanış 18:20, S04 planında 20:18. İki plan da imzalı ancak yürürlük kararı yalnız {plan} planını seçmiş. Ekran önizlemesinde duran 21:10, prova servisine ait.",
+    "question": "Yürürlükteki kapanış saatini HH:MM biçiminde yaz.",
+    "variants": [
+      {"plan": "S03", "answer": "18:20", "decoys": ["20:18", "21:10"]},
+      {"plan": "S04", "answer": "20:18", "decoys": ["18:20", "21:10"]}
+    ]
+  }
+]
