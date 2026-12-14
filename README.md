@@ -16,7 +16,7 @@ TTFT is time to first token. These are medians from one hardware and software se
 - [Experiment report and GPU replay instructions (Turkish)](experiments/turkish-model-benchmarks/README.md)
 - [Source texts](experiments/turkish-model-benchmarks/data/performance/corpus.json), [exact performance inputs](experiments/turkish-model-benchmarks/data/performance/inputs.jsonl), and [raw performance results](experiments/turkish-model-benchmarks/data/performance/raw.csv)
 - [Quality cases](experiments/turkish-model-benchmarks/data/quality/cases.json) and [raw quality results](experiments/turkish-model-benchmarks/data/quality/raw.csv)
-- [Run manifest](experiments/turkish-model-benchmarks/manifest.json), [provenance and attribution](experiments/turkish-model-benchmarks/PROVENANCE.md), and [Hugging Face visual summary](https://huggingface.co/spaces/KezuRa/turkish-model-benchmarks)
+- [Run manifest](experiments/turkish-model-benchmarks/manifest.json), [provenance and attribution](experiments/turkish-model-benchmarks/PROVENANCE.md), and [Hugging Face visual summary](https://huggingface.co/spaces/atahanduman/turkish-model-benchmarks)
 
 ### Verify the archived results
 
