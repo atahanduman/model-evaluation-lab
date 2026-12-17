@@ -1,0 +1,145 @@
+{
+  "admission": {
+    "artifact": {
+      "engine": {
+        "server_executable_sha256": "bee7af47d12354b085f2331f36acb0e8e37df8f2a816b5acf0ceeab4d69db9bd"
+      },
+      "model": {
+        "eos_alignment": true,
+        "expected_bytes": 5027783520,
+        "local_sha256": "b73a309ec4905cb438ebe2346464146c0ee15899a796a17d80e4aabe8442d883",
+        "original_sha256": "194c2d00e5cfb9b6e3685ed1a818fffa959b6518333b678982f59add80d60d4b",
+        "repo": "Antigma/Qwen3-8B-Base-GGUF",
+        "revision": "39e3e606b9f228715a5663ac9f538d9c47efa81c"
+      }
+    },
+    "protocol": {
+      "backend": "llama.cpp Vulkan RX 6700 XT",
+      "cache": false,
+      "control": "no admission limit within 12-request trace",
+      "document": {
+        "e2e_ms": 8000,
+        "tokens": 2048,
+        "ttft_ms": 3000
+      },
+      "interarrival_s": 0.35,
+      "limitations": "small synthetic run; no tenant fairness, availability, security, or production numerical claim",
+      "model": "Qwen3 8B Base Q4_K_M",
+      "order": [
+        [
+          "control",
+          "bounded"
+        ],
+        [
+          "bounded",
+          "control"
+        ],
+        [
+          "bounded",
+          "control"
+        ],
+        [
+          "control",
+          "bounded"
+        ]
+      ],
+      "output_tokens": 24,
+      "pending_cap": 1,
+      "profiles": [
+        "short",
+        "document",
+        "short",
+        "short",
+        "document",
+        "short",
+        "short",
+        "document",
+        "short",
+        "short",
+        "document",
+        "short"
+      ],
+      "request_timeout_s": 24,
+      "revision": "5303dd9",
+      "script_sha256": "b15807c62cecc5892b4475fd355e45945305b8590f459b77a8e811296776e234",
+      "short": {
+        "e2e_ms": 4000,
+        "tokens": 256,
+        "ttft_ms": 1000
+      },
+      "slo": "both TTFT and E2E measured from actual offered time incl queue",
+      "total_admitted_cap": 3,
+      "transport": "isolated localhost; response/admission model internal to harness, 429 is gateway decision not upstream response",
+      "workers": 2,
+      "workloads_sha256": "2abba52a3a2d287e40614c7c7c988d4ac8d58306f463fe2dbf1ec1078fd558e7"
+    },
+    "source_protocol_sha256": "631f6e1e5da1a87297ca1a1c6f8dd641bfcb01ccd03134c1645cfab21617290c",
+    "source_requests_sha256": "b3a7cc2423b8664a1f478fafbca8a36fbf0baf889f97f70f0d432927627db70e",
+    "status": "complete"
+  },
+  "prompt-length": {
+    "artifact": {
+      "engine": {
+        "server_executable_sha256": "bee7af47d12354b085f2331f36acb0e8e37df8f2a816b5acf0ceeab4d69db9bd"
+      },
+      "model": {
+        "eos_alignment": true,
+        "expected_bytes": 5027783520,
+        "local_sha256": "b73a309ec4905cb438ebe2346464146c0ee15899a796a17d80e4aabe8442d883",
+        "original_sha256": "194c2d00e5cfb9b6e3685ed1a818fffa959b6518333b678982f59add80d60d4b",
+        "repo": "Antigma/Qwen3-8B-Base-GGUF",
+        "revision": "39e3e606b9f228715a5663ac9f538d9c47efa81c"
+      }
+    },
+    "protocol": {
+      "backend": "llama.cpp Vulkan RX 6700 XT",
+      "cache": false,
+      "control": "isolated short vs document, same open-loop offered trace",
+      "document": {
+        "e2e_ms": 8000,
+        "tokens": 2048,
+        "ttft_ms": 3000
+      },
+      "interarrival_s": 2.5,
+      "limitations": "small synthetic run; no tenant fairness, availability, security, or production numerical claim",
+      "model": "Qwen3 8B Base Q4_K_M",
+      "order": [
+        [
+          "short",
+          "document"
+        ],
+        [
+          "document",
+          "short"
+        ],
+        [
+          "document",
+          "short"
+        ],
+        [
+          "short",
+          "document"
+        ]
+      ],
+      "output_tokens": 24,
+      "pending_cap": null,
+      "request_timeout_s": 24,
+      "requests_per_arm_per_block": 12,
+      "revision": "5303dd9",
+      "script_sha256": "0e5b9f962b5da3a1a6b430ba28207e0d656b128a0c0d1ff7e282165e9deb49ca",
+      "short": {
+        "e2e_ms": 4000,
+        "tokens": 256,
+        "ttft_ms": 1000
+      },
+      "slo": "both TTFT and E2E measured from actual offered time incl queue",
+      "total_admitted_cap": null,
+      "transport": "isolated localhost; response/admission model internal to harness, 429 is gateway decision not upstream response",
+      "workers": 2,
+      "workloads_sha256": "2abba52a3a2d287e40614c7c7c988d4ac8d58306f463fe2dbf1ec1078fd558e7"
+    },
+    "source_protocol_sha256": "5a858252f36eeaf343ad15217ab98ff3ad4f016b0a446569e167312a7c8d480c",
+    "source_requests_sha256": "fff118ae138946e1cee96e30bce994b3e09e6df20f60de09ac372184727773a0",
+    "status": "incomplete_experiment_time_budget"
+  }
+}
