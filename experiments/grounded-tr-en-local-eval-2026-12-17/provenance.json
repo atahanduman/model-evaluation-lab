@@ -1,0 +1,126 @@
+{
+  "evidence_scope": "Derived allowlisted export of verified primary stage artifacts; packaged rows have separate SHA-256. Large assets, native logs and private runs are not included. Model pins derive from verified run records; this packaging operation did not rehash installed weights or rerun inference.",
+  "experiment": "AIR-FOUR-MODELS-02",
+  "measurement_date": "2026-12-17",
+  "models": {
+    "bilge": {
+      "bytes": 5531037920,
+      "gguf_repo": "OrkhonAI/Orkhon-Bilge-9B-base-GGUF",
+      "gguf_revision": "5945afddb3a87c5accd174a0a9d5f2c65d021ddf",
+      "label": "BİLGE 9B Base",
+      "llama_server_sha256": "bee7af47d12354b085f2331f36acb0e8e37df8f2a816b5acf0ceeab4d69db9bd",
+      "local_gguf_sha256": "ca9771410848de87f306ef1482080458133b933534a69e79d61e693dcec92dff",
+      "mode": "base",
+      "quantization": "Q4_K_M"
+    },
+    "gemma4-e4b": {
+      "bytes": 4590807392,
+      "file": "gemma-4-E4B-it-Q4_0.gguf",
+      "gguf_repo": "ggml-org/gemma-4-E4B-it-GGUF",
+      "gguf_revision": "8903cb408c7df39cde2ed15fac397e6d7be92951",
+      "label": "Gemma 4 E4B IT",
+      "license": "apache-2.0",
+      "llama_server_sha256": "bee7af47d12354b085f2331f36acb0e8e37df8f2a816b5acf0ceeab4d69db9bd",
+      "local_gguf_sha256": "a555b900214b477d8880e7832e0b8925e139b0159640036b09fe472b6f2097f2",
+      "mode": "instruct",
+      "quantization": "Q4_0",
+      "upstream": "google/gemma-4-E4B-it",
+      "upstream_revision": "4ecc2ba63bcac23ba4a767fc87025b1450f84c9c"
+    },
+    "ministral3-3b": {
+      "bytes": 2147023008,
+      "file": "Ministral-3-3B-Instruct-2512-Q4_K_M.gguf",
+      "gguf_repo": "mistralai/Ministral-3-3B-Instruct-2512-GGUF",
+      "gguf_revision": "eb599d408350ea2bb60452cb86be7c7b2fc28227",
+      "label": "Ministral 3 3B Instruct",
+      "license": "apache-2.0",
+      "llama_server_sha256": "bee7af47d12354b085f2331f36acb0e8e37df8f2a816b5acf0ceeab4d69db9bd",
+      "local_gguf_sha256": "9ed150d4367e68df0ac8e1540f6ddc65b42d0ee26378329d1ecbca60f93fc5f8",
+      "mode": "instruct",
+      "quantization": "Q4_K_M",
+      "upstream": "mistralai/Ministral-3-3B-Instruct-2512",
+      "upstream_revision": "d07744a1b69c36ce86636d90ac03c7ca710d40d4"
+    },
+    "qwen": {
+      "bytes": 5027783520,
+      "eos_alignment": true,
+      "gguf_repo": "Antigma/Qwen3-8B-Base-GGUF",
+      "gguf_revision": "39e3e606b9f228715a5663ac9f538d9c47efa81c",
+      "label": "Qwen3 8B Base",
+      "llama_server_sha256": "bee7af47d12354b085f2331f36acb0e8e37df8f2a816b5acf0ceeab4d69db9bd",
+      "local_gguf_sha256": "b73a309ec4905cb438ebe2346464146c0ee15899a796a17d80e4aabe8442d883",
+      "mode": "base",
+      "original_sha256": "194c2d00e5cfb9b6e3685ed1a818fffa959b6518333b678982f59add80d60d4b",
+      "quantization": "Q4_K_M"
+    }
+  },
+  "platform": "Windows, AMD Radeon RX 6700 XT (12 GB), llama.cpp Vulkan",
+  "schema_version": 1,
+  "settings": {
+    "backend": "Vulkan0/RX 6700 XT",
+    "context": 3072,
+    "cpu_threads": 2,
+    "instructions": {
+      "en": "Use only definite, current information in the record. If there is no valid entry, write NOT IN TEXT. Write only the answer, without explanation.",
+      "tr": "Yalnız kayıttaki kesin ve yürürlükteki bilgiyi kullan. Geçerli kayıt yoksa BİLGİ YOK yaz. Sadece cevabı, açıklamasız yaz."
+    },
+    "markers": {
+      "en": "NOT IN TEXT",
+      "tr": "BİLGİ YOK"
+    },
+    "params": {
+      "cache_prompt": false,
+      "seed": 42,
+      "stream": true,
+      "temperature": 0
+    },
+    "quality_repeats": 1,
+    "repeat_probe": 24,
+    "runtime": "5303dd9",
+    "schedule_seed": 20261217,
+    "slots": 1,
+    "speed_output_tokens": 24,
+    "speed_repeats": 2,
+    "token_target": 256,
+    "warmup": "2 requests (smoke02 first case, tr then en), excluded from scoring"
+  },
+  "source_fixture_sha256": "477a920621cd10299b3dd10360d99731a10dcdf4b7840022e3d514b18b51f14e",
+  "source_manifest_sha256": "3cbeda632b683ba7361d49eeb2ae2851605cfe49af007d96107bd5fd9e6494ea",
+  "source_report_script_sha256": "496fdae788b9f9d34777a69b0dc296ba45f392fd44d92b52d0e026e51986b25b",
+  "source_scorer_file_sha256": "f535979aff2f4c712b631180f08c03e0e4b0efeaa41d99383ed110e637d44a57",
+  "source_stage_artifact_sha256": {
+    "bilge": {
+      "quality.json": "5ecc0e6b97dad9e2eac518365bc6e4eb4c617c1d3b313c56125fdb1e3d3db9be",
+      "repeat.json": "230b35dfabf3b15ab64049fecdc867426ff6897f9934b4dbafab1252746b9773",
+      "result.json": "dabc6cad8160fb88bfbd622dbd9f604cf488bc65fec09af2f93ac432f8287b0d",
+      "schedule.json": "0d3d35d5f96ab00109d9dbcc7e818419afa1066be9ad19fa5e474bdaf2287737",
+      "settings.json": "0f50a4bbeee3c11980244e945f604eb03a78a2a410a7647d429faa36fec5c590",
+      "speed.json": "100e6a890b8572b6c377253618ec081c6d8f1290f18c4cc19e7868e4489bf863"
+    },
+    "gemma4-e4b": {
+      "quality.json": "9eb9e44d74b2f59165cf6e2a61aa93e1baaaf10cd50f85724b6f8485d788b182",
+      "repeat.json": "c8f95052a3d5fd8e833204cb66ef2edf9e4071d995e02b3ece0d73ca03120b2b",
+      "result.json": "fd9be592229972768fcf0870882a292022851f664fac2a091aae84779707c198",
+      "schedule.json": "0d3d35d5f96ab00109d9dbcc7e818419afa1066be9ad19fa5e474bdaf2287737",
+      "settings.json": "d33b73efe4fba04a86699778a55269d5c01b30b86f32a77c831cb7300370784e",
+      "speed.json": "dafd60907dbb7fed394629006accd7f931dfd25feae8c1846f54d05d7751419f"
+    },
+    "ministral3-3b": {
+      "quality.json": "364012423b4a0c32c628a22cdeb1b677ed5304f9b7d5520e7ae9a929a529197e",
+      "repeat.json": "07d35ec4d891ea75231da8a3984f96673915130af6b54a7aa097fe594d77fb84",
+      "result.json": "561b7f112697ec99a19d3051fb0f89cc63084db11013d6b8f8c64aa162006037",
+      "schedule.json": "0d3d35d5f96ab00109d9dbcc7e818419afa1066be9ad19fa5e474bdaf2287737",
+      "settings.json": "4469a4b2455a966ce13b73d86bb3a176216df1fbadb2dc06aaa54898fa287146",
+      "speed.json": "062d2837f08a9afe95046710415c67cdb7f5d6aa75ae84b59c8c5f07e955c701"
+    },
+    "qwen": {
+      "quality.json": "13e325db0e2de5fc1e88745e48a759f84cd1d4916e33ad87eb083e30eaf19938",
+      "repeat.json": "fbab575557a776c4881770a6c69b5dea6417f74ac7fdce39d641ef814e30bef5",
+      "result.json": "379bf26f5e8411cc8e51125cedaa4e0ac65b8930d5660277e456d7966e441a51",
+      "schedule.json": "0d3d35d5f96ab00109d9dbcc7e818419afa1066be9ad19fa5e474bdaf2287737",
+      "settings.json": "72d0f53d157118ab336a246e5e3d702123aa76d0865a0504987affe719555f26",
+      "speed.json": "421aae836637c81cf0fcebe497d49647a52edbebcb87fed2148a8f7df3fe0385"
+    }
+  },
+  "source_verification_record_sha256": "38e3158540dd91d4caf14028bc26d490c6fa31f7b6ef70714c4de3e1ea21cc82"
+}
