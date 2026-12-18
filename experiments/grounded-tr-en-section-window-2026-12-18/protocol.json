@@ -1,0 +1,28 @@
+{
+  "context": 3072,
+  "expected": 48,
+  "experiment": "Document section window paired with full and naive prefix",
+  "limits": "8 synthetic families x 2 languages. Exact unique known heading; not a RAG or unknown-schema test. Timings exclude retrieval/transport beyond local HTTP. Head discards some answerable sections; missing because of truncation is not ground truth.",
+  "metrics": [
+    "content",
+    "strict",
+    "abstention",
+    "input tokens",
+    "client TTFT/E2E medians"
+  ],
+  "model": "Qwen3 8B Base Q4_K_M",
+  "params": {
+    "cache_prompt": false,
+    "n_predict": 24,
+    "seed": 42,
+    "stop": [
+      "\n"
+    ],
+    "stream": true,
+    "temperature": 0
+  },
+  "plan_sha256": "7e853989a252fb994949a6de3eb9489eb2d4d9b5de1405f7aec4bbe8872a82cd",
+  "runner_sha256": "b112bb08e1f72a955334a6c53dc660c8c26506616c674dece38ff1ffe94db49a",
+  "runtime": "5303dd9",
+  "slots": 1
+}

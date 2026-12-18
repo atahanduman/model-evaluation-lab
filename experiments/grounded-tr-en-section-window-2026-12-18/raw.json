@@ -1,0 +1,482 @@
+[
+  {
+    "cache_tokens": 0,
+    "decode_tps": 55.73669983000306,
+    "id": "w3-en-exact_section",
+    "input_tokens": 153,
+    "latency_ms": 332.0753999869339,
+    "output_tokens": 3,
+    "response": "NO INFORMATION",
+    "ttft_ms": 296.0398999857716
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 57.446319605790585,
+    "id": "w0-en-first_two_sections",
+    "input_tokens": 253,
+    "latency_ms": 558.3638999960385,
+    "output_tokens": 10,
+    "response": "MZ-68482.",
+    "ttft_ms": 401.3480999856256
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 57.89158835221243,
+    "id": "w4-tr-first_two_sections",
+    "input_tokens": 382,
+    "latency_ms": 729.0370000118855,
+    "output_tokens": 10,
+    "response": "MZ-25143.",
+    "ttft_ms": 573.283600009745
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 51.5331100231899,
+    "id": "w3-tr-full",
+    "input_tokens": 1885,
+    "latency_ms": 5983.685400016839,
+    "output_tokens": 10,
+    "response": "MZ-97010.",
+    "ttft_ms": 5808.5586999950465
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 58.08362751615047,
+    "id": "w2-tr-first_two_sections",
+    "input_tokens": 382,
+    "latency_ms": 722.9965000005905,
+    "output_tokens": 10,
+    "response": "MZ-23738.",
+    "ttft_ms": 567.736099998001
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 53.4802256865524,
+    "id": "w5-en-full",
+    "input_tokens": 1230,
+    "latency_ms": 3012.2745000116993,
+    "output_tokens": 3,
+    "response": "NO INFORMATION",
+    "ttft_ms": 2974.6297000092454
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 54.98168422644207,
+    "id": "w7-en-full",
+    "input_tokens": 1230,
+    "latency_ms": 3125.0083000049926,
+    "output_tokens": 9,
+    "response": "MZ-18100",
+    "ttft_ms": 2979.153700027382
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 57.905742319446674,
+    "id": "w2-en-exact_section",
+    "input_tokens": 156,
+    "latency_ms": 449.8138999915682,
+    "output_tokens": 10,
+    "response": "MZ-23738.",
+    "ttft_ms": 294.25559999071993
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 58.2992174949474,
+    "id": "w4-en-exact_section",
+    "input_tokens": 156,
+    "latency_ms": 447.4761000019498,
+    "output_tokens": 10,
+    "response": "MZ-53637.",
+    "ttft_ms": 292.9567999963183
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 53.11003514113992,
+    "id": "w5-tr-full",
+    "input_tokens": 1885,
+    "latency_ms": 5908.156500023324,
+    "output_tokens": 7,
+    "response": "BİLGİ YOK",
+    "ttft_ms": 5794.632900011493
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 57.8886094512803,
+    "id": "w0-tr-first_two_sections",
+    "input_tokens": 382,
+    "latency_ms": 748.8766000024043,
+    "output_tokens": 10,
+    "response": "MZ-68482.",
+    "ttft_ms": 593.159200012451
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 56.62834815108444,
+    "id": "w1-tr-exact_section",
+    "input_tokens": 225,
+    "latency_ms": 492.3189000110142,
+    "output_tokens": 7,
+    "response": "BİLGİ YOK",
+    "ttft_ms": 386.04700000723824
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 58.120949696318036,
+    "id": "w3-tr-exact_section",
+    "input_tokens": 225,
+    "latency_ms": 507.1442000044044,
+    "output_tokens": 7,
+    "response": "BİLGİ YOK",
+    "ttft_ms": 403.7047000019811
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 54.794520547945204,
+    "id": "w3-en-first_two_sections",
+    "input_tokens": 253,
+    "latency_ms": 437.1326999971643,
+    "output_tokens": 3,
+    "response": "NO INFORMATION",
+    "ttft_ms": 400.2916000026744
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 58.18802490447466,
+    "id": "w3-tr-first_two_sections",
+    "input_tokens": 382,
+    "latency_ms": 724.5913999795448,
+    "output_tokens": 10,
+    "response": "MZ-97010.",
+    "ttft_ms": 569.8116999992635
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 55.105527084366564,
+    "id": "w4-en-first_two_sections",
+    "input_tokens": 253,
+    "latency_ms": 436.0545000236016,
+    "output_tokens": 3,
+    "response": "NO INFORMATION",
+    "ttft_ms": 399.5586000091862
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 58.24281429278663,
+    "id": "w7-tr-exact_section",
+    "input_tokens": 225,
+    "latency_ms": 490.71790001471527,
+    "output_tokens": 7,
+    "response": "BİLGİ YOK",
+    "ttft_ms": 387.3758999980055
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 58.26977611457133,
+    "id": "w4-tr-exact_section",
+    "input_tokens": 232,
+    "latency_ms": 542.8254999860656,
+    "output_tokens": 10,
+    "response": "MZ-53637.",
+    "ttft_ms": 388.15479999175295
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 55.463886077177996,
+    "id": "w2-en-full",
+    "input_tokens": 1233,
+    "latency_ms": 3133.6058000160847,
+    "output_tokens": 9,
+    "response": "MZ-23738",
+    "ttft_ms": 2988.980199996149
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 54.94807407000384,
+    "id": "w6-en-first_two_sections",
+    "input_tokens": 253,
+    "latency_ms": 436.3305000006221,
+    "output_tokens": 3,
+    "response": "NO INFORMATION",
+    "ttft_ms": 399.7058999957517
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 57.93146064522774,
+    "id": "w1-tr-first_two_sections",
+    "input_tokens": 382,
+    "latency_ms": 725.1660999900196,
+    "output_tokens": 10,
+    "response": "MZ-88928.",
+    "ttft_ms": 569.5609000104014
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 54.215887664680764,
+    "id": "w2-tr-full",
+    "input_tokens": 1892,
+    "latency_ms": 5979.0101000107825,
+    "output_tokens": 10,
+    "response": "MZ-23738.",
+    "ttft_ms": 5812.567699991632
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 58.316216443877124,
+    "id": "w0-tr-exact_section",
+    "input_tokens": 231,
+    "latency_ms": 544.8035000008531,
+    "output_tokens": 10,
+    "response": "MZ-68482.",
+    "ttft_ms": 390.2654999983497
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 55.98790661217177,
+    "id": "w5-en-exact_section",
+    "input_tokens": 152,
+    "latency_ms": 347.5507000111975,
+    "output_tokens": 3,
+    "response": "NO INFORMATION",
+    "ttft_ms": 311.59590001334436
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 55.783337517083645,
+    "id": "w5-en-first_two_sections",
+    "input_tokens": 250,
+    "latency_ms": 450.19989999127574,
+    "output_tokens": 3,
+    "response": "NO INFORMATION",
+    "ttft_ms": 414.13389999070205
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 55.71806658308956,
+    "id": "w7-en-exact_section",
+    "input_tokens": 153,
+    "latency_ms": 326.9486000062898,
+    "output_tokens": 3,
+    "response": "NO INFORMATION",
+    "ttft_ms": 290.90520000318065
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 58.670908356041146,
+    "id": "w6-en-exact_section",
+    "input_tokens": 156,
+    "latency_ms": 445.5037000006996,
+    "output_tokens": 10,
+    "response": "MZ-57905.",
+    "ttft_ms": 291.86060000211
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 54.9661957895894,
+    "id": "w7-en-first_two_sections",
+    "input_tokens": 250,
+    "latency_ms": 432.65239999163896,
+    "output_tokens": 3,
+    "response": "NO INFORMATION",
+    "ttft_ms": 396.0757000022568
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 57.77489616567273,
+    "id": "w7-tr-first_two_sections",
+    "input_tokens": 375,
+    "latency_ms": 726.2079000065569,
+    "output_tokens": 10,
+    "response": "MZ-18100.",
+    "ttft_ms": 570.3084999986459
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 58.604814711110826,
+    "id": "w2-tr-exact_section",
+    "input_tokens": 232,
+    "latency_ms": 542.5399000232574,
+    "output_tokens": 10,
+    "response": "MZ-23738.",
+    "ttft_ms": 388.7809000152629
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 54.83825760576167,
+    "id": "w4-tr-full",
+    "input_tokens": 1892,
+    "latency_ms": 5979.53600002802,
+    "output_tokens": 10,
+    "response": "MZ-53637.",
+    "ttft_ms": 5815.1140000263695
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 53.70921829216622,
+    "id": "w0-tr-full",
+    "input_tokens": 1892,
+    "latency_ms": 5967.233999981545,
+    "output_tokens": 10,
+    "response": "MZ-68482.",
+    "ttft_ms": 5799.455599975772
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 56.950851415228655,
+    "id": "w2-en-first_two_sections",
+    "input_tokens": 253,
+    "latency_ms": 538.4969000006095,
+    "output_tokens": 9,
+    "response": "MZ-23738",
+    "ttft_ms": 397.81299998867325
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 54.15944540727904,
+    "id": "w1-en-exact_section",
+    "input_tokens": 153,
+    "latency_ms": 329.3540999875404,
+    "output_tokens": 3,
+    "response": "NO INFORMATION",
+    "ttft_ms": 292.27459998219274
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 54.66206695495846,
+    "id": "w1-tr-full",
+    "input_tokens": 1885,
+    "latency_ms": 5925.0135999755,
+    "output_tokens": 10,
+    "response": "MZ-88928.",
+    "ttft_ms": 5759.915999980876
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 56.914656472619306,
+    "id": "w5-tr-first_two_sections",
+    "input_tokens": 375,
+    "latency_ms": 668.5626999824308,
+    "output_tokens": 7,
+    "response": "BİLGİ YOK",
+    "ttft_ms": 562.7042999840342
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 57.362107866257055,
+    "id": "w6-tr-first_two_sections",
+    "input_tokens": 382,
+    "latency_ms": 725.8527000085451,
+    "output_tokens": 10,
+    "response": "MZ-38955.",
+    "ttft_ms": 568.6173000140116
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 53.42165713980447,
+    "id": "w1-en-full",
+    "input_tokens": 1230,
+    "latency_ms": 2997.500500001479,
+    "output_tokens": 3,
+    "response": "NO INFORMATION",
+    "ttft_ms": 2959.7624000161886
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 58.51260946734022,
+    "id": "w0-en-exact_section",
+    "input_tokens": 155,
+    "latency_ms": 445.9093000041321,
+    "output_tokens": 10,
+    "response": "MZ-68482.",
+    "ttft_ms": 291.77129999152385
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 52.893261398497835,
+    "id": "w3-en-full",
+    "input_tokens": 1230,
+    "latency_ms": 2994.7647000080906,
+    "output_tokens": 3,
+    "response": "NO INFORMATION",
+    "ttft_ms": 2956.596600008197
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 56.12722170252572,
+    "id": "w0-en-full",
+    "input_tokens": 1233,
+    "latency_ms": 3139.4759000104386,
+    "output_tokens": 10,
+    "response": "MZ-68482.",
+    "ttft_ms": 2978.841800009832
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 58.01810164771409,
+    "id": "w5-tr-exact_section",
+    "input_tokens": 224,
+    "latency_ms": 486.98429999058135,
+    "output_tokens": 7,
+    "response": "BİLGİ YOK",
+    "ttft_ms": 383.3675000059884
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 58.728718996130425,
+    "id": "w6-tr-exact_section",
+    "input_tokens": 232,
+    "latency_ms": 557.4211000057403,
+    "output_tokens": 10,
+    "response": "MZ-57905.",
+    "ttft_ms": 403.0636000097729
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 56.24217882200757,
+    "id": "w4-en-full",
+    "input_tokens": 1233,
+    "latency_ms": 3116.3372000155505,
+    "output_tokens": 9,
+    "response": "MZ-53637",
+    "ttft_ms": 2973.79990000627
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 55.901836375324926,
+    "id": "w1-en-first_two_sections",
+    "input_tokens": 253,
+    "latency_ms": 435.01869999454357,
+    "output_tokens": 3,
+    "response": "NO INFORMATION",
+    "ttft_ms": 399.08099998137914
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 54.3685097591475,
+    "id": "w7-tr-full",
+    "input_tokens": 1885,
+    "latency_ms": 5920.732500002487,
+    "output_tokens": 10,
+    "response": "MZ-18100.",
+    "ttft_ms": 5754.76839998737
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 54.40466187502645,
+    "id": "w6-tr-full",
+    "input_tokens": 1892,
+    "latency_ms": 5956.015900010243,
+    "output_tokens": 10,
+    "response": "MZ-57905.",
+    "ttft_ms": 5790.337100013858
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 56.36144595289592,
+    "id": "w6-en-full",
+    "input_tokens": 1233,
+    "latency_ms": 3135.2533000172116,
+    "output_tokens": 9,
+    "response": "MZ-57905",
+    "ttft_ms": 2993.1163000001106
+  }
+]
