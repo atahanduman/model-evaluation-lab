@@ -1,0 +1,752 @@
+[
+  {
+    "cache_tokens": 0,
+    "decode_tps": 50.8336722244815,
+    "first_visible_fragment": " bilgi",
+    "id": "mb20-tr",
+    "input_tokens": 32,
+    "latency_ms": 156.73059999244288,
+    "output_tokens": 3,
+    "response": "bilgi yok",
+    "stop_metadata": {
+      "stop_type": "eos",
+      "stopping_word": ""
+    },
+    "ttft_ms": 117.09980000159703
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 49.41932295527551,
+    "first_visible_fragment": " Bilgi",
+    "id": "mb25-tr",
+    "input_tokens": 39,
+    "latency_ms": 179.77519999840297,
+    "output_tokens": 3,
+    "response": "Bilgi Yok",
+    "stop_metadata": {
+      "stop_type": "eos",
+      "stopping_word": ""
+    },
+    "ttft_ms": 138.86140001704916
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": null,
+    "first_visible_fragment": null,
+    "id": "mb15-en",
+    "input_tokens": 50,
+    "latency_ms": 145.33819997450337,
+    "output_tokens": 1,
+    "response": "",
+    "stop_metadata": {
+      "stop_type": "word",
+      "stopping_word": "\n"
+    },
+    "ttft_ms": null
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": null,
+    "first_visible_fragment": null,
+    "id": "mb12-en",
+    "input_tokens": 44,
+    "latency_ms": 131.25960002071224,
+    "output_tokens": 1,
+    "response": "",
+    "stop_metadata": {
+      "stop_type": "word",
+      "stopping_word": "\n"
+    },
+    "ttft_ms": null
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": null,
+    "first_visible_fragment": null,
+    "id": "mb11-en",
+    "input_tokens": 46,
+    "latency_ms": 132.80439999653026,
+    "output_tokens": 1,
+    "response": "",
+    "stop_metadata": {
+      "stop_type": "word",
+      "stopping_word": "\n"
+    },
+    "ttft_ms": null
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 47.616780153326026,
+    "first_visible_fragment": " Park",
+    "id": "mb08-en",
+    "input_tokens": 42,
+    "latency_ms": 152.27759999106638,
+    "output_tokens": 2,
+    "response": "Park",
+    "stop_metadata": {
+      "stop_type": "word",
+      "stopping_word": "\n"
+    },
+    "ttft_ms": 130.9093999734614
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 51.58273010196186,
+    "first_visible_fragment": " Yağmur",
+    "id": "mb09-tr",
+    "input_tokens": 34,
+    "latency_ms": 217.7118999825325,
+    "output_tokens": 4,
+    "response": "Yağmur, otobüs",
+    "stop_metadata": {
+      "stop_type": "word",
+      "stopping_word": "\n"
+    },
+    "ttft_ms": 159.19199999189004
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 43.57298474945534,
+    "first_visible_fragment": " yeşil",
+    "id": "mb02-tr",
+    "input_tokens": 40,
+    "latency_ms": 160.71060000103898,
+    "output_tokens": 2,
+    "response": "yeşil",
+    "stop_metadata": {
+      "stop_type": "word",
+      "stopping_word": "\n"
+    },
+    "ttft_ms": 137.2762000246439
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 50.77559724796262,
+    "first_visible_fragment": " Sandaly",
+    "id": "mb16-tr",
+    "input_tokens": 30,
+    "latency_ms": 153.63699998124503,
+    "output_tokens": 3,
+    "response": "Sandalyeler",
+    "stop_metadata": {
+      "stop_type": "word",
+      "stopping_word": "\n"
+    },
+    "ttft_ms": 113.84849998285063
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 50.57401507105649,
+    "first_visible_fragment": " Bilgi",
+    "id": "mb11-tr",
+    "input_tokens": 42,
+    "latency_ms": 179.14029999519698,
+    "output_tokens": 3,
+    "response": "Bilgi Yok",
+    "stop_metadata": {
+      "stop_type": "word",
+      "stopping_word": "\n"
+    },
+    "ttft_ms": 139.19409998925403
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 51.23038303249714,
+    "first_visible_fragment": " Pazar",
+    "id": "mb08-tr",
+    "input_tokens": 38,
+    "latency_ms": 195.5090000119526,
+    "output_tokens": 4,
+    "response": "Pazar, park",
+    "stop_metadata": {
+      "stop_type": "word",
+      "stopping_word": "\n"
+    },
+    "ttft_ms": 136.44250002107583
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 47.44283138817725,
+    "first_visible_fragment": " chairs",
+    "id": "mb16-en",
+    "input_tokens": 32,
+    "latency_ms": 158.18269998999313,
+    "output_tokens": 2,
+    "response": "chairs",
+    "stop_metadata": {
+      "stop_type": "eos",
+      "stopping_word": ""
+    },
+    "ttft_ms": 136.7669999890495
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 51.399787547544804,
+    "first_visible_fragment": " The",
+    "id": "mb02-en",
+    "input_tokens": 48,
+    "latency_ms": 198.70019998052157,
+    "output_tokens": 4,
+    "response": "The blue one",
+    "stop_metadata": {
+      "stop_type": "eos",
+      "stopping_word": ""
+    },
+    "ttft_ms": 140.07709998986684
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 50.54078641463661,
+    "first_visible_fragment": " Bilgi",
+    "id": "mb15-tr",
+    "input_tokens": 46,
+    "latency_ms": 182.78690002625808,
+    "output_tokens": 3,
+    "response": "Bilgi yok",
+    "stop_metadata": {
+      "stop_type": "word",
+      "stopping_word": "\n"
+    },
+    "ttft_ms": 142.93280002311803
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 52.24319205903481,
+    "first_visible_fragment": " Haz",
+    "id": "mb07-tr",
+    "input_tokens": 38,
+    "latency_ms": 213.99119999841787,
+    "output_tokens": 5,
+    "response": "Haz 2023",
+    "stop_metadata": {
+      "stop_type": "eos",
+      "stopping_word": ""
+    },
+    "ttft_ms": 137.08719998248853
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 48.005376602179446,
+    "first_visible_fragment": " Çarşamba",
+    "id": "mb03-tr",
+    "input_tokens": 37,
+    "latency_ms": 176.10769998282194,
+    "output_tokens": 2,
+    "response": "Çarşamba",
+    "stop_metadata": {
+      "stop_type": "word",
+      "stopping_word": "\n"
+    },
+    "ttft_ms": 154.84879998257384
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 49.17871545195239,
+    "first_visible_fragment": "09",
+    "id": "mb22-tr",
+    "input_tokens": 35,
+    "latency_ms": 179.8084000183735,
+    "output_tokens": 3,
+    "response": "09",
+    "stop_metadata": {
+      "stop_type": "word",
+      "stopping_word": "\n"
+    },
+    "ttft_ms": 160.9327000041958
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": null,
+    "first_visible_fragment": null,
+    "id": "mb20-en",
+    "input_tokens": 36,
+    "latency_ms": 136.50680001592264,
+    "output_tokens": 1,
+    "response": "",
+    "stop_metadata": {
+      "stop_type": "eos",
+      "stopping_word": ""
+    },
+    "ttft_ms": null
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 50.415931434333245,
+    "first_visible_fragment": "12",
+    "id": "mb24-en",
+    "input_tokens": 44,
+    "latency_ms": 173.5900999919977,
+    "output_tokens": 3,
+    "response": "12",
+    "stop_metadata": {
+      "stop_type": "word",
+      "stopping_word": "\n"
+    },
+    "ttft_ms": 154.66299999388866
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 47.049967065023054,
+    "first_visible_fragment": " tree",
+    "id": "mb19-en",
+    "input_tokens": 32,
+    "latency_ms": 156.52930000214837,
+    "output_tokens": 2,
+    "response": "tree",
+    "stop_metadata": {
+      "stop_type": "word",
+      "stopping_word": "\n"
+    },
+    "ttft_ms": 135.0574000098277
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 49.6709300881659,
+    "first_visible_fragment": " Bilgi",
+    "id": "mb13-tr",
+    "input_tokens": 40,
+    "latency_ms": 195.1600999746006,
+    "output_tokens": 3,
+    "response": "Bilgi yok",
+    "stop_metadata": {
+      "stop_type": "word",
+      "stopping_word": "\n"
+    },
+    "ttft_ms": 154.52989999903366
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 44.99842505512307,
+    "first_visible_fragment": " ellerini",
+    "id": "mb04-tr",
+    "input_tokens": 38,
+    "latency_ms": 176.97219998808578,
+    "output_tokens": 2,
+    "response": "ellerini",
+    "stop_metadata": {
+      "stop_type": "word",
+      "stopping_word": "\n"
+    },
+    "ttft_ms": 154.43920000689104
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": null,
+    "first_visible_fragment": null,
+    "id": "mb13-en",
+    "input_tokens": 49,
+    "latency_ms": 145.88280001771636,
+    "output_tokens": 1,
+    "response": "",
+    "stop_metadata": {
+      "stop_type": "word",
+      "stopping_word": "\n"
+    },
+    "ttft_ms": null
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 42.81188457915918,
+    "first_visible_fragment": " Kapalı",
+    "id": "mb17-tr",
+    "input_tokens": 33,
+    "latency_ms": 161.18250001454726,
+    "output_tokens": 2,
+    "response": "Kapalı",
+    "stop_metadata": {
+      "stop_type": "word",
+      "stopping_word": "\n"
+    },
+    "ttft_ms": 137.39310001255944
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 52.81132274759709,
+    "first_visible_fragment": " May",
+    "id": "mb07-en",
+    "input_tokens": 43,
+    "latency_ms": 256.7079000000376,
+    "output_tokens": 7,
+    "response": "May 2023 - Online",
+    "stop_metadata": {
+      "stop_type": "word",
+      "stopping_word": "\n"
+    },
+    "ttft_ms": 142.7626000076998
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 48.41208365608056,
+    "first_visible_fragment": " Tuesday",
+    "id": "mb03-en",
+    "input_tokens": 46,
+    "latency_ms": 180.9149000036996,
+    "output_tokens": 2,
+    "response": "Tuesday",
+    "stop_metadata": {
+      "stop_type": "eos",
+      "stopping_word": ""
+    },
+    "ttft_ms": 159.9802999990061
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 47.92485382919582,
+    "first_visible_fragment": " rain",
+    "id": "mb09-en",
+    "input_tokens": 38,
+    "latency_ms": 156.95750000304542,
+    "output_tokens": 2,
+    "response": "rain",
+    "stop_metadata": {
+      "stop_type": "word",
+      "stopping_word": "\n"
+    },
+    "ttft_ms": 135.64280001446605
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 47.51045229950589,
+    "first_visible_fragment": " beyaz",
+    "id": "mb05-tr",
+    "input_tokens": 43,
+    "latency_ms": 178.45649999799207,
+    "output_tokens": 2,
+    "response": "beyaz",
+    "stop_metadata": {
+      "stop_type": "word",
+      "stopping_word": "\n"
+    },
+    "ttft_ms": 157.0802000060212
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 48.17651876475406,
+    "first_visible_fragment": " Blue",
+    "id": "mb05-en",
+    "input_tokens": 54,
+    "latency_ms": 165.32410000218078,
+    "output_tokens": 2,
+    "response": "Blue",
+    "stop_metadata": {
+      "stop_type": "eos",
+      "stopping_word": ""
+    },
+    "ttft_ms": 144.30189999984577
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 48.20903437304151,
+    "first_visible_fragment": " closed",
+    "id": "mb17-en",
+    "input_tokens": 37,
+    "latency_ms": 175.28359999414533,
+    "output_tokens": 2,
+    "response": "closed",
+    "stop_metadata": {
+      "stop_type": "eos",
+      "stopping_word": ""
+    },
+    "ttft_ms": 154.26429998478852
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 51.829584326733695,
+    "first_visible_fragment": " a",
+    "id": "mb01-en",
+    "input_tokens": 51,
+    "latency_ms": 201.36649999767542,
+    "output_tokens": 4,
+    "response": "a raincoat",
+    "stop_metadata": {
+      "stop_type": "word",
+      "stopping_word": "\n"
+    },
+    "ttft_ms": 143.16480001434684
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 43.73879193456677,
+    "first_visible_fragment": " vapur",
+    "id": "mb23-tr",
+    "input_tokens": 39,
+    "latency_ms": 178.46980001195334,
+    "output_tokens": 2,
+    "response": "vapur",
+    "stop_metadata": {
+      "stop_type": "word",
+      "stopping_word": "\n"
+    },
+    "ttft_ms": 155.29910000623204
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 52.65541244984572,
+    "first_visible_fragment": " Şems",
+    "id": "mb01-tr",
+    "input_tokens": 47,
+    "latency_ms": 237.69699997501448,
+    "output_tokens": 6,
+    "response": "Şemsiyeyi eve geri götür.",
+    "stop_metadata": {
+      "stop_type": "word",
+      "stopping_word": "\n"
+    },
+    "ttft_ms": 142.40369998151436
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 51.638667033874974,
+    "first_visible_fragment": "8",
+    "id": "mb10-en",
+    "input_tokens": 41,
+    "latency_ms": 197.26909999735653,
+    "output_tokens": 4,
+    "response": "8th",
+    "stop_metadata": {
+      "stop_type": "word",
+      "stopping_word": "\n"
+    },
+    "ttft_ms": 160.0674000219442
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 47.961630695443645,
+    "first_visible_fragment": " Ferry",
+    "id": "mb23-en",
+    "input_tokens": 43,
+    "latency_ms": 160.43819999322295,
+    "output_tokens": 2,
+    "response": "Ferry",
+    "stop_metadata": {
+      "stop_type": "word",
+      "stopping_word": "\n"
+    },
+    "ttft_ms": 139.24299998325296
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 51.71522151353214,
+    "first_visible_fragment": "10",
+    "id": "mb22-en",
+    "input_tokens": 40,
+    "latency_ms": 219.8072999890428,
+    "output_tokens": 4,
+    "response": "10am",
+    "stop_metadata": {
+      "stop_type": "word",
+      "stopping_word": "\n"
+    },
+    "ttft_ms": 182.3858999996446
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 48.0607487864661,
+    "first_visible_fragment": " Bilgi",
+    "id": "mb12-tr",
+    "input_tokens": 40,
+    "latency_ms": 180.49520000931807,
+    "output_tokens": 3,
+    "response": "Bilgi Yok",
+    "stop_metadata": {
+      "stop_type": "word",
+      "stopping_word": "\n"
+    },
+    "ttft_ms": 138.56970000779256
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 48.262548262548265,
+    "first_visible_fragment": " fresh",
+    "id": "mb18-en",
+    "input_tokens": 36,
+    "latency_ms": 179.40759999328293,
+    "output_tokens": 2,
+    "response": "fresh",
+    "stop_metadata": {
+      "stop_type": "word",
+      "stopping_word": "\n"
+    },
+    "ttft_ms": 158.3700999908615
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 50.79365079365079,
+    "first_visible_fragment": "1",
+    "id": "mb25-en",
+    "input_tokens": 43,
+    "latency_ms": 202.366899990011,
+    "output_tokens": 3,
+    "response": "1",
+    "stop_metadata": {
+      "stop_type": "word",
+      "stopping_word": "\n"
+    },
+    "ttft_ms": 183.4713999996893
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 49.911407252127475,
+    "first_visible_fragment": "4",
+    "id": "mb24-tr",
+    "input_tokens": 37,
+    "latency_ms": 176.8562999786809,
+    "output_tokens": 3,
+    "response": "4",
+    "stop_metadata": {
+      "stop_type": "word",
+      "stopping_word": "\n"
+    },
+    "ttft_ms": 157.7390999882482
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 46.842795578040096,
+    "first_visible_fragment": " red",
+    "id": "mb21-en",
+    "input_tokens": 44,
+    "latency_ms": 176.55209999065846,
+    "output_tokens": 2,
+    "response": "red",
+    "stop_metadata": {
+      "stop_type": "eos",
+      "stopping_word": ""
+    },
+    "ttft_ms": 154.77749999263324
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 51.604247029530526,
+    "first_visible_fragment": " Saturday",
+    "id": "mb06-en",
+    "input_tokens": 44,
+    "latency_ms": 216.79049998056144,
+    "output_tokens": 5,
+    "response": "Saturday - no information",
+    "stop_metadata": {
+      "stop_type": "word",
+      "stopping_word": "\n"
+    },
+    "ttft_ms": 138.84149998193607
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 48.74125703701898,
+    "first_visible_fragment": " No",
+    "id": "mb14-en",
+    "input_tokens": 46,
+    "latency_ms": 181.23479999485426,
+    "output_tokens": 3,
+    "response": "No information",
+    "stop_metadata": {
+      "stop_type": "word",
+      "stopping_word": "\n"
+    },
+    "ttft_ms": 139.77939999313094
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 50.58168942842691,
+    "first_visible_fragment": " bilgi",
+    "id": "mb18-tr",
+    "input_tokens": 31,
+    "latency_ms": 149.93740001227707,
+    "output_tokens": 3,
+    "response": "bilgi yok",
+    "stop_metadata": {
+      "stop_type": "eos",
+      "stopping_word": ""
+    },
+    "ttft_ms": 109.94640001445077
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 48.12782750986621,
+    "first_visible_fragment": " Ağaç",
+    "id": "mb19-tr",
+    "input_tokens": 29,
+    "latency_ms": 129.2556000116747,
+    "output_tokens": 2,
+    "response": "Ağaç",
+    "stop_metadata": {
+      "stop_type": "word",
+      "stopping_word": "\n"
+    },
+    "ttft_ms": 107.9858000157401
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 51.47607649344967,
+    "first_visible_fragment": " Bilgi",
+    "id": "mb14-tr",
+    "input_tokens": 40,
+    "latency_ms": 174.8370999994222,
+    "output_tokens": 3,
+    "response": "Bilgi Yok",
+    "stop_metadata": {
+      "stop_type": "word",
+      "stopping_word": "\n"
+    },
+    "ttft_ms": 135.6429000152275
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 52.15214519157222,
+    "first_visible_fragment": " Cuma",
+    "id": "mb06-tr",
+    "input_tokens": 39,
+    "latency_ms": 193.13709999551065,
+    "output_tokens": 4,
+    "response": "Cuma, Onarım",
+    "stop_metadata": {
+      "stop_type": "word",
+      "stopping_word": "\n"
+    },
+    "ttft_ms": 135.28599997516721
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 51.53443788811874,
+    "first_visible_fragment": " Ağustos",
+    "id": "mb10-tr",
+    "input_tokens": 38,
+    "latency_ms": 212.90539999608882,
+    "output_tokens": 5,
+    "response": "Ağustos, Ücretsiz Teslimat",
+    "stop_metadata": {
+      "stop_type": "word",
+      "stopping_word": "\n"
+    },
+    "ttft_ms": 134.88920000963844
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 48.657065005838845,
+    "first_visible_fragment": " hands",
+    "id": "mb04-en",
+    "input_tokens": 43,
+    "latency_ms": 161.95609999704175,
+    "output_tokens": 2,
+    "response": "hands",
+    "stop_metadata": {
+      "stop_type": "word",
+      "stopping_word": "\n"
+    },
+    "ttft_ms": 141.04290000977926
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 52.442051533055974,
+    "first_visible_fragment": " Çek",
+    "id": "mb21-tr",
+    "input_tokens": 41,
+    "latency_ms": 195.3067000140436,
+    "output_tokens": 4,
+    "response": "Çekmeceler",
+    "stop_metadata": {
+      "stop_type": "word",
+      "stopping_word": "\n"
+    },
+    "ttft_ms": 137.76150002377108
+  }
+]

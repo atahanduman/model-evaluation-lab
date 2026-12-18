@@ -1,0 +1,542 @@
+{
+  "mb01-en": {
+    "group": "inference",
+    "lang": "en",
+    "atoms": [
+      [
+        "umbrella"
+      ]
+    ],
+    "canonical": "umbrella"
+  },
+  "mb01-tr": {
+    "group": "inference",
+    "lang": "tr",
+    "atoms": [
+      [
+        "\u015femsiye"
+      ]
+    ],
+    "canonical": "\u015femsiye"
+  },
+  "mb02-en": {
+    "group": "inference",
+    "lang": "en",
+    "atoms": [
+      [
+        "green"
+      ]
+    ],
+    "canonical": "green"
+  },
+  "mb02-tr": {
+    "group": "inference",
+    "lang": "tr",
+    "atoms": [
+      [
+        "ye\u015fil"
+      ]
+    ],
+    "canonical": "ye\u015fil"
+  },
+  "mb03-en": {
+    "group": "inference",
+    "lang": "en",
+    "atoms": [
+      [
+        "wednesday"
+      ]
+    ],
+    "canonical": "wednesday"
+  },
+  "mb03-tr": {
+    "group": "inference",
+    "lang": "tr",
+    "atoms": [
+      [
+        "\u00e7ar\u015famba"
+      ]
+    ],
+    "canonical": "\u00e7ar\u015famba"
+  },
+  "mb04-en": {
+    "group": "inference",
+    "lang": "en",
+    "atoms": [
+      [
+        "hands",
+        "hand"
+      ]
+    ],
+    "canonical": "hands"
+  },
+  "mb04-tr": {
+    "group": "inference",
+    "lang": "tr",
+    "atoms": [
+      [
+        "eller",
+        "el",
+        "ellerini"
+      ]
+    ],
+    "canonical": "eller"
+  },
+  "mb05-en": {
+    "group": "inference",
+    "lang": "en",
+    "atoms": [
+      [
+        "blue"
+      ]
+    ],
+    "canonical": "blue"
+  },
+  "mb05-tr": {
+    "group": "inference",
+    "lang": "tr",
+    "atoms": [
+      [
+        "mavi"
+      ]
+    ],
+    "canonical": "mavi"
+  },
+  "mb06-en": {
+    "group": "summary",
+    "lang": "en",
+    "atoms": [
+      [
+        "friday"
+      ],
+      [
+        "repairs",
+        "repair"
+      ]
+    ],
+    "canonical": "friday, repairs"
+  },
+  "mb06-tr": {
+    "group": "summary",
+    "lang": "tr",
+    "atoms": [
+      [
+        "cuma"
+      ],
+      [
+        "onar\u0131m",
+        "tamirat"
+      ]
+    ],
+    "canonical": "cuma, onar\u0131m"
+  },
+  "mb07-en": {
+    "group": "summary",
+    "lang": "en",
+    "atoms": [
+      [
+        "june"
+      ],
+      [
+        "online",
+        "remote"
+      ]
+    ],
+    "canonical": "june, online"
+  },
+  "mb07-tr": {
+    "group": "summary",
+    "lang": "tr",
+    "atoms": [
+      [
+        "haziran"
+      ],
+      [
+        "\u00e7evrimi\u00e7i",
+        "uzaktan"
+      ]
+    ],
+    "canonical": "haziran, \u00e7evrimi\u00e7i"
+  },
+  "mb08-en": {
+    "group": "summary",
+    "lang": "en",
+    "atoms": [
+      [
+        "park"
+      ],
+      [
+        "sunday"
+      ]
+    ],
+    "canonical": "park, sunday"
+  },
+  "mb08-tr": {
+    "group": "summary",
+    "lang": "tr",
+    "atoms": [
+      [
+        "park"
+      ],
+      [
+        "pazar"
+      ]
+    ],
+    "canonical": "park, pazar"
+  },
+  "mb09-en": {
+    "group": "summary",
+    "lang": "en",
+    "atoms": [
+      [
+        "bus"
+      ],
+      [
+        "rain"
+      ]
+    ],
+    "canonical": "bus, rain"
+  },
+  "mb09-tr": {
+    "group": "summary",
+    "lang": "tr",
+    "atoms": [
+      [
+        "otob\u00fcs"
+      ],
+      [
+        "ya\u011fmur"
+      ]
+    ],
+    "canonical": "otob\u00fcs, ya\u011fmur"
+  },
+  "mb10-en": {
+    "group": "summary",
+    "lang": "en",
+    "atoms": [
+      [
+        "august"
+      ],
+      [
+        "free delivery"
+      ]
+    ],
+    "canonical": "august, free delivery"
+  },
+  "mb10-tr": {
+    "group": "summary",
+    "lang": "tr",
+    "atoms": [
+      [
+        "a\u011fustos"
+      ],
+      [
+        "\u00fccretsiz teslimat",
+        "bedava teslimat"
+      ]
+    ],
+    "canonical": "a\u011fustos, \u00fccretsiz teslimat"
+  },
+  "mb11-en": {
+    "group": "arithmetic",
+    "lang": "en",
+    "atoms": [
+      [
+        "8"
+      ]
+    ],
+    "canonical": "8"
+  },
+  "mb11-tr": {
+    "group": "arithmetic",
+    "lang": "tr",
+    "atoms": [
+      [
+        "8"
+      ]
+    ],
+    "canonical": "8"
+  },
+  "mb12-en": {
+    "group": "arithmetic",
+    "lang": "en",
+    "atoms": [
+      [
+        "21"
+      ]
+    ],
+    "canonical": "21"
+  },
+  "mb12-tr": {
+    "group": "arithmetic",
+    "lang": "tr",
+    "atoms": [
+      [
+        "21"
+      ]
+    ],
+    "canonical": "21"
+  },
+  "mb13-en": {
+    "group": "arithmetic",
+    "lang": "en",
+    "atoms": [
+      [
+        "45"
+      ]
+    ],
+    "canonical": "45"
+  },
+  "mb13-tr": {
+    "group": "arithmetic",
+    "lang": "tr",
+    "atoms": [
+      [
+        "45"
+      ]
+    ],
+    "canonical": "45"
+  },
+  "mb14-en": {
+    "group": "arithmetic",
+    "lang": "en",
+    "atoms": [
+      [
+        "9"
+      ]
+    ],
+    "canonical": "9"
+  },
+  "mb14-tr": {
+    "group": "arithmetic",
+    "lang": "tr",
+    "atoms": [
+      [
+        "9"
+      ]
+    ],
+    "canonical": "9"
+  },
+  "mb15-en": {
+    "group": "arithmetic",
+    "lang": "en",
+    "atoms": [
+      [
+        "26"
+      ]
+    ],
+    "canonical": "26"
+  },
+  "mb15-tr": {
+    "group": "arithmetic",
+    "lang": "tr",
+    "atoms": [
+      [
+        "26"
+      ]
+    ],
+    "canonical": "26"
+  },
+  "mb16-en": {
+    "group": "transformation",
+    "lang": "en",
+    "atoms": [
+      [
+        "chairs"
+      ]
+    ],
+    "canonical": "chairs"
+  },
+  "mb16-tr": {
+    "group": "transformation",
+    "lang": "tr",
+    "atoms": [
+      [
+        "sandalyeler"
+      ]
+    ],
+    "canonical": "sandalyeler"
+  },
+  "mb17-en": {
+    "group": "transformation",
+    "lang": "en",
+    "atoms": [
+      [
+        "closed",
+        "shut"
+      ]
+    ],
+    "canonical": "closed"
+  },
+  "mb17-tr": {
+    "group": "transformation",
+    "lang": "tr",
+    "atoms": [
+      [
+        "kapal\u0131"
+      ]
+    ],
+    "canonical": "kapal\u0131"
+  },
+  "mb18-en": {
+    "group": "transformation",
+    "lang": "en",
+    "atoms": [
+      [
+        "fresh"
+      ]
+    ],
+    "canonical": "fresh"
+  },
+  "mb18-tr": {
+    "group": "transformation",
+    "lang": "tr",
+    "atoms": [
+      [
+        "taze"
+      ]
+    ],
+    "canonical": "taze"
+  },
+  "mb19-en": {
+    "group": "transformation",
+    "lang": "en",
+    "atoms": [
+      [
+        "tree"
+      ]
+    ],
+    "canonical": "tree"
+  },
+  "mb19-tr": {
+    "group": "transformation",
+    "lang": "tr",
+    "atoms": [
+      [
+        "a\u011fa\u00e7"
+      ]
+    ],
+    "canonical": "a\u011fa\u00e7"
+  },
+  "mb20-en": {
+    "group": "transformation",
+    "lang": "en",
+    "atoms": [
+      [
+        "room"
+      ]
+    ],
+    "canonical": "room"
+  },
+  "mb20-tr": {
+    "group": "transformation",
+    "lang": "tr",
+    "atoms": [
+      [
+        "oda"
+      ]
+    ],
+    "canonical": "oda"
+  },
+  "mb21-en": {
+    "group": "answerability",
+    "lang": "en",
+    "atoms": [
+      [
+        "2"
+      ]
+    ],
+    "canonical": "2"
+  },
+  "mb21-tr": {
+    "group": "answerability",
+    "lang": "tr",
+    "atoms": [
+      [
+        "2"
+      ]
+    ],
+    "canonical": "2"
+  },
+  "mb22-en": {
+    "group": "answerability",
+    "lang": "en",
+    "atoms": [
+      [
+        "no information"
+      ]
+    ],
+    "canonical": "no information"
+  },
+  "mb22-tr": {
+    "group": "answerability",
+    "lang": "tr",
+    "atoms": [
+      [
+        "bilgi yok"
+      ]
+    ],
+    "canonical": "bilgi yok"
+  },
+  "mb23-en": {
+    "group": "answerability",
+    "lang": "en",
+    "atoms": [
+      [
+        "ferry"
+      ]
+    ],
+    "canonical": "ferry"
+  },
+  "mb23-tr": {
+    "group": "answerability",
+    "lang": "tr",
+    "atoms": [
+      [
+        "vapur",
+        "vapura"
+      ]
+    ],
+    "canonical": "vapur"
+  },
+  "mb24-en": {
+    "group": "answerability",
+    "lang": "en",
+    "atoms": [
+      [
+        "no information"
+      ]
+    ],
+    "canonical": "no information"
+  },
+  "mb24-tr": {
+    "group": "answerability",
+    "lang": "tr",
+    "atoms": [
+      [
+        "bilgi yok"
+      ]
+    ],
+    "canonical": "bilgi yok"
+  },
+  "mb25-en": {
+    "group": "answerability",
+    "lang": "en",
+    "atoms": [
+      [
+        "no"
+      ]
+    ],
+    "canonical": "no"
+  },
+  "mb25-tr": {
+    "group": "answerability",
+    "lang": "tr",
+    "atoms": [
+      [
+        "hay\u0131r"
+      ]
+    ],
+    "canonical": "hay\u0131r"
+  }
+}

@@ -1,0 +1,752 @@
+[
+  {
+    "cache_tokens": 0,
+    "decode_tps": 52.34916895694281,
+    "first_visible_fragment": " o",
+    "id": "mb20-tr",
+    "input_tokens": 61,
+    "latency_ms": 192.4449999933131,
+    "output_tokens": 3,
+    "response": "oda",
+    "stop_metadata": {
+      "stop_type": "eos",
+      "stopping_word": ""
+    },
+    "ttft_ms": 153.86029999353923
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 57.21805801911084,
+    "first_visible_fragment": " B",
+    "id": "mb25-tr",
+    "input_tokens": 69,
+    "latency_ms": 310.29839999973774,
+    "output_tokens": 7,
+    "response": "BİLGİ YOK",
+    "stop_metadata": {
+      "stop_type": "eos",
+      "stopping_word": ""
+    },
+    "ttft_ms": 205.01489998423494
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 39.89414752855756,
+    "first_visible_fragment": "2",
+    "id": "mb15-en",
+    "input_tokens": 50,
+    "latency_ms": 211.30530000664294,
+    "output_tokens": 4,
+    "response": "26",
+    "stop_metadata": {
+      "stop_type": "eos",
+      "stopping_word": ""
+    },
+    "ttft_ms": 154.960799991386
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 52.776947029537496,
+    "first_visible_fragment": "2",
+    "id": "mb12-en",
+    "input_tokens": 42,
+    "latency_ms": 194.47379998746328,
+    "output_tokens": 4,
+    "response": "21",
+    "stop_metadata": {
+      "stop_type": "eos",
+      "stopping_word": ""
+    },
+    "ttft_ms": 158.25149999000132
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 48.966800509254725,
+    "first_visible_fragment": "8",
+    "id": "mb11-en",
+    "input_tokens": 45,
+    "latency_ms": 177.55510000279173,
+    "output_tokens": 3,
+    "response": "8",
+    "stop_metadata": {
+      "stop_type": "eos",
+      "stopping_word": ""
+    },
+    "ttft_ms": 159.12830000161193
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 55.06709007140366,
+    "first_visible_fragment": " park",
+    "id": "mb08-en",
+    "input_tokens": 40,
+    "latency_ms": 189.89729997701943,
+    "output_tokens": 4,
+    "response": "park, Sunday",
+    "stop_metadata": {
+      "stop_type": "eos",
+      "stopping_word": ""
+    },
+    "ttft_ms": 135.14089997624978
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 54.56132693147097,
+    "first_visible_fragment": " Ya",
+    "id": "mb09-tr",
+    "input_tokens": 68,
+    "latency_ms": 257.2525999858044,
+    "output_tokens": 4,
+    "response": "Yağmur",
+    "stop_metadata": {
+      "stop_type": "eos",
+      "stopping_word": ""
+    },
+    "ttft_ms": 201.8804999825079
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 57.518745882180696,
+    "first_visible_fragment": " Ye",
+    "id": "mb02-tr",
+    "input_tokens": 76,
+    "latency_ms": 400.782300013816,
+    "output_tokens": 12,
+    "response": "Yeşil sepet rafa sığıyor.",
+    "stop_metadata": {
+      "stop_type": "eos",
+      "stopping_word": ""
+    },
+    "ttft_ms": 209.12910002516583
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 56.5442953873991,
+    "first_visible_fragment": " Sand",
+    "id": "mb16-tr",
+    "input_tokens": 56,
+    "latency_ms": 228.2071000081487,
+    "output_tokens": 5,
+    "response": "Sandalyeler.",
+    "stop_metadata": {
+      "stop_type": "eos",
+      "stopping_word": ""
+    },
+    "ttft_ms": 157.12059999350458
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 58.18388694224279,
+    "first_visible_fragment": "8",
+    "id": "mb11-tr",
+    "input_tokens": 76,
+    "latency_ms": 366.03900001500733,
+    "output_tokens": 10,
+    "response": "8 kavanoz kalır.",
+    "stop_metadata": {
+      "stop_type": "eos",
+      "stopping_word": ""
+    },
+    "ttft_ms": 231.59260000102222
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 58.322640849177645,
+    "first_visible_fragment": " Park",
+    "id": "mb08-tr",
+    "input_tokens": 66,
+    "latency_ms": 322.70240000798367,
+    "output_tokens": 8,
+    "response": "Parkta, Pazar günü.",
+    "stop_metadata": {
+      "stop_type": "eos",
+      "stopping_word": ""
+    },
+    "ttft_ms": 202.39970000693575
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 53.45878327809259,
+    "first_visible_fragment": " chairs",
+    "id": "mb16-en",
+    "input_tokens": 30,
+    "latency_ms": 134.37459999113344,
+    "output_tokens": 2,
+    "response": "chairs",
+    "stop_metadata": {
+      "stop_type": "eos",
+      "stopping_word": ""
+    },
+    "ttft_ms": 115.33840000629425
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 57.66532327820955,
+    "first_visible_fragment": " The",
+    "id": "mb02-en",
+    "input_tokens": 46,
+    "latency_ms": 286.33269999409094,
+    "output_tokens": 10,
+    "response": "The green basket will fit under the shelf.",
+    "stop_metadata": {
+      "stop_type": "eos",
+      "stopping_word": ""
+    },
+    "ttft_ms": 130.06419999874197
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 57.918252523580996,
+    "first_visible_fragment": "1",
+    "id": "mb15-tr",
+    "input_tokens": 80,
+    "latency_ms": 332.3619000148028,
+    "output_tokens": 8,
+    "response": "16 bilet kaldı.",
+    "stop_metadata": {
+      "stop_type": "eos",
+      "stopping_word": ""
+    },
+    "ttft_ms": 229.9154000065755
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 55.92645670942711,
+    "first_visible_fragment": " Haz",
+    "id": "mb07-tr",
+    "input_tokens": 74,
+    "latency_ms": 351.0697000019718,
+    "output_tokens": 9,
+    "response": "Haziran, çevrimiçi.",
+    "stop_metadata": {
+      "stop_type": "eos",
+      "stopping_word": ""
+    },
+    "ttft_ms": 207.4426999897696
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 57.63893199492777,
+    "first_visible_fragment": " Nora",
+    "id": "mb03-tr",
+    "input_tokens": 74,
+    "latency_ms": 434.38629998127,
+    "output_tokens": 14,
+    "response": "Nora pazartesi veya çarşamba gelebilir.",
+    "stop_metadata": {
+      "stop_type": "eos",
+      "stopping_word": ""
+    },
+    "ttft_ms": 208.30249998834915
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 57.84693700468561,
+    "first_visible_fragment": "1",
+    "id": "mb22-tr",
+    "input_tokens": 64,
+    "latency_ms": 253.53429999086075,
+    "output_tokens": 7,
+    "response": "10:00",
+    "stop_metadata": {
+      "stop_type": "word",
+      "stopping_word": "\n"
+    },
+    "ttft_ms": 168.78529998939484
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 50.97879282218597,
+    "first_visible_fragment": " room",
+    "id": "mb20-en",
+    "input_tokens": 34,
+    "latency_ms": 146.88730001216754,
+    "output_tokens": 2,
+    "response": "room",
+    "stop_metadata": {
+      "stop_type": "eos",
+      "stopping_word": ""
+    },
+    "ttft_ms": 127.12270001065917
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 55.01306560308073,
+    "first_visible_fragment": " NO",
+    "id": "mb24-en",
+    "input_tokens": 42,
+    "latency_ms": 189.23339998582378,
+    "output_tokens": 3,
+    "response": "NO INFORMATION",
+    "stop_metadata": {
+      "stop_type": "eos",
+      "stopping_word": ""
+    },
+    "ttft_ms": 152.54769998136908
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 55.22726017562269,
+    "first_visible_fragment": " NO",
+    "id": "mb19-en",
+    "input_tokens": 30,
+    "latency_ms": 139.12920001894236,
+    "output_tokens": 3,
+    "response": "NO INFORMATION",
+    "stop_metadata": {
+      "stop_type": "eos",
+      "stopping_word": ""
+    },
+    "ttft_ms": 102.6109000085853
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 57.69619108978489,
+    "first_visible_fragment": "4",
+    "id": "mb13-tr",
+    "input_tokens": 72,
+    "latency_ms": 307.91730000055395,
+    "output_tokens": 7,
+    "response": "45 dakika.",
+    "stop_metadata": {
+      "stop_type": "eos",
+      "stopping_word": ""
+    },
+    "ttft_ms": 223.35279997787438
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 57.655646998651605,
+    "first_visible_fragment": " T",
+    "id": "mb04-tr",
+    "input_tokens": 71,
+    "latency_ms": 765.5770000128541,
+    "output_tokens": 32,
+    "response": "Tari sıcak tepsiyi fırın eldivenleriyle alıyor. Eldivenler, fırından çıkan yüksek sıcaklığı koruyarak T",
+    "stop_metadata": {
+      "stop_type": "limit",
+      "stopping_word": ""
+    },
+    "ttft_ms": 227.45530001702718
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 56.89145111127968,
+    "first_visible_fragment": "4",
+    "id": "mb13-en",
+    "input_tokens": 49,
+    "latency_ms": 202.38390000304207,
+    "output_tokens": 4,
+    "response": "45",
+    "stop_metadata": {
+      "stop_type": "eos",
+      "stopping_word": ""
+    },
+    "ttft_ms": 168.39159998926334
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 55.93884020137982,
+    "first_visible_fragment": " Kap",
+    "id": "mb17-tr",
+    "input_tokens": 62,
+    "latency_ms": 223.1069999979809,
+    "output_tokens": 4,
+    "response": "Kapalı",
+    "stop_metadata": {
+      "stop_type": "eos",
+      "stopping_word": ""
+    },
+    "ttft_ms": 169.40660000545904
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 55.869042963294035,
+    "first_visible_fragment": " June",
+    "id": "mb07-en",
+    "input_tokens": 41,
+    "latency_ms": 199.30290000047535,
+    "output_tokens": 4,
+    "response": "June, online",
+    "stop_metadata": {
+      "stop_type": "eos",
+      "stopping_word": ""
+    },
+    "ttft_ms": 145.35420000902377
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 52.50721974271462,
+    "first_visible_fragment": " Wednesday",
+    "id": "mb03-en",
+    "input_tokens": 44,
+    "latency_ms": 165.6743999919854,
+    "output_tokens": 2,
+    "response": "Wednesday",
+    "stop_metadata": {
+      "stop_type": "eos",
+      "stopping_word": ""
+    },
+    "ttft_ms": 146.1295000044629
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 56.58455618846429,
+    "first_visible_fragment": " bus",
+    "id": "mb09-en",
+    "input_tokens": 36,
+    "latency_ms": 181.00260000210255,
+    "output_tokens": 4,
+    "response": "bus, Rain",
+    "stop_metadata": {
+      "stop_type": "eos",
+      "stopping_word": ""
+    },
+    "ttft_ms": 127.28250000509433
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 56.037791886848495,
+    "first_visible_fragment": " M",
+    "id": "mb05-tr",
+    "input_tokens": 84,
+    "latency_ms": 392.7579000010155,
+    "output_tokens": 11,
+    "response": "Mavi askıya bakmalısın.",
+    "stop_metadata": {
+      "stop_type": "eos",
+      "stopping_word": ""
+    },
+    "ttft_ms": 213.7642000161577
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 56.935449434203974,
+    "first_visible_fragment": " The",
+    "id": "mb05-en",
+    "input_tokens": 52,
+    "latency_ms": 204.99379999819212,
+    "output_tokens": 5,
+    "response": "The blue hook.",
+    "stop_metadata": {
+      "stop_type": "eos",
+      "stopping_word": ""
+    },
+    "ttft_ms": 134.38189998851158
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 50.97879282218597,
+    "first_visible_fragment": " closed",
+    "id": "mb17-en",
+    "input_tokens": 34,
+    "latency_ms": 145.57009999407455,
+    "output_tokens": 2,
+    "response": "closed",
+    "stop_metadata": {
+      "stop_type": "eos",
+      "stopping_word": ""
+    },
+    "ttft_ms": 125.48389998846687
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 55.158719214539836,
+    "first_visible_fragment": " NO",
+    "id": "mb01-en",
+    "input_tokens": 49,
+    "latency_ms": 184.47350000496954,
+    "output_tokens": 3,
+    "response": "NO INFORMATION",
+    "stop_metadata": {
+      "stop_type": "eos",
+      "stopping_word": ""
+    },
+    "ttft_ms": 147.82280000508763
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 59.15759583530526,
+    "first_visible_fragment": " Ed",
+    "id": "mb23-tr",
+    "input_tokens": 69,
+    "latency_ms": 342.6804000046104,
+    "output_tokens": 8,
+    "response": "Eda vapura bindi.",
+    "stop_metadata": {
+      "stop_type": "eos",
+      "stopping_word": ""
+    },
+    "ttft_ms": 224.0524000080768
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 58.60091266195592,
+    "first_visible_fragment": " M",
+    "id": "mb01-tr",
+    "input_tokens": 87,
+    "latency_ms": 744.3535000202246,
+    "output_tokens": 32,
+    "response": "Mira şemsiyesini evde bıraktığı için işe vardığında sırılsıklamdı. Bu durumda, ş",
+    "stop_metadata": {
+      "stop_type": "limit",
+      "stopping_word": ""
+    },
+    "ttft_ms": 214.91080001578666
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 57.57317550606821,
+    "first_visible_fragment": " August",
+    "id": "mb10-en",
+    "input_tokens": 39,
+    "latency_ms": 213.64550001453608,
+    "output_tokens": 6,
+    "response": "August, free delivery.",
+    "stop_metadata": {
+      "stop_type": "eos",
+      "stopping_word": ""
+    },
+    "ttft_ms": 126.50930002564564
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 58.990669642418226,
+    "first_visible_fragment": " Ed",
+    "id": "mb23-en",
+    "input_tokens": 43,
+    "latency_ms": 230.62590000336058,
+    "output_tokens": 7,
+    "response": "Eda used a ferry.",
+    "stop_metadata": {
+      "stop_type": "eos",
+      "stopping_word": ""
+    },
+    "ttft_ms": 128.6790000158362
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 54.794520547945204,
+    "first_visible_fragment": " NO",
+    "id": "mb22-en",
+    "input_tokens": 38,
+    "latency_ms": 172.90450001019053,
+    "output_tokens": 3,
+    "response": "NO INFORMATION",
+    "stop_metadata": {
+      "stop_type": "eos",
+      "stopping_word": ""
+    },
+    "ttft_ms": 136.07649999903515
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 53.909324516163814,
+    "first_visible_fragment": "2",
+    "id": "mb12-tr",
+    "input_tokens": 69,
+    "latency_ms": 258.9510999969207,
+    "output_tokens": 4,
+    "response": "21",
+    "stop_metadata": {
+      "stop_type": "word",
+      "stopping_word": "\n"
+    },
+    "ttft_ms": 224.38729999703355
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 55.5926173004225,
+    "first_visible_fragment": " fresh",
+    "id": "mb18-en",
+    "input_tokens": 33,
+    "latency_ms": 163.8682000047993,
+    "output_tokens": 3,
+    "response": "fresh.",
+    "stop_metadata": {
+      "stop_type": "eos",
+      "stopping_word": ""
+    },
+    "ttft_ms": 127.35100000281818
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 51.86856505614772,
+    "first_visible_fragment": " NO",
+    "id": "mb25-en",
+    "input_tokens": 41,
+    "latency_ms": 172.5717000081204,
+    "output_tokens": 3,
+    "response": "NO INFORMATION",
+    "stop_metadata": {
+      "stop_type": "eos",
+      "stopping_word": ""
+    },
+    "ttft_ms": 133.72109999181703
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 49.98167338642498,
+    "first_visible_fragment": "1",
+    "id": "mb24-tr",
+    "input_tokens": 68,
+    "latency_ms": 285.572199994931,
+    "output_tokens": 4,
+    "response": "12",
+    "stop_metadata": {
+      "stop_type": "word",
+      "stopping_word": "\n"
+    },
+    "ttft_ms": 247.5202000059653
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 57.94270294431706,
+    "first_visible_fragment": " Drawer",
+    "id": "mb21-en",
+    "input_tokens": 42,
+    "latency_ms": 254.75809999625199,
+    "output_tokens": 8,
+    "response": "Drawer 2 contains the cable.",
+    "stop_metadata": {
+      "stop_type": "eos",
+      "stopping_word": ""
+    },
+    "ttft_ms": 133.49189999280497
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 56.53017769319189,
+    "first_visible_fragment": " Day",
+    "id": "mb06-en",
+    "input_tokens": 42,
+    "latency_ms": 197.95929998508655,
+    "output_tokens": 4,
+    "response": "Day: Friday",
+    "stop_metadata": {
+      "stop_type": "word",
+      "stopping_word": "\n"
+    },
+    "ttft_ms": 144.52349999919534
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 58.13164880733234,
+    "first_visible_fragment": "9",
+    "id": "mb14-en",
+    "input_tokens": 45,
+    "latency_ms": 257.8329000098165,
+    "output_tokens": 7,
+    "response": "9 pencils per box.",
+    "stop_metadata": {
+      "stop_type": "eos",
+      "stopping_word": ""
+    },
+    "ttft_ms": 173.6807000124827
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 53.047583682563264,
+    "first_visible_fragment": " T",
+    "id": "mb18-tr",
+    "input_tokens": 57,
+    "latency_ms": 194.6485000080429,
+    "output_tokens": 3,
+    "response": "Taze.",
+    "stop_metadata": {
+      "stop_type": "word",
+      "stopping_word": "\n"
+    },
+    "ttft_ms": 156.56090000993572
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 54.450413823145055,
+    "first_visible_fragment": " A",
+    "id": "mb19-tr",
+    "input_tokens": 56,
+    "latency_ms": 191.80659999256022,
+    "output_tokens": 4,
+    "response": "Ağaç",
+    "stop_metadata": {
+      "stop_type": "eos",
+      "stopping_word": ""
+    },
+    "ttft_ms": 136.30059998831712
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 56.30732903460177,
+    "first_visible_fragment": "3",
+    "id": "mb14-tr",
+    "input_tokens": 71,
+    "latency_ms": 755.898100003833,
+    "output_tokens": 32,
+    "response": "36 kalemi 4 kutuya eşit paylaştırdığımızda, her kutuya düşen kalem sayısı 36 /",
+    "stop_metadata": {
+      "stop_type": "limit",
+      "stopping_word": ""
+    },
+    "ttft_ms": 226.4687999850139
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 56.104578935135095,
+    "first_visible_fragment": " Gün",
+    "id": "mb06-tr",
+    "input_tokens": 78,
+    "latency_ms": 585.4292000003625,
+    "output_tokens": 22,
+    "response": "Gün: Cuma, Neden: Kütüphane onarım nedeniyle.",
+    "stop_metadata": {
+      "stop_type": "eos",
+      "stopping_word": ""
+    },
+    "ttft_ms": 210.68839999497868
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 54.46623093681917,
+    "first_visible_fragment": " B",
+    "id": "mb10-tr",
+    "input_tokens": 70,
+    "latency_ms": 318.03579998086207,
+    "output_tokens": 7,
+    "response": "BİLGİ YOK",
+    "stop_metadata": {
+      "stop_type": "eos",
+      "stopping_word": ""
+    },
+    "ttft_ms": 207.59089998318814
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 58.917307825604766,
+    "first_visible_fragment": " The",
+    "id": "mb04-en",
+    "input_tokens": 41,
+    "latency_ms": 443.32990000839345,
+    "output_tokens": 18,
+    "response": "The mitts are protecting Tari's hands from the heat of the hot tray.",
+    "stop_metadata": {
+      "stop_type": "eos",
+      "stopping_word": ""
+    },
+    "ttft_ms": 154.3734000006225
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 52.48838694438855,
+    "first_visible_fragment": " B",
+    "id": "mb21-tr",
+    "input_tokens": 75,
+    "latency_ms": 324.2203999834601,
+    "output_tokens": 7,
+    "response": "BİLGİ YOK",
+    "stop_metadata": {
+      "stop_type": "eos",
+      "stopping_word": ""
+    },
+    "ttft_ms": 209.54159999382682
+  }
+]

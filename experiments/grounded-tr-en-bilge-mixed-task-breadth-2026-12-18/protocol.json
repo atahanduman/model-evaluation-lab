@@ -1,0 +1,9 @@
+{
+  "plan_sha256": "1b3596d7af7cb0a7da1e92b0d14ba36506e6809a433b1a0206ae9872a69be7ea",
+  "gold_sha256": "c2ecd5303a4b0b64c90e51f2696bdce27322d12f5beebf38d60cfade14d822b6",
+  "runner_sha256": "e64471f341da8ba3e6bb5e59d71cfe509aecc7332da87fae6af3131bb5ef7b39",
+  "scorer_sha256": "5c08c982c76708fd6cb738610079fb39b2edbc3b6944960baaf3b460384b6c3f",
+  "capture_sha256": "72ca376bf22c34db45199122e3489fc3ca2885215fefca7cdf27a7e57f78ddd8",
+  "n": 50,
+  "description": "Manual authored and reviewed 25 paired families, five each. Single standardized brief answer cue, fixed newline stop, max 32 output tokens. Normalized glossary/checklist presence is not human semantic adjudication; strict case-insensitive canonical is separate. Summary checks required checklist coverage, extra hallucinated facts not scored; NO INFORMATION and yes/no require exact normalized atom. Fixed gold before GPU."
+}

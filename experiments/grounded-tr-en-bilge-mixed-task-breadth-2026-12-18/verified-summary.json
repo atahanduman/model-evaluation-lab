@@ -1,0 +1,734 @@
+{
+  "bilge": {
+    "counts": {
+      "all": {
+        "n": 50,
+        "normalized": 18,
+        "strict": 7,
+        "blank": 5
+      },
+      "transformation": {
+        "n": 10,
+        "normalized": 7,
+        "strict": 4,
+        "blank": 1
+      },
+      "tr": {
+        "n": 25,
+        "normalized": 11,
+        "strict": 2,
+        "blank": 0
+      },
+      "transformation/tr": {
+        "n": 5,
+        "normalized": 3,
+        "strict": 0,
+        "blank": 0
+      },
+      "answerability": {
+        "n": 10,
+        "normalized": 2,
+        "strict": 1,
+        "blank": 0
+      },
+      "answerability/tr": {
+        "n": 5,
+        "normalized": 1,
+        "strict": 1,
+        "blank": 0
+      },
+      "arithmetic": {
+        "n": 10,
+        "normalized": 0,
+        "strict": 0,
+        "blank": 4
+      },
+      "en": {
+        "n": 25,
+        "normalized": 7,
+        "strict": 5,
+        "blank": 5
+      },
+      "arithmetic/en": {
+        "n": 5,
+        "normalized": 0,
+        "strict": 0,
+        "blank": 4
+      },
+      "summary": {
+        "n": 10,
+        "normalized": 4,
+        "strict": 0,
+        "blank": 0
+      },
+      "summary/en": {
+        "n": 5,
+        "normalized": 0,
+        "strict": 0,
+        "blank": 0
+      },
+      "summary/tr": {
+        "n": 5,
+        "normalized": 4,
+        "strict": 0,
+        "blank": 0
+      },
+      "inference": {
+        "n": 10,
+        "normalized": 5,
+        "strict": 2,
+        "blank": 0
+      },
+      "inference/tr": {
+        "n": 5,
+        "normalized": 3,
+        "strict": 1,
+        "blank": 0
+      },
+      "arithmetic/tr": {
+        "n": 5,
+        "normalized": 0,
+        "strict": 0,
+        "blank": 0
+      },
+      "transformation/en": {
+        "n": 5,
+        "normalized": 4,
+        "strict": 4,
+        "blank": 1
+      },
+      "inference/en": {
+        "n": 5,
+        "normalized": 2,
+        "strict": 1,
+        "blank": 0
+      },
+      "answerability/en": {
+        "n": 5,
+        "normalized": 1,
+        "strict": 0,
+        "blank": 0
+      }
+    },
+    "raw_sha256": "0abe30dfbba0e8e074b454929ee71eb1a5f0fcd3468287065f10b762ecd976ac",
+    "model_sha256": "ca9771410848de87f306ef1482080458133b933534a69e79d61e693dcec92dff",
+    "items": [
+      {
+        "id": "mb20-tr",
+        "normalized": false,
+        "strict": false
+      },
+      {
+        "id": "mb25-tr",
+        "normalized": false,
+        "strict": false
+      },
+      {
+        "id": "mb15-en",
+        "normalized": false,
+        "strict": false
+      },
+      {
+        "id": "mb12-en",
+        "normalized": false,
+        "strict": false
+      },
+      {
+        "id": "mb11-en",
+        "normalized": false,
+        "strict": false
+      },
+      {
+        "id": "mb08-en",
+        "normalized": false,
+        "strict": false
+      },
+      {
+        "id": "mb09-tr",
+        "normalized": true,
+        "strict": false
+      },
+      {
+        "id": "mb02-tr",
+        "normalized": true,
+        "strict": true
+      },
+      {
+        "id": "mb16-tr",
+        "normalized": true,
+        "strict": false
+      },
+      {
+        "id": "mb11-tr",
+        "normalized": false,
+        "strict": false
+      },
+      {
+        "id": "mb08-tr",
+        "normalized": true,
+        "strict": false
+      },
+      {
+        "id": "mb16-en",
+        "normalized": true,
+        "strict": true
+      },
+      {
+        "id": "mb02-en",
+        "normalized": false,
+        "strict": false
+      },
+      {
+        "id": "mb15-tr",
+        "normalized": false,
+        "strict": false
+      },
+      {
+        "id": "mb07-tr",
+        "normalized": false,
+        "strict": false
+      },
+      {
+        "id": "mb03-tr",
+        "normalized": true,
+        "strict": false
+      },
+      {
+        "id": "mb22-tr",
+        "normalized": false,
+        "strict": false
+      },
+      {
+        "id": "mb20-en",
+        "normalized": false,
+        "strict": false
+      },
+      {
+        "id": "mb24-en",
+        "normalized": false,
+        "strict": false
+      },
+      {
+        "id": "mb19-en",
+        "normalized": true,
+        "strict": true
+      },
+      {
+        "id": "mb13-tr",
+        "normalized": false,
+        "strict": false
+      },
+      {
+        "id": "mb04-tr",
+        "normalized": true,
+        "strict": false
+      },
+      {
+        "id": "mb13-en",
+        "normalized": false,
+        "strict": false
+      },
+      {
+        "id": "mb17-tr",
+        "normalized": true,
+        "strict": false
+      },
+      {
+        "id": "mb07-en",
+        "normalized": false,
+        "strict": false
+      },
+      {
+        "id": "mb03-en",
+        "normalized": false,
+        "strict": false
+      },
+      {
+        "id": "mb09-en",
+        "normalized": false,
+        "strict": false
+      },
+      {
+        "id": "mb05-tr",
+        "normalized": false,
+        "strict": false
+      },
+      {
+        "id": "mb05-en",
+        "normalized": true,
+        "strict": false
+      },
+      {
+        "id": "mb17-en",
+        "normalized": true,
+        "strict": true
+      },
+      {
+        "id": "mb01-en",
+        "normalized": false,
+        "strict": false
+      },
+      {
+        "id": "mb23-tr",
+        "normalized": true,
+        "strict": true
+      },
+      {
+        "id": "mb01-tr",
+        "normalized": false,
+        "strict": false
+      },
+      {
+        "id": "mb10-en",
+        "normalized": false,
+        "strict": false
+      },
+      {
+        "id": "mb23-en",
+        "normalized": true,
+        "strict": false
+      },
+      {
+        "id": "mb22-en",
+        "normalized": false,
+        "strict": false
+      },
+      {
+        "id": "mb12-tr",
+        "normalized": false,
+        "strict": false
+      },
+      {
+        "id": "mb18-en",
+        "normalized": true,
+        "strict": true
+      },
+      {
+        "id": "mb25-en",
+        "normalized": false,
+        "strict": false
+      },
+      {
+        "id": "mb24-tr",
+        "normalized": false,
+        "strict": false
+      },
+      {
+        "id": "mb21-en",
+        "normalized": false,
+        "strict": false
+      },
+      {
+        "id": "mb06-en",
+        "normalized": false,
+        "strict": false
+      },
+      {
+        "id": "mb14-en",
+        "normalized": false,
+        "strict": false
+      },
+      {
+        "id": "mb18-tr",
+        "normalized": false,
+        "strict": false
+      },
+      {
+        "id": "mb19-tr",
+        "normalized": true,
+        "strict": false
+      },
+      {
+        "id": "mb14-tr",
+        "normalized": false,
+        "strict": false
+      },
+      {
+        "id": "mb06-tr",
+        "normalized": true,
+        "strict": false
+      },
+      {
+        "id": "mb10-tr",
+        "normalized": true,
+        "strict": false
+      },
+      {
+        "id": "mb04-en",
+        "normalized": true,
+        "strict": true
+      },
+      {
+        "id": "mb21-tr",
+        "normalized": false,
+        "strict": false
+      }
+    ]
+  },
+  "qwen": {
+    "counts": {
+      "all": {
+        "n": 50,
+        "normalized": 35,
+        "strict": 9,
+        "blank": 0
+      },
+      "transformation": {
+        "n": 10,
+        "normalized": 9,
+        "strict": 4,
+        "blank": 0
+      },
+      "tr": {
+        "n": 25,
+        "normalized": 14,
+        "strict": 2,
+        "blank": 0
+      },
+      "transformation/tr": {
+        "n": 5,
+        "normalized": 5,
+        "strict": 1,
+        "blank": 0
+      },
+      "answerability": {
+        "n": 10,
+        "normalized": 5,
+        "strict": 0,
+        "blank": 0
+      },
+      "answerability/tr": {
+        "n": 5,
+        "normalized": 1,
+        "strict": 0,
+        "blank": 0
+      },
+      "arithmetic": {
+        "n": 10,
+        "normalized": 8,
+        "strict": 5,
+        "blank": 0
+      },
+      "en": {
+        "n": 25,
+        "normalized": 21,
+        "strict": 7,
+        "blank": 0
+      },
+      "arithmetic/en": {
+        "n": 5,
+        "normalized": 5,
+        "strict": 4,
+        "blank": 0
+      },
+      "summary": {
+        "n": 10,
+        "normalized": 6,
+        "strict": 0,
+        "blank": 0
+      },
+      "summary/en": {
+        "n": 5,
+        "normalized": 4,
+        "strict": 0,
+        "blank": 0
+      },
+      "summary/tr": {
+        "n": 5,
+        "normalized": 2,
+        "strict": 0,
+        "blank": 0
+      },
+      "inference": {
+        "n": 10,
+        "normalized": 7,
+        "strict": 0,
+        "blank": 0
+      },
+      "inference/tr": {
+        "n": 5,
+        "normalized": 3,
+        "strict": 0,
+        "blank": 0
+      },
+      "arithmetic/tr": {
+        "n": 5,
+        "normalized": 3,
+        "strict": 1,
+        "blank": 0
+      },
+      "transformation/en": {
+        "n": 5,
+        "normalized": 4,
+        "strict": 3,
+        "blank": 0
+      },
+      "inference/en": {
+        "n": 5,
+        "normalized": 4,
+        "strict": 0,
+        "blank": 0
+      },
+      "answerability/en": {
+        "n": 5,
+        "normalized": 4,
+        "strict": 0,
+        "blank": 0
+      }
+    },
+    "raw_sha256": "2956f42a171f02588c3780ea40ed4aeff417184678f432bf3a782c58fbfd52d2",
+    "model_sha256": "b73a309ec4905cb438ebe2346464146c0ee15899a796a17d80e4aabe8442d883",
+    "items": [
+      {
+        "id": "mb20-tr",
+        "normalized": true,
+        "strict": true
+      },
+      {
+        "id": "mb25-tr",
+        "normalized": false,
+        "strict": false
+      },
+      {
+        "id": "mb15-en",
+        "normalized": true,
+        "strict": true
+      },
+      {
+        "id": "mb12-en",
+        "normalized": true,
+        "strict": true
+      },
+      {
+        "id": "mb11-en",
+        "normalized": true,
+        "strict": true
+      },
+      {
+        "id": "mb08-en",
+        "normalized": true,
+        "strict": false
+      },
+      {
+        "id": "mb09-tr",
+        "normalized": false,
+        "strict": false
+      },
+      {
+        "id": "mb02-tr",
+        "normalized": true,
+        "strict": false
+      },
+      {
+        "id": "mb16-tr",
+        "normalized": true,
+        "strict": false
+      },
+      {
+        "id": "mb11-tr",
+        "normalized": true,
+        "strict": false
+      },
+      {
+        "id": "mb08-tr",
+        "normalized": false,
+        "strict": false
+      },
+      {
+        "id": "mb16-en",
+        "normalized": true,
+        "strict": true
+      },
+      {
+        "id": "mb02-en",
+        "normalized": true,
+        "strict": false
+      },
+      {
+        "id": "mb15-tr",
+        "normalized": false,
+        "strict": false
+      },
+      {
+        "id": "mb07-tr",
+        "normalized": true,
+        "strict": false
+      },
+      {
+        "id": "mb03-tr",
+        "normalized": true,
+        "strict": false
+      },
+      {
+        "id": "mb22-tr",
+        "normalized": false,
+        "strict": false
+      },
+      {
+        "id": "mb20-en",
+        "normalized": true,
+        "strict": true
+      },
+      {
+        "id": "mb24-en",
+        "normalized": true,
+        "strict": false
+      },
+      {
+        "id": "mb19-en",
+        "normalized": false,
+        "strict": false
+      },
+      {
+        "id": "mb13-tr",
+        "normalized": true,
+        "strict": false
+      },
+      {
+        "id": "mb04-tr",
+        "normalized": false,
+        "strict": false
+      },
+      {
+        "id": "mb13-en",
+        "normalized": true,
+        "strict": true
+      },
+      {
+        "id": "mb17-tr",
+        "normalized": true,
+        "strict": false
+      },
+      {
+        "id": "mb07-en",
+        "normalized": true,
+        "strict": false
+      },
+      {
+        "id": "mb03-en",
+        "normalized": true,
+        "strict": false
+      },
+      {
+        "id": "mb09-en",
+        "normalized": true,
+        "strict": false
+      },
+      {
+        "id": "mb05-tr",
+        "normalized": true,
+        "strict": false
+      },
+      {
+        "id": "mb05-en",
+        "normalized": true,
+        "strict": false
+      },
+      {
+        "id": "mb17-en",
+        "normalized": true,
+        "strict": true
+      },
+      {
+        "id": "mb01-en",
+        "normalized": false,
+        "strict": false
+      },
+      {
+        "id": "mb23-tr",
+        "normalized": true,
+        "strict": false
+      },
+      {
+        "id": "mb01-tr",
+        "normalized": false,
+        "strict": false
+      },
+      {
+        "id": "mb10-en",
+        "normalized": true,
+        "strict": false
+      },
+      {
+        "id": "mb23-en",
+        "normalized": true,
+        "strict": false
+      },
+      {
+        "id": "mb22-en",
+        "normalized": true,
+        "strict": false
+      },
+      {
+        "id": "mb12-tr",
+        "normalized": true,
+        "strict": true
+      },
+      {
+        "id": "mb18-en",
+        "normalized": true,
+        "strict": false
+      },
+      {
+        "id": "mb25-en",
+        "normalized": false,
+        "strict": false
+      },
+      {
+        "id": "mb24-tr",
+        "normalized": false,
+        "strict": false
+      },
+      {
+        "id": "mb21-en",
+        "normalized": true,
+        "strict": false
+      },
+      {
+        "id": "mb06-en",
+        "normalized": false,
+        "strict": false
+      },
+      {
+        "id": "mb14-en",
+        "normalized": true,
+        "strict": false
+      },
+      {
+        "id": "mb18-tr",
+        "normalized": true,
+        "strict": false
+      },
+      {
+        "id": "mb19-tr",
+        "normalized": true,
+        "strict": false
+      },
+      {
+        "id": "mb14-tr",
+        "normalized": false,
+        "strict": false
+      },
+      {
+        "id": "mb06-tr",
+        "normalized": true,
+        "strict": false
+      },
+      {
+        "id": "mb10-tr",
+        "normalized": false,
+        "strict": false
+      },
+      {
+        "id": "mb04-en",
+        "normalized": true,
+        "strict": false
+      },
+      {
+        "id": "mb21-tr",
+        "normalized": false,
+        "strict": false
+      }
+    ]
+  }
+}
