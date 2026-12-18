@@ -1,0 +1,51 @@
+{
+  "backend": "llama.cpp Vulkan RX 6700 XT",
+  "cache": false,
+  "campaign_budget_s": 360,
+  "control": "identical shared FIFO and 2 GPU slots; full document 2048 vs oracle-selected 512-token suffix; short stays 256",
+  "document": {
+    "e2e_ms": 8000,
+    "tokens": 2048,
+    "ttft_ms": 3000
+  },
+  "interarrival_s": 1.5,
+  "limitations": "small synthetic run; no tenant fairness, availability, security, or production numerical claim",
+  "model": "Qwen3 8B Base Q4_K_M",
+  "order": [
+    [
+      "full",
+      "scoped"
+    ],
+    [
+      "scoped",
+      "full"
+    ]
+  ],
+  "output_tokens": 24,
+  "pending_cap": 2,
+  "profiles": [
+    "document",
+    "short",
+    "short",
+    "document",
+    "short",
+    "document",
+    "short",
+    "short"
+  ],
+  "quality": "first whitespace-trimmed uppercase Xdddd token must match sole synthetic code; rejected/timeouts wrong in offered denominator; native completion may emit trailing text",
+  "request_timeout_s": 24,
+  "revision": "5303dd9",
+  "scoped_tokens": 512,
+  "script_sha256": "a9b80e3a2174f674e0bfe7eedd09bd5bcb54822021bdd7b8879c38c218b62ccb",
+  "short": {
+    "e2e_ms": 4000,
+    "tokens": 256,
+    "ttft_ms": 1000
+  },
+  "slo": "both TTFT and E2E measured from actual offered time incl queue",
+  "total_admitted_cap": 4,
+  "transport": "isolated localhost; response/admission model internal to harness, 429 is gateway decision not upstream response",
+  "workers": 2,
+  "workloads_sha256": "2abba52a3a2d287e40614c7c7c988d4ac8d58306f463fe2dbf1ec1078fd558e7"
+}
