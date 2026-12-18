@@ -1,0 +1,9 @@
+{
+  "plan_sha256": "d482d2fbe4c8824aced6d744e89e59fac6487aa8d0ffaa3bbf46ea77cef62b8a",
+  "gold_sha256": "1d2d176870130696d3647425da7af55cce2df758c590be542f83c0ebb769382e",
+  "runner_sha256": "4a5f70521b9d30ddce3965b4133c8b4401290e1a3ea9ec4bb27d83b78eb40d35",
+  "scorer_sha256": "5c08c982c76708fd6cb738610079fb39b2edbc3b6944960baaf3b460384b6c3f",
+  "capture_sha256": "72ca376bf22c34db45199122e3489fc3ca2885215fefca7cdf27a7e57f78ddd8",
+  "n": 20,
+  "description": "20 prompts/model, no instruction, no demonstrations, no newline stop, 12-token max. Closed clauses evaluated by first Unicode word against predeclared plausible completions; lists use first identifier/number. Closed accepted vocabulary not exhaustive; open prose unscored. Capture SSE first emitted text and stop_type; no logits, no tokenizer runtime fault attribution."
+}

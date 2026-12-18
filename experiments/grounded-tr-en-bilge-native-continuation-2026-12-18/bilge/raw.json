@@ -1,0 +1,302 @@
+[
+  {
+    "cache_tokens": 0,
+    "decode_tps": 51.448509396368664,
+    "first_visible_fragment": " ...,",
+    "id": "pc06-tr",
+    "input_tokens": 12,
+    "latency_ms": 310.98409998230636,
+    "output_tokens": 12,
+    "response": "..., n\nToplamı bulun.\n\n**Çözüm:**\n\nBu bir",
+    "stop_metadata": {
+      "stop_type": "limit",
+      "stopping_word": ""
+    },
+    "ttft_ms": 97.00329997576773
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 51.15612850419481,
+    "first_visible_fragment": " west",
+    "id": "pc02-en",
+    "input_tokens": 11,
+    "latency_ms": 306.5307000069879,
+    "output_tokens": 12,
+    "response": "west. The moon is a satellite of Earth, which orbits",
+    "stop_metadata": {
+      "stop_type": "limit",
+      "stopping_word": ""
+    },
+    "ttft_ms": 91.0130999982357
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 49.559595413484715,
+    "first_visible_fragment": " hangi",
+    "id": "pc04-tr",
+    "input_tokens": 6,
+    "latency_ms": 275.8756000257563,
+    "output_tokens": 12,
+    "response": "hangi gündür?\nPazartesi'den sonra gelen günü bulmak için haftanın günlerini",
+    "stop_metadata": {
+      "stop_type": "limit",
+      "stopping_word": ""
+    },
+    "ttft_ms": 53.45310000120662
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 51.37546121152678,
+    "first_visible_fragment": " dört",
+    "id": "pc03-tr",
+    "input_tokens": 8,
+    "latency_ms": 273.15970000927337,
+    "output_tokens": 12,
+    "response": "dört kenarı vardır. Bu nedenle bir üçgen ve kare toplamda beş",
+    "stop_metadata": {
+      "stop_type": "limit",
+      "stopping_word": ""
+    },
+    "ttft_ms": 58.88029999914579
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 50.92168245238823,
+    "first_visible_fragment": " four",
+    "id": "pc03-en",
+    "input_tokens": 10,
+    "latency_ms": 309.8242999985814,
+    "output_tokens": 12,
+    "response": "four equal-length edges. A polygon is defined as any closed",
+    "stop_metadata": {
+      "stop_type": "limit",
+      "stopping_word": ""
+    },
+    "ttft_ms": 93.41279999352992
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 51.89144310103264,
+    "first_visible_fragment": " nose",
+    "id": "pc05-en",
+    "input_tokens": 10,
+    "latency_ms": 305.25269999634475,
+    "output_tokens": 12,
+    "response": "nose, which is considered\nA. A common feature in",
+    "stop_metadata": {
+      "stop_type": "limit",
+      "stopping_word": ""
+    },
+    "ttft_ms": 92.98539999872446
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 52.15989378348903,
+    "first_visible_fragment": " sat",
+    "id": "pc10-en",
+    "input_tokens": 12,
+    "latency_ms": 303.70619997847825,
+    "output_tokens": 12,
+    "response": "sat back in her chair. \"I'm not sure what",
+    "stop_metadata": {
+      "stop_type": "limit",
+      "stopping_word": ""
+    },
+    "ttft_ms": 92.53199998056516
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 50.899298052407765,
+    "first_visible_fragment": " ...",
+    "id": "pc08-en",
+    "input_tokens": 17,
+    "latency_ms": 316.2022000178695,
+    "output_tokens": 12,
+    "response": "...PX-NN\n\nI have a table with 100",
+    "stop_metadata": {
+      "stop_type": "limit",
+      "stopping_word": ""
+    },
+    "ttft_ms": 99.85940001206473
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 51.58506846745451,
+    "first_visible_fragment": " ilk",
+    "id": "pc09-tr",
+    "input_tokens": 10,
+    "latency_ms": 309.2676000087522,
+    "output_tokens": 12,
+    "response": "ilk bakışta sadece bir atölye gibi görünse de aslında çok daha fazlası",
+    "stop_metadata": {
+      "stop_type": "limit",
+      "stopping_word": ""
+    },
+    "ttft_ms": 95.6593000155408
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 50.960607450440804,
+    "first_visible_fragment": " known",
+    "id": "pc04-en",
+    "input_tokens": 6,
+    "latency_ms": 260.6560999993235,
+    "output_tokens": 12,
+    "response": "known as\nA. Tuesday.\nB.\n\nWednesday\n\nC",
+    "stop_metadata": {
+      "stop_type": "limit",
+      "stopping_word": ""
+    },
+    "ttft_ms": 44.61870001978241
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 51.25457214081028,
+    "first_visible_fragment": " __",
+    "id": "pc06-en",
+    "input_tokens": 12,
+    "latency_ms": 305.1706000114791,
+    "output_tokens": 12,
+    "response": "___, ___\n\nOkay, let's see. The sequence",
+    "stop_metadata": {
+      "stop_type": "limit",
+      "stopping_word": ""
+    },
+    "ttft_ms": 90.09780001360923
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 51.955167413719,
+    "first_visible_fragment": " bat",
+    "id": "pc02-tr",
+    "input_tokens": 6,
+    "latency_ms": 258.21510000969283,
+    "output_tokens": 12,
+    "response": "batar. Bu durum, Dünya'nın kendi ekseni etrafında dön",
+    "stop_metadata": {
+      "stop_type": "limit",
+      "stopping_word": ""
+    },
+    "ttft_ms": 46.24110000440851
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 49.97387729141585,
+    "first_visible_fragment": " ...",
+    "id": "pc08-tr",
+    "input_tokens": 18,
+    "latency_ms": 321.32020001881756,
+    "output_tokens": 12,
+    "response": "... şeklinde devam eden bir listede 15. sıradaki kimliği nasıl",
+    "stop_metadata": {
+      "stop_type": "limit",
+      "stopping_word": ""
+    },
+    "ttft_ms": 100.70720000658184
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 50.95352575237512,
+    "first_visible_fragment": " bir",
+    "id": "pc10-tr",
+    "input_tokens": 7,
+    "latency_ms": 264.9259999743663,
+    "output_tokens": 12,
+    "response": "bir süre sonra, \"Sanırım bu harita çok önemli,\" dedi",
+    "stop_metadata": {
+      "stop_type": "limit",
+      "stopping_word": ""
+    },
+    "ttft_ms": 48.70970000047237
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 51.796636985624076,
+    "first_visible_fragment": " burnu",
+    "id": "pc05-tr",
+    "input_tokens": 8,
+    "latency_ms": 265.1513999735471,
+    "output_tokens": 12,
+    "response": "burnu vardır. Peki, bu durumda kaç tane gözümüz var",
+    "stop_metadata": {
+      "stop_type": "limit",
+      "stopping_word": ""
+    },
+    "ttft_ms": 52.246499981265515
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 50.725606747427975,
+    "first_visible_fragment": " ...,",
+    "id": "pc07-tr",
+    "input_tokens": 13,
+    "latency_ms": 311.26629997743294,
+    "output_tokens": 12,
+    "response": "..., (n-1) terim\nTek sayıların toplamı =",
+    "stop_metadata": {
+      "stop_type": "limit",
+      "stopping_word": ""
+    },
+    "ttft_ms": 93.94539997447282
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 49.9364445251498,
+    "first_visible_fragment": " a",
+    "id": "pc09-en",
+    "input_tokens": 9,
+    "latency_ms": 315.5870999908075,
+    "output_tokens": 12,
+    "response": "a group of 20 people were already waiting. They had",
+    "stop_metadata": {
+      "stop_type": "limit",
+      "stopping_word": ""
+    },
+    "ttft_ms": 95.12240000185557
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 52.27540584724176,
+    "first_visible_fragment": " sky",
+    "id": "pc01-en",
+    "input_tokens": 12,
+    "latency_ms": 302.4927999940701,
+    "output_tokens": 12,
+    "response": "sky. Snow is made of ice crystals that are very small",
+    "stop_metadata": {
+      "stop_type": "limit",
+      "stopping_word": ""
+    },
+    "ttft_ms": 91.77299999282695
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 50.29215168112947,
+    "first_visible_fragment": " and",
+    "id": "pc07-en",
+    "input_tokens": 13,
+    "latency_ms": 311.2480000127107,
+    "output_tokens": 12,
+    "response": "and so on.\nOdd number of digits in the answer is",
+    "stop_metadata": {
+      "stop_type": "limit",
+      "stopping_word": ""
+    },
+    "ttft_ms": 92.22409999347292
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 51.47981055429717,
+    "first_visible_fragment": " düşerken",
+    "id": "pc01-tr",
+    "input_tokens": 8,
+    "latency_ms": 266.383100009989,
+    "output_tokens": 12,
+    "response": "düşerken, her bir tanenin kendine özgü ve eşsiz olduğu söylenir",
+    "stop_metadata": {
+      "stop_type": "limit",
+      "stopping_word": ""
+    },
+    "ttft_ms": 52.460100007010624
+  }
+]

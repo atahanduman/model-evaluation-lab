@@ -1,0 +1,302 @@
+[
+  {
+    "cache_tokens": 0,
+    "decode_tps": 56.927567433291244,
+    "first_visible_fragment": "1",
+    "id": "pc06-tr",
+    "input_tokens": 15,
+    "latency_ms": 288.49609999451786,
+    "output_tokens": 12,
+    "response": "17, 18, 19,",
+    "stop_metadata": {
+      "stop_type": "limit",
+      "stopping_word": ""
+    },
+    "ttft_ms": 114.62629999732599
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 56.11500515237774,
+    "first_visible_fragment": " west",
+    "id": "pc02-en",
+    "input_tokens": 10,
+    "latency_ms": 304.0554000181146,
+    "output_tokens": 12,
+    "response": "west. This is a natural phenomenon that has been observed for",
+    "stop_metadata": {
+      "stop_type": "limit",
+      "stopping_word": ""
+    },
+    "ttft_ms": 107.59560001315549
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 54.850805808201684,
+    "first_visible_fragment": "ler",
+    "id": "pc04-tr",
+    "input_tokens": 9,
+    "latency_ms": 290.542100003222,
+    "output_tokens": 12,
+    "response": "lerde, Türkiye'de ve dünyada yaşanan önemli",
+    "stop_metadata": {
+      "stop_type": "limit",
+      "stopping_word": ""
+    },
+    "ttft_ms": 89.64949997607619
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 57.08443826318002,
+    "first_visible_fragment": " d",
+    "id": "pc03-tr",
+    "input_tokens": 10,
+    "latency_ms": 279.719300015131,
+    "output_tokens": 12,
+    "response": "dört köşesi vardır. Bu iki geometrik",
+    "stop_metadata": {
+      "stop_type": "limit",
+      "stopping_word": ""
+    },
+    "ttft_ms": 86.75280000898056
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 56.333988856112754,
+    "first_visible_fragment": " four",
+    "id": "pc03-en",
+    "input_tokens": 9,
+    "latency_ms": 281.77589998813346,
+    "output_tokens": 12,
+    "response": "four sides; a pentagon has five sides. How many",
+    "stop_metadata": {
+      "stop_type": "limit",
+      "stopping_word": ""
+    },
+    "ttft_ms": 86.10309998039156
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 50.86164246114864,
+    "first_visible_fragment": " nose",
+    "id": "pc05-en",
+    "input_tokens": 9,
+    "latency_ms": 306.54230000800453,
+    "output_tokens": 12,
+    "response": "nose. If there are 30 adults in a room",
+    "stop_metadata": {
+      "stop_type": "limit",
+      "stopping_word": ""
+    },
+    "ttft_ms": 89.90319998702034
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 46.66315985950146,
+    "first_visible_fragment": " began",
+    "id": "pc10-en",
+    "input_tokens": 11,
+    "latency_ms": 326.06619998114184,
+    "output_tokens": 12,
+    "response": "began to examine it. She was looking for the location of",
+    "stop_metadata": {
+      "stop_type": "limit",
+      "stopping_word": ""
+    },
+    "ttft_ms": 90.05060000345111
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 55.36931331984336,
+    "first_visible_fragment": " PX",
+    "id": "pc08-en",
+    "input_tokens": 22,
+    "latency_ms": 307.82560000079684,
+    "output_tokens": 12,
+    "response": "PX-017, PX-018,",
+    "stop_metadata": {
+      "stop_type": "limit",
+      "stopping_word": ""
+    },
+    "ttft_ms": 108.9157999958843
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 56.25447478776721,
+    "first_visible_fragment": "1",
+    "id": "pc09-tr",
+    "input_tokens": 16,
+    "latency_ms": 292.97710000537336,
+    "output_tokens": 12,
+    "response": "100 kişi atölyeye girmeye",
+    "stop_metadata": {
+      "stop_type": "limit",
+      "stopping_word": ""
+    },
+    "ttft_ms": 117.49830000917427
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 57.106071932884795,
+    "first_visible_fragment": " Tuesday",
+    "id": "pc04-en",
+    "input_tokens": 5,
+    "latency_ms": 238.05200000060722,
+    "output_tokens": 12,
+    "response": "Tuesday. What day is the day after the day before yesterday",
+    "stop_metadata": {
+      "stop_type": "limit",
+      "stopping_word": ""
+    },
+    "ttft_ms": 45.198700012406334
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 56.44615037254459,
+    "first_visible_fragment": "1",
+    "id": "pc06-en",
+    "input_tokens": 14,
+    "latency_ms": 280.91269999276847,
+    "output_tokens": 12,
+    "response": "17, 18, 19,",
+    "stop_metadata": {
+      "stop_type": "limit",
+      "stopping_word": ""
+    },
+    "ttft_ms": 106.31309999735095
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 57.62360262763628,
+    "first_visible_fragment": " b",
+    "id": "pc02-tr",
+    "input_tokens": 13,
+    "latency_ms": 277.7287999924738,
+    "output_tokens": 12,
+    "response": "batar. Bu durum, Dünya'nın hangi",
+    "stop_metadata": {
+      "stop_type": "limit",
+      "stopping_word": ""
+    },
+    "ttft_ms": 86.51639998424798
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 55.56958827986866,
+    "first_visible_fragment": " PX",
+    "id": "pc08-tr",
+    "input_tokens": 28,
+    "latency_ms": 300.6900000036694,
+    "output_tokens": 12,
+    "response": "PX-017, PX-018,",
+    "stop_metadata": {
+      "stop_type": "limit",
+      "stopping_word": ""
+    },
+    "ttft_ms": 102.24059998290613
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 55.03467184326125,
+    "first_visible_fragment": " yeni",
+    "id": "pc10-tr",
+    "input_tokens": 15,
+    "latency_ms": 292.42109999177046,
+    "output_tokens": 12,
+    "response": "yeni haritayı masaya koydu. Eski",
+    "stop_metadata": {
+      "stop_type": "limit",
+      "stopping_word": ""
+    },
+    "ttft_ms": 92.52569999080151
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 55.06084223066488,
+    "first_visible_fragment": " ağ",
+    "id": "pc05-tr",
+    "input_tokens": 13,
+    "latency_ms": 291.07740000472404,
+    "output_tokens": 12,
+    "response": "ağzı vardır. Bu cümledeki \"genell",
+    "stop_metadata": {
+      "stop_type": "limit",
+      "stopping_word": ""
+    },
+    "ttft_ms": 90.98400000948459
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 55.91988205988511,
+    "first_visible_fragment": "2",
+    "id": "pc07-tr",
+    "input_tokens": 17,
+    "latency_ms": 290.4580000031274,
+    "output_tokens": 12,
+    "response": "28, 30, 32,",
+    "stop_metadata": {
+      "stop_type": "limit",
+      "stopping_word": ""
+    },
+    "ttft_ms": 115.59460000717081
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 56.154823954626906,
+    "first_visible_fragment": " the",
+    "id": "pc09-en",
+    "input_tokens": 8,
+    "latency_ms": 250.8782000222709,
+    "output_tokens": 12,
+    "response": "the first thing I saw was the smell of coffee. I",
+    "stop_metadata": {
+      "stop_type": "limit",
+      "stopping_word": ""
+    },
+    "ttft_ms": 54.59980000159703
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 54.34863164967861,
+    "first_visible_fragment": " sky",
+    "id": "pc01-en",
+    "input_tokens": 11,
+    "latency_ms": 286.8751999922097,
+    "output_tokens": 12,
+    "response": "sky. Which of the following statements about snow is true?",
+    "stop_metadata": {
+      "stop_type": "limit",
+      "stopping_word": ""
+    },
+    "ttft_ms": 84.21149998321198
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 56.43485621937768,
+    "first_visible_fragment": "2",
+    "id": "pc07-en",
+    "input_tokens": 15,
+    "latency_ms": 281.2031999928877,
+    "output_tokens": 12,
+    "response": "28, 30, 32,",
+    "stop_metadata": {
+      "stop_type": "limit",
+      "stopping_word": ""
+    },
+    "ttft_ms": 105.9123000013642
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 56.51052636986653,
+    "first_visible_fragment": " düş",
+    "id": "pc01-tr",
+    "input_tokens": 14,
+    "latency_ms": 280.8343000069726,
+    "output_tokens": 12,
+    "response": "düşerken, hangi fiziksel olaylar",
+    "stop_metadata": {
+      "stop_type": "limit",
+      "stopping_word": ""
+    },
+    "ttft_ms": 85.94760001869872
+  }
+]

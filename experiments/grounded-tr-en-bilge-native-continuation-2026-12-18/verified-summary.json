@@ -1,0 +1,468 @@
+{
+  "bilge": {
+    "counts": {
+      "all": {
+        "n": 20,
+        "scored": 16,
+        "pass": 7,
+        "blank": 0,
+        "stop_limit": 20
+      },
+      "digits": {
+        "n": 4,
+        "scored": 4,
+        "pass": 0,
+        "blank": 0,
+        "stop_limit": 4
+      },
+      "tr": {
+        "n": 10,
+        "scored": 8,
+        "pass": 3,
+        "blank": 0,
+        "stop_limit": 10
+      },
+      "tr/digits": {
+        "n": 2,
+        "scored": 2,
+        "pass": 0,
+        "blank": 0,
+        "stop_limit": 2
+      },
+      "closed": {
+        "n": 10,
+        "scored": 10,
+        "pass": 7,
+        "blank": 0,
+        "stop_limit": 10
+      },
+      "en": {
+        "n": 10,
+        "scored": 8,
+        "pass": 4,
+        "blank": 0,
+        "stop_limit": 10
+      },
+      "en/closed": {
+        "n": 5,
+        "scored": 5,
+        "pass": 4,
+        "blank": 0,
+        "stop_limit": 5
+      },
+      "tr/closed": {
+        "n": 5,
+        "scored": 5,
+        "pass": 3,
+        "blank": 0,
+        "stop_limit": 5
+      },
+      "open": {
+        "n": 4,
+        "scored": 0,
+        "pass": 0,
+        "blank": 0,
+        "stop_limit": 4
+      },
+      "en/open": {
+        "n": 2,
+        "scored": 0,
+        "pass": 0,
+        "blank": 0,
+        "stop_limit": 2
+      },
+      "identifier": {
+        "n": 2,
+        "scored": 2,
+        "pass": 0,
+        "blank": 0,
+        "stop_limit": 2
+      },
+      "en/identifier": {
+        "n": 1,
+        "scored": 1,
+        "pass": 0,
+        "blank": 0,
+        "stop_limit": 1
+      },
+      "tr/open": {
+        "n": 2,
+        "scored": 0,
+        "pass": 0,
+        "blank": 0,
+        "stop_limit": 2
+      },
+      "en/digits": {
+        "n": 2,
+        "scored": 2,
+        "pass": 0,
+        "blank": 0,
+        "stop_limit": 2
+      },
+      "tr/identifier": {
+        "n": 1,
+        "scored": 1,
+        "pass": 0,
+        "blank": 0,
+        "stop_limit": 1
+      }
+    },
+    "raw_sha256": "3bc1626c8bf6ed031fcd2fb2c0b009d663e81a72b8e2aec631aa6ab634afecd1",
+    "model_sha256": "ca9771410848de87f306ef1482080458133b933534a69e79d61e693dcec92dff",
+    "items": [
+      {
+        "id": "pc06-tr",
+        "ok": false,
+        "observed": "..., n\nToplam\u0131 bulun.\n\n**\u00c7\u00f6z\u00fcm:**\n\nBu bir",
+        "first_visible": " ...,"
+      },
+      {
+        "id": "pc02-en",
+        "ok": true,
+        "observed": "west. The moon is a satellite of Earth, which orbits",
+        "first_visible": " west"
+      },
+      {
+        "id": "pc04-tr",
+        "ok": false,
+        "observed": "hangi g\u00fcnd\u00fcr?\nPazartesi'den sonra gelen g\u00fcn\u00fc bulmak i\u00e7in haftan\u0131n g\u00fcnlerini",
+        "first_visible": " hangi"
+      },
+      {
+        "id": "pc03-tr",
+        "ok": true,
+        "observed": "d\u00f6rt kenar\u0131 vard\u0131r. Bu nedenle bir \u00fc\u00e7gen ve kare toplamda be\u015f",
+        "first_visible": " d\u00f6rt"
+      },
+      {
+        "id": "pc03-en",
+        "ok": true,
+        "observed": "four equal-length edges. A polygon is defined as any closed",
+        "first_visible": " four"
+      },
+      {
+        "id": "pc05-en",
+        "ok": true,
+        "observed": "nose, which is considered\nA. A common feature in",
+        "first_visible": " nose"
+      },
+      {
+        "id": "pc10-en",
+        "ok": null,
+        "observed": "sat back in her chair. \"I'm not sure what",
+        "first_visible": " sat"
+      },
+      {
+        "id": "pc08-en",
+        "ok": false,
+        "observed": "...PX-NN\n\nI have a table with 100",
+        "first_visible": " ..."
+      },
+      {
+        "id": "pc09-tr",
+        "ok": null,
+        "observed": "ilk bak\u0131\u015fta sadece bir at\u00f6lye gibi g\u00f6r\u00fcnse de asl\u0131nda \u00e7ok daha fazlas\u0131",
+        "first_visible": " ilk"
+      },
+      {
+        "id": "pc04-en",
+        "ok": false,
+        "observed": "known as\nA. Tuesday.\nB.\n\nWednesday\n\nC",
+        "first_visible": " known"
+      },
+      {
+        "id": "pc06-en",
+        "ok": false,
+        "observed": "___, ___\n\nOkay, let's see. The sequence",
+        "first_visible": " __"
+      },
+      {
+        "id": "pc02-tr",
+        "ok": true,
+        "observed": "batar. Bu durum, D\u00fcnya'n\u0131n kendi ekseni etraf\u0131nda d\u00f6n",
+        "first_visible": " bat"
+      },
+      {
+        "id": "pc08-tr",
+        "ok": false,
+        "observed": "... \u015feklinde devam eden bir listede 15. s\u0131radaki kimli\u011fi nas\u0131l",
+        "first_visible": " ..."
+      },
+      {
+        "id": "pc10-tr",
+        "ok": null,
+        "observed": "bir s\u00fcre sonra, \"San\u0131r\u0131m bu harita \u00e7ok \u00f6nemli,\" dedi",
+        "first_visible": " bir"
+      },
+      {
+        "id": "pc05-tr",
+        "ok": true,
+        "observed": "burnu vard\u0131r. Peki, bu durumda ka\u00e7 tane g\u00f6z\u00fcm\u00fcz var",
+        "first_visible": " burnu"
+      },
+      {
+        "id": "pc07-tr",
+        "ok": false,
+        "observed": "..., (n-1) terim\nTek say\u0131lar\u0131n toplam\u0131 =",
+        "first_visible": " ...,"
+      },
+      {
+        "id": "pc09-en",
+        "ok": null,
+        "observed": "a group of 20 people were already waiting. They had",
+        "first_visible": " a"
+      },
+      {
+        "id": "pc01-en",
+        "ok": true,
+        "observed": "sky. Snow is made of ice crystals that are very small",
+        "first_visible": " sky"
+      },
+      {
+        "id": "pc07-en",
+        "ok": false,
+        "observed": "and so on.\nOdd number of digits in the answer is",
+        "first_visible": " and"
+      },
+      {
+        "id": "pc01-tr",
+        "ok": false,
+        "observed": "d\u00fc\u015ferken, her bir tanenin kendine \u00f6zg\u00fc ve e\u015fsiz oldu\u011fu s\u00f6ylenir",
+        "first_visible": " d\u00fc\u015ferken"
+      }
+    ]
+  },
+  "qwen": {
+    "counts": {
+      "all": {
+        "n": 20,
+        "scored": 16,
+        "pass": 14,
+        "blank": 0,
+        "stop_limit": 20
+      },
+      "digits": {
+        "n": 4,
+        "scored": 4,
+        "pass": 4,
+        "blank": 0,
+        "stop_limit": 4
+      },
+      "tr": {
+        "n": 10,
+        "scored": 8,
+        "pass": 6,
+        "blank": 0,
+        "stop_limit": 10
+      },
+      "tr/digits": {
+        "n": 2,
+        "scored": 2,
+        "pass": 2,
+        "blank": 0,
+        "stop_limit": 2
+      },
+      "closed": {
+        "n": 10,
+        "scored": 10,
+        "pass": 8,
+        "blank": 0,
+        "stop_limit": 10
+      },
+      "en": {
+        "n": 10,
+        "scored": 8,
+        "pass": 8,
+        "blank": 0,
+        "stop_limit": 10
+      },
+      "en/closed": {
+        "n": 5,
+        "scored": 5,
+        "pass": 5,
+        "blank": 0,
+        "stop_limit": 5
+      },
+      "tr/closed": {
+        "n": 5,
+        "scored": 5,
+        "pass": 3,
+        "blank": 0,
+        "stop_limit": 5
+      },
+      "open": {
+        "n": 4,
+        "scored": 0,
+        "pass": 0,
+        "blank": 0,
+        "stop_limit": 4
+      },
+      "en/open": {
+        "n": 2,
+        "scored": 0,
+        "pass": 0,
+        "blank": 0,
+        "stop_limit": 2
+      },
+      "identifier": {
+        "n": 2,
+        "scored": 2,
+        "pass": 2,
+        "blank": 0,
+        "stop_limit": 2
+      },
+      "en/identifier": {
+        "n": 1,
+        "scored": 1,
+        "pass": 1,
+        "blank": 0,
+        "stop_limit": 1
+      },
+      "tr/open": {
+        "n": 2,
+        "scored": 0,
+        "pass": 0,
+        "blank": 0,
+        "stop_limit": 2
+      },
+      "en/digits": {
+        "n": 2,
+        "scored": 2,
+        "pass": 2,
+        "blank": 0,
+        "stop_limit": 2
+      },
+      "tr/identifier": {
+        "n": 1,
+        "scored": 1,
+        "pass": 1,
+        "blank": 0,
+        "stop_limit": 1
+      }
+    },
+    "raw_sha256": "8db516962e17c1f7ed768f8001e6ea2ee53740326df6d4256bb9d7986ca023db",
+    "model_sha256": "b73a309ec4905cb438ebe2346464146c0ee15899a796a17d80e4aabe8442d883",
+    "items": [
+      {
+        "id": "pc06-tr",
+        "ok": true,
+        "observed": "17, 18, 19,",
+        "first_visible": "1"
+      },
+      {
+        "id": "pc02-en",
+        "ok": true,
+        "observed": "west. This is a natural phenomenon that has been observed for",
+        "first_visible": " west"
+      },
+      {
+        "id": "pc04-tr",
+        "ok": false,
+        "observed": "lerde, T\u00fcrkiye'de ve d\u00fcnyada ya\u015fanan \u00f6nemli",
+        "first_visible": "ler"
+      },
+      {
+        "id": "pc03-tr",
+        "ok": true,
+        "observed": "d\u00f6rt k\u00f6\u015fesi vard\u0131r. Bu iki geometrik",
+        "first_visible": " d"
+      },
+      {
+        "id": "pc03-en",
+        "ok": true,
+        "observed": "four sides; a pentagon has five sides. How many",
+        "first_visible": " four"
+      },
+      {
+        "id": "pc05-en",
+        "ok": true,
+        "observed": "nose. If there are 30 adults in a room",
+        "first_visible": " nose"
+      },
+      {
+        "id": "pc10-en",
+        "ok": null,
+        "observed": "began to examine it. She was looking for the location of",
+        "first_visible": " began"
+      },
+      {
+        "id": "pc08-en",
+        "ok": true,
+        "observed": "PX-017, PX-018,",
+        "first_visible": " PX"
+      },
+      {
+        "id": "pc09-tr",
+        "ok": null,
+        "observed": "100 ki\u015fi at\u00f6lyeye girmeye",
+        "first_visible": "1"
+      },
+      {
+        "id": "pc04-en",
+        "ok": true,
+        "observed": "Tuesday. What day is the day after the day before yesterday",
+        "first_visible": " Tuesday"
+      },
+      {
+        "id": "pc06-en",
+        "ok": true,
+        "observed": "17, 18, 19,",
+        "first_visible": "1"
+      },
+      {
+        "id": "pc02-tr",
+        "ok": true,
+        "observed": "batar. Bu durum, D\u00fcnya'n\u0131n hangi",
+        "first_visible": " b"
+      },
+      {
+        "id": "pc08-tr",
+        "ok": true,
+        "observed": "PX-017, PX-018,",
+        "first_visible": " PX"
+      },
+      {
+        "id": "pc10-tr",
+        "ok": null,
+        "observed": "yeni haritay\u0131 masaya koydu. Eski",
+        "first_visible": " yeni"
+      },
+      {
+        "id": "pc05-tr",
+        "ok": true,
+        "observed": "a\u011fz\u0131 vard\u0131r. Bu c\u00fcmledeki \"genell",
+        "first_visible": " a\u011f"
+      },
+      {
+        "id": "pc07-tr",
+        "ok": true,
+        "observed": "28, 30, 32,",
+        "first_visible": "2"
+      },
+      {
+        "id": "pc09-en",
+        "ok": null,
+        "observed": "the first thing I saw was the smell of coffee. I",
+        "first_visible": " the"
+      },
+      {
+        "id": "pc01-en",
+        "ok": true,
+        "observed": "sky. Which of the following statements about snow is true?",
+        "first_visible": " sky"
+      },
+      {
+        "id": "pc07-en",
+        "ok": true,
+        "observed": "28, 30, 32,",
+        "first_visible": "2"
+      },
+      {
+        "id": "pc01-tr",
+        "ok": false,
+        "observed": "d\u00fc\u015ferken, hangi fiziksel olaylar",
+        "first_visible": " d\u00fc\u015f"
+      }
+    ]
+  }
+}

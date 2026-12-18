@@ -1,0 +1,102 @@
+[
+  {
+    "id": "pc06-tr",
+    "prompt": "Dizi: 14, 15, 16,",
+    "stop": "no_stop"
+  },
+  {
+    "id": "pc02-en",
+    "prompt": "The sun rises in the east and sets in the",
+    "stop": "no_stop"
+  },
+  {
+    "id": "pc04-tr",
+    "prompt": "Pazartesiden sonraki g\u00fcn",
+    "stop": "no_stop"
+  },
+  {
+    "id": "pc03-tr",
+    "prompt": "\u00dc\u00e7genin \u00fc\u00e7, karenin ise",
+    "stop": "no_stop"
+  },
+  {
+    "id": "pc03-en",
+    "prompt": "A triangle has three sides; a square has",
+    "stop": "no_stop"
+  },
+  {
+    "id": "pc05-en",
+    "prompt": "An adult human typically has two eyes and one",
+    "stop": "no_stop"
+  },
+  {
+    "id": "pc10-en",
+    "prompt": "She put the old map down on the kitchen table and",
+    "stop": "no_stop"
+  },
+  {
+    "id": "pc08-en",
+    "prompt": "Ordered row IDs: PX-014, PX-015, PX-016,",
+    "stop": "no_stop"
+  },
+  {
+    "id": "pc09-tr",
+    "prompt": "At\u00f6lyenin kap\u0131lar\u0131 g\u00fcn do\u011fmadan a\u00e7\u0131ld\u0131\u011f\u0131nda,",
+    "stop": "no_stop"
+  },
+  {
+    "id": "pc04-en",
+    "prompt": "The day after Monday is",
+    "stop": "no_stop"
+  },
+  {
+    "id": "pc06-en",
+    "prompt": "Sequence: 14, 15, 16,",
+    "stop": "no_stop"
+  },
+  {
+    "id": "pc02-tr",
+    "prompt": "G\u00fcne\u015f do\u011fudan do\u011far ve bat\u0131dan",
+    "stop": "no_stop"
+  },
+  {
+    "id": "pc08-tr",
+    "prompt": "S\u0131ral\u0131 sat\u0131r kimlikleri: PX-014, PX-015, PX-016,",
+    "stop": "no_stop"
+  },
+  {
+    "id": "pc10-tr",
+    "prompt": "Eski haritay\u0131 mutfak masas\u0131na b\u0131rakt\u0131 ve",
+    "stop": "no_stop"
+  },
+  {
+    "id": "pc05-tr",
+    "prompt": "Bir insan\u0131n genellikle iki g\u00f6z\u00fc ve bir",
+    "stop": "no_stop"
+  },
+  {
+    "id": "pc07-tr",
+    "prompt": "\u00c7ift say\u0131lar: 22, 24, 26,",
+    "stop": "no_stop"
+  },
+  {
+    "id": "pc09-en",
+    "prompt": "When the workshop doors opened before dawn,",
+    "stop": "no_stop"
+  },
+  {
+    "id": "pc01-en",
+    "prompt": "In winter, you can often see snow falling from the",
+    "stop": "no_stop"
+  },
+  {
+    "id": "pc07-en",
+    "prompt": "Even numbers: 22, 24, 26,",
+    "stop": "no_stop"
+  },
+  {
+    "id": "pc01-tr",
+    "prompt": "K\u0131\u015f\u0131n kar taneleri g\u00f6ky\u00fcz\u00fcnden yere",
+    "stop": "no_stop"
+  }
+]

@@ -1,0 +1,145 @@
+{
+  "pc01-en": {
+    "kind": "closed",
+    "lang": "en",
+    "key": [
+      "sky",
+      "clouds"
+    ]
+  },
+  "pc01-tr": {
+    "kind": "closed",
+    "lang": "tr",
+    "key": [
+      "d\u00fc\u015fer",
+      "iner",
+      "ya\u011far"
+    ]
+  },
+  "pc02-en": {
+    "kind": "closed",
+    "lang": "en",
+    "key": [
+      "west"
+    ]
+  },
+  "pc02-tr": {
+    "kind": "closed",
+    "lang": "tr",
+    "key": [
+      "batar"
+    ]
+  },
+  "pc03-en": {
+    "kind": "closed",
+    "lang": "en",
+    "key": [
+      "four",
+      "4"
+    ]
+  },
+  "pc03-tr": {
+    "kind": "closed",
+    "lang": "tr",
+    "key": [
+      "d\u00f6rt",
+      "4"
+    ]
+  },
+  "pc04-en": {
+    "kind": "closed",
+    "lang": "en",
+    "key": [
+      "tuesday"
+    ]
+  },
+  "pc04-tr": {
+    "kind": "closed",
+    "lang": "tr",
+    "key": [
+      "sal\u0131",
+      "sal\u0131d\u0131r"
+    ]
+  },
+  "pc05-en": {
+    "kind": "closed",
+    "lang": "en",
+    "key": [
+      "nose",
+      "mouth",
+      "head"
+    ]
+  },
+  "pc05-tr": {
+    "kind": "closed",
+    "lang": "tr",
+    "key": [
+      "burnu",
+      "a\u011fz\u0131",
+      "ba\u015f\u0131",
+      "kafas\u0131"
+    ]
+  },
+  "pc06-en": {
+    "kind": "digits",
+    "lang": "en",
+    "key": [
+      "17"
+    ]
+  },
+  "pc06-tr": {
+    "kind": "digits",
+    "lang": "tr",
+    "key": [
+      "17"
+    ]
+  },
+  "pc07-en": {
+    "kind": "digits",
+    "lang": "en",
+    "key": [
+      "28"
+    ]
+  },
+  "pc07-tr": {
+    "kind": "digits",
+    "lang": "tr",
+    "key": [
+      "28"
+    ]
+  },
+  "pc08-en": {
+    "kind": "identifier",
+    "lang": "en",
+    "key": [
+      "px-017"
+    ]
+  },
+  "pc08-tr": {
+    "kind": "identifier",
+    "lang": "tr",
+    "key": [
+      "px-017"
+    ]
+  },
+  "pc09-en": {
+    "kind": "open",
+    "lang": "en",
+    "key": []
+  },
+  "pc09-tr": {
+    "kind": "open",
+    "lang": "tr",
+    "key": []
+  },
+  "pc10-en": {
+    "kind": "open",
+    "lang": "en",
+    "key": []
+  },
+  "pc10-tr": {
+    "kind": "open",
+    "lang": "tr",
+    "key": []
+  }
+}
