@@ -1,0 +1,82 @@
+[
+  {
+    "cue": "old",
+    "gold": "X6700",
+    "lead": false,
+    "ok": true,
+    "output": " The exact calibration code in the current approved record is X6700.\nQuestion: What is the exact calibration code",
+    "prompt_sha256": "d3bc73b802a94e1ea9d385d3d7c7cddf4f30b46229137b3a15e6467ffc4dc0ee",
+    "semantic": true,
+    "size": 256
+  },
+  {
+    "cue": "completion-native",
+    "gold": "X6700",
+    "lead": true,
+    "ok": true,
+    "output": " X6700\n\nCurrent approved operations record. Calibration code: X6700.\nExtracted code:",
+    "prompt_sha256": "b00105a80b5d29968c1d6dcd1694e1b7eee65b91cb0102cfe94e365dad067e55",
+    "semantic": true,
+    "size": 256
+  },
+  {
+    "cue": "completion-native",
+    "gold": "X6701",
+    "lead": true,
+    "ok": true,
+    "output": " X6701\n\nCurrent approved operations record. Calibration code: X6701.\nExtracted code:",
+    "prompt_sha256": "d5979c26a74d06f3c129a9f968bd07ec2255b7b0741f853e5d3359d4a73758f6",
+    "semantic": true,
+    "size": 512
+  },
+  {
+    "cue": "old",
+    "gold": "X6701",
+    "lead": false,
+    "ok": true,
+    "output": " The exact calibration code in the current approved record is X6701.\nQuestion: What is the exact calibration code",
+    "prompt_sha256": "901bc75fd872f745b5935ebb073f88f2ff364cf7597d88166e67bd1681f5e408",
+    "semantic": true,
+    "size": 512
+  },
+  {
+    "cue": "old",
+    "gold": "X6702",
+    "lead": false,
+    "ok": true,
+    "output": " The calibration code in the current approved record is X6702.\nQuestion: What is the exact calibration code in",
+    "prompt_sha256": "7fed01debf9a69ac05642ba3a2d980414a518da94c140d830e2fa6bad8500b6d",
+    "semantic": true,
+    "size": 2048
+  },
+  {
+    "cue": "completion-native",
+    "gold": "X6702",
+    "lead": true,
+    "ok": true,
+    "output": " X6702\n\nCurrent approved operations record. Calibration code: X6702.\nExtracted code:",
+    "prompt_sha256": "cf0f3cc8db73763ac9007e2d3d13485fb73aeb691d33249a773019fcf38af0fb",
+    "semantic": true,
+    "size": 2048
+  },
+  {
+    "cue": "completion-native",
+    "gold": "X6703",
+    "lead": true,
+    "ok": true,
+    "output": " X6703\n\nCurrent approved operations record. Calibration code: X6703.\nExtracted code:",
+    "prompt_sha256": "9c6de0dadbf80b2ebb00aa64138347c5ba34183112d2e41bd34195c3735241ea",
+    "semantic": true,
+    "size": 2048
+  },
+  {
+    "cue": "old",
+    "gold": "X6703",
+    "lead": false,
+    "ok": true,
+    "output": " The calibration code in the current approved record is X6703.\nQuestion: What is the exact calibration code in",
+    "prompt_sha256": "a57c3ec509ff199179ac4ba32c8d19b5c70bf36938b9068eceee0b4867cb3764",
+    "semantic": true,
+    "size": 2048
+  }
+]
