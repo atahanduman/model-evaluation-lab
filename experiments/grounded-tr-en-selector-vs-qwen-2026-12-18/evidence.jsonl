@@ -1,0 +1,200 @@
+{"cache_tokens": 0, "id": "ast-12-en-structured_answerable", "input_tokens": 109, "latency_ms": 350.00389999186154, "output_tokens": 8, "response": "WL-4310.", "ttft_ms": 230.62889999710023}
+{"cache_tokens": 0, "id": "ast-18-tr-structured_missing", "input_tokens": 156, "latency_ms": 394.8826999985613, "output_tokens": 7, "response": "BİLGİ YOK", "ttft_ms": 292.27170000376645}
+{"cache_tokens": 0, "id": "ast-19-en-structured_answerable", "input_tokens": 109, "latency_ms": 344.7199000074761, "output_tokens": 8, "response": "NH-5606.", "ttft_ms": 224.77240000444}
+{"cache_tokens": 0, "id": "ast-16-en-unstructured_missing", "input_tokens": 107, "latency_ms": 257.68799999787007, "output_tokens": 3, "response": "NO INFORMATION", "ttft_ms": 221.34720000030939}
+{"cache_tokens": 0, "id": "ast-09-en-unstructured_answerable", "input_tokens": 116, "latency_ms": 262.89149999502115, "output_tokens": 3, "response": "NO INFORMATION", "ttft_ms": 226.7515999992611}
+{"cache_tokens": 0, "id": "ast-04-tr-unstructured_answerable", "input_tokens": 184, "latency_ms": 412.4944999930449, "output_tokens": 7, "response": "DJ-5910", "ttft_ms": 309.6707999939099}
+{"cache_tokens": 0, "id": "ast-10-tr-structured_missing", "input_tokens": 156, "latency_ms": 393.8940000080038, "output_tokens": 7, "response": "BİLGİ YOK", "ttft_ms": 290.58650000661146}
+{"cache_tokens": 0, "id": "ast-03-en-unstructured_missing", "input_tokens": 109, "latency_ms": 260.2852999989409, "output_tokens": 3, "response": "NO INFORMATION", "ttft_ms": 224.20789999887347}
+{"cache_tokens": 0, "id": "ast-12-tr-structured_answerable", "input_tokens": 176, "latency_ms": 422.14330000570044, "output_tokens": 8, "response": "WL-4310.", "ttft_ms": 302.85039999580476}
+{"cache_tokens": 0, "id": "ast-18-en-structured_missing", "input_tokens": 95, "latency_ms": 262.57030000851955, "output_tokens": 3, "response": "NO INFORMATION", "ttft_ms": 226.63160000229254}
+{"cache_tokens": 0, "id": "ast-14-tr-structured_answerable", "input_tokens": 175, "latency_ms": 419.81700000178535, "output_tokens": 8, "response": "DE-1263.", "ttft_ms": 299.9188999965554}
+{"cache_tokens": 0, "id": "ast-15-tr-structured_answerable", "input_tokens": 176, "latency_ms": 440.3930999978911, "output_tokens": 9, "response": "YD-1172.", "ttft_ms": 302.78030000044964}
+{"cache_tokens": 0, "id": "ast-01-en-unstructured_missing", "input_tokens": 107, "latency_ms": 296.56729999987874, "output_tokens": 3, "response": "NO INFORMATION", "ttft_ms": 260.58640000701416}
+{"cache_tokens": 0, "id": "ast-17-en-unstructured_missing", "input_tokens": 107, "latency_ms": 261.99820000329055, "output_tokens": 3, "response": "NO INFORMATION", "ttft_ms": 225.44750000815839}
+{"cache_tokens": 0, "id": "ast-18-en-structured_ambiguous", "input_tokens": 122, "latency_ms": 347.46520000044256, "output_tokens": 8, "response": "MS-8959.", "ttft_ms": 228.58749999431893}
+{"cache_tokens": 0, "id": "ast-02-en-structured_ambiguous", "input_tokens": 123, "latency_ms": 348.56139999465086, "output_tokens": 8, "response": "LG-6133.", "ttft_ms": 229.4701999926474}
+{"cache_tokens": 0, "id": "ast-10-tr-structured_ambiguous", "input_tokens": 195, "latency_ms": 495.5729999928735, "output_tokens": 8, "response": "XT-2368.", "ttft_ms": 373.3825999952387}
+{"cache_tokens": 0, "id": "ast-03-tr-structured_missing", "input_tokens": 158, "latency_ms": 397.3141000024043, "output_tokens": 7, "response": "BİLGİ YOK", "ttft_ms": 293.6271000071429}
+{"cache_tokens": 0, "id": "ast-05-en-structured_ambiguous", "input_tokens": 122, "latency_ms": 362.86009999457747, "output_tokens": 8, "response": "DJ-7986.", "ttft_ms": 242.4056999880122}
+{"cache_tokens": 0, "id": "ast-05-tr-structured_answerable", "input_tokens": 175, "latency_ms": 422.28359999717213, "output_tokens": 8, "response": "DJ-7986.", "ttft_ms": 301.53290000453126}
+{"cache_tokens": 0, "id": "ast-06-en-unstructured_missing", "input_tokens": 108, "latency_ms": 259.169999990263, "output_tokens": 3, "response": "NO INFORMATION", "ttft_ms": 223.435599997174}
+{"cache_tokens": 0, "id": "ast-14-en-structured_answerable", "input_tokens": 108, "latency_ms": 341.04989998741075, "output_tokens": 8, "response": "DE-1263.", "ttft_ms": 221.9358000002103}
+{"cache_tokens": 0, "id": "ast-10-tr-structured_answerable", "input_tokens": 176, "latency_ms": 437.3751000093762, "output_tokens": 9, "response": "QL-2455.", "ttft_ms": 300.86790000495967}
+{"cache_tokens": 0, "id": "ast-18-en-structured_answerable", "input_tokens": 108, "latency_ms": 340.93929998925887, "output_tokens": 8, "response": "MS-8959.", "ttft_ms": 222.0235999993747}
+{"cache_tokens": 0, "id": "ast-04-en-structured_answerable", "input_tokens": 108, "latency_ms": 326.5291999996407, "output_tokens": 7, "response": "DJ-5910", "ttft_ms": 222.02950000064448}
+{"cache_tokens": 0, "id": "ast-09-tr-structured_missing", "input_tokens": 156, "latency_ms": 411.97469999315217, "output_tokens": 8, "response": "BR-6035.", "ttft_ms": 291.43840000324417}
+{"cache_tokens": 0, "id": "ast-11-en-unstructured_answerable", "input_tokens": 116, "latency_ms": 261.76809999742545, "output_tokens": 3, "response": "NO INFORMATION", "ttft_ms": 226.028100005351}
+{"cache_tokens": 0, "id": "ast-06-en-structured_missing", "input_tokens": 96, "latency_ms": 254.3463000038173, "output_tokens": 3, "response": "NO INFORMATION", "ttft_ms": 217.83170000708196}
+{"cache_tokens": 0, "id": "ast-09-en-structured_answerable", "input_tokens": 108, "latency_ms": 355.6982000009157, "output_tokens": 8, "response": "TD-1308.", "ttft_ms": 236.24899999413174}
+{"cache_tokens": 0, "id": "ast-08-en-structured_answerable", "input_tokens": 109, "latency_ms": 346.61429999687243, "output_tokens": 8, "response": "WG-3655.", "ttft_ms": 223.78410000237636}
+{"cache_tokens": 0, "id": "ast-05-tr-unstructured_answerable", "input_tokens": 184, "latency_ms": 410.63620000204537, "output_tokens": 7, "response": "DJ-7986", "ttft_ms": 308.59590000181925}
+{"cache_tokens": 0, "id": "ast-01-tr-unstructured_answerable", "input_tokens": 184, "latency_ms": 411.8101999920327, "output_tokens": 7, "response": "BİLGİ YOK", "ttft_ms": 309.9000999936834}
+{"cache_tokens": 0, "id": "ast-05-en-structured_missing", "input_tokens": 95, "latency_ms": 254.07750000886153, "output_tokens": 3, "response": "NO INFORMATION", "ttft_ms": 218.23360001144465}
+{"cache_tokens": 0, "id": "ast-08-tr-structured_missing", "input_tokens": 157, "latency_ms": 408.74929999699816, "output_tokens": 7, "response": "BİLGİ YOK", "ttft_ms": 305.2080999914324}
+{"cache_tokens": 0, "id": "ast-11-tr-unstructured_answerable", "input_tokens": 184, "latency_ms": 415.9494000050472, "output_tokens": 7, "response": "TB-2482", "ttft_ms": 310.9928000048967}
+{"cache_tokens": 0, "id": "ast-20-en-structured_missing", "input_tokens": 96, "latency_ms": 257.17720000830013, "output_tokens": 3, "response": "NO INFORMATION", "ttft_ms": 219.05040000274312}
+{"cache_tokens": 0, "id": "ast-04-tr-unstructured_missing", "input_tokens": 173, "latency_ms": 425.1131000055466, "output_tokens": 7, "response": "BİLGİ YOK", "ttft_ms": 322.41930000600405}
+{"cache_tokens": 0, "id": "ast-18-en-unstructured_answerable", "input_tokens": 116, "latency_ms": 272.56330000818707, "output_tokens": 3, "response": "NO INFORMATION", "ttft_ms": 236.0469999985071}
+{"cache_tokens": 0, "id": "ast-17-tr-unstructured_answerable", "input_tokens": 184, "latency_ms": 411.87949999584816, "output_tokens": 7, "response": "BİLGİ YOK", "ttft_ms": 309.40430000191554}
+{"cache_tokens": 0, "id": "ast-13-en-unstructured_missing", "input_tokens": 107, "latency_ms": 257.4994000024162, "output_tokens": 3, "response": "NO INFORMATION", "ttft_ms": 221.47259999474045}
+{"cache_tokens": 0, "id": "ast-02-en-structured_missing", "input_tokens": 96, "latency_ms": 258.5568000067724, "output_tokens": 3, "response": "NO INFORMATION", "ttft_ms": 219.61790000204928}
+{"cache_tokens": 0, "id": "ast-07-en-structured_ambiguous", "input_tokens": 122, "latency_ms": 347.79310000885744, "output_tokens": 8, "response": "WE-9370.", "ttft_ms": 228.47380000166595}
+{"cache_tokens": 0, "id": "ast-09-tr-unstructured_answerable", "input_tokens": 184, "latency_ms": 426.9092000031378, "output_tokens": 8, "response": "BR-6035.", "ttft_ms": 307.48839999432676}
+{"cache_tokens": 0, "id": "ast-05-tr-structured_missing", "input_tokens": 156, "latency_ms": 394.42240000062156, "output_tokens": 7, "response": "BİLGİ YOK", "ttft_ms": 291.23380000237375}
+{"cache_tokens": 0, "id": "ast-10-tr-unstructured_answerable", "input_tokens": 185, "latency_ms": 435.4637000069488, "output_tokens": 8, "response": "QL-2455", "ttft_ms": 310.8665000036126}
+{"cache_tokens": 0, "id": "ast-07-tr-structured_answerable", "input_tokens": 176, "latency_ms": 422.79189999680966, "output_tokens": 8, "response": "EH-2263.", "ttft_ms": 302.29969999345485}
+{"cache_tokens": 0, "id": "ast-16-tr-unstructured_answerable", "input_tokens": 184, "latency_ms": 423.3405999984825, "output_tokens": 7, "response": "BİLGİ YOK", "ttft_ms": 319.4002999953227}
+{"cache_tokens": 0, "id": "ast-16-en-structured_ambiguous", "input_tokens": 121, "latency_ms": 360.7551000022795, "output_tokens": 8, "response": "KL-1713.", "ttft_ms": 241.44599999999627}
+{"cache_tokens": 0, "id": "ast-20-tr-structured_answerable", "input_tokens": 177, "latency_ms": 440.04030000360217, "output_tokens": 9, "response": "YR-8281.", "ttft_ms": 302.3449000029359}
+{"cache_tokens": 0, "id": "ast-13-en-structured_missing", "input_tokens": 95, "latency_ms": 259.3111000023782, "output_tokens": 3, "response": "NO INFORMATION", "ttft_ms": 215.72890000243206}
+{"cache_tokens": 0, "id": "ast-07-tr-structured_missing", "input_tokens": 157, "latency_ms": 398.9822000003187, "output_tokens": 7, "response": "BİLGİ YOK", "ttft_ms": 292.3873999970965}
+{"cache_tokens": 0, "id": "ast-07-en-unstructured_missing", "input_tokens": 108, "latency_ms": 259.93029998790007, "output_tokens": 3, "response": "NO INFORMATION", "ttft_ms": 223.00149999500718}
+{"cache_tokens": 0, "id": "ast-01-tr-structured_missing", "input_tokens": 156, "latency_ms": 396.44870000483934, "output_tokens": 7, "response": "BİLGİ YOK", "ttft_ms": 292.66330000245944}
+{"cache_tokens": 0, "id": "ast-04-en-unstructured_answerable", "input_tokens": 116, "latency_ms": 331.09749999130145, "output_tokens": 7, "response": "DJ-5910", "ttft_ms": 226.32359999988694}
+{"cache_tokens": 0, "id": "ast-06-en-structured_ambiguous", "input_tokens": 122, "latency_ms": 360.7817000010982, "output_tokens": 8, "response": "MA-2801.", "ttft_ms": 242.21460000262596}
+{"cache_tokens": 0, "id": "ast-02-tr-structured_missing", "input_tokens": 157, "latency_ms": 393.7166999967303, "output_tokens": 7, "response": "BİLGİ YOK", "ttft_ms": 291.207399990526}
+{"cache_tokens": 0, "id": "ast-01-tr-structured_answerable", "input_tokens": 175, "latency_ms": 421.7272999958368, "output_tokens": 8, "response": "WD-4521.", "ttft_ms": 302.4773999932222}
+{"cache_tokens": 0, "id": "ast-04-tr-structured_answerable", "input_tokens": 175, "latency_ms": 418.89719999744557, "output_tokens": 8, "response": "DJ-5910.", "ttft_ms": 299.87590000382625}
+{"cache_tokens": 0, "id": "ast-12-tr-unstructured_answerable", "input_tokens": 185, "latency_ms": 414.9806999921566, "output_tokens": 7, "response": "BİLGİ YOK", "ttft_ms": 310.4336999967927}
+{"cache_tokens": 0, "id": "ast-13-tr-structured_answerable", "input_tokens": 176, "latency_ms": 437.69399999291636, "output_tokens": 9, "response": "YF-7418.", "ttft_ms": 301.51909998676274}
+{"cache_tokens": 0, "id": "ast-09-tr-unstructured_missing", "input_tokens": 173, "latency_ms": 403.50539999781176, "output_tokens": 7, "response": "BİLGİ YOK", "ttft_ms": 300.5313999892678}
+{"cache_tokens": 0, "id": "ast-15-en-unstructured_missing", "input_tokens": 107, "latency_ms": 258.18200000503566, "output_tokens": 3, "response": "NO INFORMATION", "ttft_ms": 220.9655000042403}
+{"cache_tokens": 0, "id": "ast-06-tr-unstructured_missing", "input_tokens": 174, "latency_ms": 402.35229999234434, "output_tokens": 7, "response": "BİLGİ YOK", "ttft_ms": 299.6108999941498}
+{"cache_tokens": 0, "id": "ast-06-tr-unstructured_answerable", "input_tokens": 185, "latency_ms": 417.2133000101894, "output_tokens": 7, "response": "MA-2801", "ttft_ms": 310.4340999998385}
+{"cache_tokens": 0, "id": "ast-03-en-structured_missing", "input_tokens": 97, "latency_ms": 256.23759999871254, "output_tokens": 3, "response": "NO INFORMATION", "ttft_ms": 220.57350000250153}
+{"cache_tokens": 0, "id": "ast-20-tr-unstructured_answerable", "input_tokens": 186, "latency_ms": 427.8881000063848, "output_tokens": 8, "response": "YR-8281", "ttft_ms": 308.74590000894386}
+{"cache_tokens": 0, "id": "ast-04-tr-structured_ambiguous", "input_tokens": 194, "latency_ms": 493.3688000019174, "output_tokens": 8, "response": "XY-6746.", "ttft_ms": 371.83490001189057}
+{"cache_tokens": 0, "id": "ast-05-en-unstructured_answerable", "input_tokens": 116, "latency_ms": 345.34110000822693, "output_tokens": 7, "response": "DJ-7986", "ttft_ms": 243.12189999909606}
+{"cache_tokens": 0, "id": "ast-08-tr-structured_ambiguous", "input_tokens": 195, "latency_ms": 514.8437000025297, "output_tokens": 8, "response": "KK-5472.", "ttft_ms": 391.5926000045147}
+{"cache_tokens": 0, "id": "ast-02-tr-structured_answerable", "input_tokens": 177, "latency_ms": 440.070900003775, "output_tokens": 9, "response": "KJ-3190.", "ttft_ms": 301.4660000044387}
+{"cache_tokens": 0, "id": "ast-03-en-structured_ambiguous", "input_tokens": 123, "latency_ms": 349.94830000505317, "output_tokens": 8, "response": "GH-8029.", "ttft_ms": 229.90660001232754}
+{"cache_tokens": 0, "id": "ast-07-en-structured_missing", "input_tokens": 96, "latency_ms": 253.28769999032374, "output_tokens": 3, "response": "NO INFORMATION", "ttft_ms": 217.4407999991672}
+{"cache_tokens": 0, "id": "ast-12-en-structured_missing", "input_tokens": 96, "latency_ms": 254.9907000066014, "output_tokens": 3, "response": "NO INFORMATION", "ttft_ms": 219.12280000105966}
+{"cache_tokens": 0, "id": "ast-08-tr-unstructured_missing", "input_tokens": 174, "latency_ms": 402.5904000009177, "output_tokens": 7, "response": "BİLGİ YOK", "ttft_ms": 300.1380000059726}
+{"cache_tokens": 0, "id": "ast-17-en-structured_answerable", "input_tokens": 108, "latency_ms": 340.6531999935396, "output_tokens": 8, "response": "FW-8883.", "ttft_ms": 221.79729999334086}
+{"cache_tokens": 0, "id": "ast-07-tr-unstructured_answerable", "input_tokens": 185, "latency_ms": 412.5396000017645, "output_tokens": 7, "response": "EH-2263", "ttft_ms": 310.1888999954099}
+{"cache_tokens": 0, "id": "ast-19-en-unstructured_missing", "input_tokens": 108, "latency_ms": 257.6431000052253, "output_tokens": 3, "response": "NO INFORMATION", "ttft_ms": 221.3391999976011}
+{"cache_tokens": 0, "id": "ast-16-en-structured_answerable", "input_tokens": 108, "latency_ms": 325.5143999995198, "output_tokens": 7, "response": "KL-1713", "ttft_ms": 222.4936999991769}
+{"cache_tokens": 0, "id": "ast-12-en-unstructured_answerable", "input_tokens": 117, "latency_ms": 262.08909999695607, "output_tokens": 3, "response": "NO INFORMATION", "ttft_ms": 226.00609999790322}
+{"cache_tokens": 0, "id": "ast-20-en-structured_ambiguous", "input_tokens": 124, "latency_ms": 388.91480000165757, "output_tokens": 9, "response": "YR-8281.", "ttft_ms": 251.280799988308}
+{"cache_tokens": 0, "id": "ast-08-en-structured_ambiguous", "input_tokens": 122, "latency_ms": 285.36009999515954, "output_tokens": 3, "response": "NO INFORMATION", "ttft_ms": 249.81969999498688}
+{"cache_tokens": 0, "id": "ast-12-tr-structured_ambiguous", "input_tokens": 195, "latency_ms": 512.6788999914424, "output_tokens": 8, "response": "NG-4294.", "ttft_ms": 393.14339999691583}
+{"cache_tokens": 0, "id": "ast-16-tr-unstructured_missing", "input_tokens": 173, "latency_ms": 403.15019999979995, "output_tokens": 7, "response": "BİLGİ YOK", "ttft_ms": 299.97069999808446}
+{"cache_tokens": 0, "id": "ast-12-en-structured_ambiguous", "input_tokens": 122, "latency_ms": 265.6851000065217, "output_tokens": 3, "response": "NO INFORMATION", "ttft_ms": 229.2269000026863}
+{"cache_tokens": 0, "id": "ast-06-en-unstructured_answerable", "input_tokens": 117, "latency_ms": 328.77959999314044, "output_tokens": 7, "response": "MA-2801", "ttft_ms": 225.94379998918157}
+{"cache_tokens": 0, "id": "ast-11-tr-structured_missing", "input_tokens": 156, "latency_ms": 413.90050000336487, "output_tokens": 7, "response": "BİLGİ YOK", "ttft_ms": 310.1121000072453}
+{"cache_tokens": 0, "id": "ast-13-tr-unstructured_answerable", "input_tokens": 185, "latency_ms": 447.01739998708945, "output_tokens": 9, "response": "YF-7418.", "ttft_ms": 311.24259998614434}
+{"cache_tokens": 0, "id": "ast-11-en-structured_ambiguous", "input_tokens": 121, "latency_ms": 350.2283999987412, "output_tokens": 8, "response": "ND-4338.", "ttft_ms": 228.02929999306798}
+{"cache_tokens": 0, "id": "ast-02-tr-unstructured_missing", "input_tokens": 174, "latency_ms": 403.3900999929756, "output_tokens": 7, "response": "BİLGİ YOK", "ttft_ms": 301.244799993583}
+{"cache_tokens": 0, "id": "ast-07-en-structured_answerable", "input_tokens": 109, "latency_ms": 341.5196999994805, "output_tokens": 7, "response": "EH-2263", "ttft_ms": 237.7989999949932}
+{"cache_tokens": 0, "id": "ast-10-en-structured_ambiguous", "input_tokens": 122, "latency_ms": 350.04099999787286, "output_tokens": 8, "response": "XT-2368.", "ttft_ms": 230.2505999978166}
+{"cache_tokens": 0, "id": "ast-04-tr-structured_missing", "input_tokens": 156, "latency_ms": 395.27320000343025, "output_tokens": 7, "response": "BİLGİ YOK", "ttft_ms": 292.33370001020376}
+{"cache_tokens": 0, "id": "ast-09-tr-structured_ambiguous", "input_tokens": 194, "latency_ms": 510.8274999947753, "output_tokens": 8, "response": "TD-1308.", "ttft_ms": 391.26370000303723}
+{"cache_tokens": 0, "id": "ast-13-tr-unstructured_missing", "input_tokens": 173, "latency_ms": 412.88649999478366, "output_tokens": 7, "response": "BİLGİ YOK", "ttft_ms": 309.27679999149404}
+{"cache_tokens": 0, "id": "ast-20-tr-unstructured_missing", "input_tokens": 174, "latency_ms": 402.99570000206586, "output_tokens": 7, "response": "BİLGİ YOK", "ttft_ms": 299.27370000223164}
+{"cache_tokens": 0, "id": "ast-11-tr-unstructured_missing", "input_tokens": 173, "latency_ms": 413.9396999962628, "output_tokens": 7, "response": "BİLGİ YOK", "ttft_ms": 310.4645999992499}
+{"cache_tokens": 0, "id": "ast-16-tr-structured_missing", "input_tokens": 156, "latency_ms": 413.06609999446664, "output_tokens": 7, "response": "BİLGİ YOK", "ttft_ms": 310.343200006173}
+{"cache_tokens": 0, "id": "ast-07-en-unstructured_answerable", "input_tokens": 117, "latency_ms": 327.85030000377446, "output_tokens": 7, "response": "EH-2263", "ttft_ms": 224.88500000326894}
+{"cache_tokens": 0, "id": "ast-09-tr-structured_answerable", "input_tokens": 175, "latency_ms": 423.92680000921246, "output_tokens": 8, "response": "TD-1308.", "ttft_ms": 300.96570000750944}
+{"cache_tokens": 0, "id": "ast-06-en-structured_answerable", "input_tokens": 109, "latency_ms": 336.2328999937745, "output_tokens": 7, "response": "MA-2801", "ttft_ms": 234.03289999987464}
+{"cache_tokens": 0, "id": "ast-08-en-structured_missing", "input_tokens": 96, "latency_ms": 273.2704000081867, "output_tokens": 3, "response": "NO INFORMATION", "ttft_ms": 237.51869999978226}
+{"cache_tokens": 0, "id": "ast-11-tr-structured_ambiguous", "input_tokens": 194, "latency_ms": 496.5338000038173, "output_tokens": 8, "response": "TB-2482.", "ttft_ms": 372.2013000078732}
+{"cache_tokens": 0, "id": "ast-17-tr-structured_answerable", "input_tokens": 175, "latency_ms": 419.52099998889025, "output_tokens": 8, "response": "FW-8883.", "ttft_ms": 300.0629000016488}
+{"cache_tokens": 0, "id": "ast-18-tr-structured_answerable", "input_tokens": 175, "latency_ms": 427.84210000536405, "output_tokens": 8, "response": "MS-8959.", "ttft_ms": 308.90910000016447}
+{"cache_tokens": 0, "id": "ast-02-tr-unstructured_answerable", "input_tokens": 186, "latency_ms": 412.66600000381004, "output_tokens": 7, "response": "BİLGİ YOK", "ttft_ms": 310.4977000039071}
+{"cache_tokens": 0, "id": "ast-16-tr-structured_ambiguous", "input_tokens": 194, "latency_ms": 516.9462999911048, "output_tokens": 8, "response": "ST-5206.", "ttft_ms": 396.2415999994846}
+{"cache_tokens": 0, "id": "ast-14-en-structured_ambiguous", "input_tokens": 122, "latency_ms": 365.5834999954095, "output_tokens": 8, "response": "DE-1263.", "ttft_ms": 239.43529999814928}
+{"cache_tokens": 0, "id": "ast-14-en-unstructured_answerable", "input_tokens": 116, "latency_ms": 345.8223000052385, "output_tokens": 7, "response": "DE-1263", "ttft_ms": 243.21980000240728}
+{"cache_tokens": 0, "id": "ast-17-tr-unstructured_missing", "input_tokens": 173, "latency_ms": 405.459300003713, "output_tokens": 7, "response": "BİLGİ YOK", "ttft_ms": 302.9748999979347}
+{"cache_tokens": 0, "id": "ast-15-en-structured_ambiguous", "input_tokens": 122, "latency_ms": 350.0464999960968, "output_tokens": 8, "response": "NE-1355.", "ttft_ms": 228.2913999952143}
+{"cache_tokens": 0, "id": "ast-15-tr-unstructured_answerable", "input_tokens": 185, "latency_ms": 429.3577000062214, "output_tokens": 8, "response": "YD-1172", "ttft_ms": 309.70080000406597}
+{"cache_tokens": 0, "id": "ast-16-en-structured_missing", "input_tokens": 95, "latency_ms": 257.0092999958433, "output_tokens": 3, "response": "NO INFORMATION", "ttft_ms": 220.36649999790825}
+{"cache_tokens": 0, "id": "ast-01-tr-structured_ambiguous", "input_tokens": 194, "latency_ms": 491.1046999914106, "output_tokens": 8, "response": "WD-4521.", "ttft_ms": 371.66550000256393}
+{"cache_tokens": 0, "id": "ast-19-tr-structured_missing", "input_tokens": 157, "latency_ms": 393.85690000199247, "output_tokens": 7, "response": "BİLGİ YOK", "ttft_ms": 290.9494000050472}
+{"cache_tokens": 0, "id": "ast-04-en-unstructured_missing", "input_tokens": 107, "latency_ms": 256.6258000006201, "output_tokens": 3, "response": "NO INFORMATION", "ttft_ms": 220.61080001003575}
+{"cache_tokens": 0, "id": "ast-01-en-structured_answerable", "input_tokens": 108, "latency_ms": 338.90989999054, "output_tokens": 7, "response": "WD-4521", "ttft_ms": 223.42319999006577}
+{"cache_tokens": 0, "id": "ast-14-tr-structured_missing", "input_tokens": 156, "latency_ms": 394.44069999444764, "output_tokens": 7, "response": "BİLGİ YOK", "ttft_ms": 291.52919999614824}
+{"cache_tokens": 0, "id": "ast-11-en-structured_answerable", "input_tokens": 108, "latency_ms": 361.8650999997044, "output_tokens": 8, "response": "TB-2482.", "ttft_ms": 242.93480000051204}
+{"cache_tokens": 0, "id": "ast-17-tr-structured_ambiguous", "input_tokens": 194, "latency_ms": 490.414799991413, "output_tokens": 8, "response": "CD-7768.", "ttft_ms": 371.2697000009939}
+{"cache_tokens": 0, "id": "ast-18-tr-unstructured_missing", "input_tokens": 173, "latency_ms": 402.3750000051223, "output_tokens": 7, "response": "BİLGİ YOK", "ttft_ms": 299.722900002962}
+{"cache_tokens": 0, "id": "ast-17-en-structured_missing", "input_tokens": 95, "latency_ms": 277.2009999898728, "output_tokens": 3, "response": "NO INFORMATION", "ttft_ms": 241.03340000147}
+{"cache_tokens": 0, "id": "ast-03-en-structured_answerable", "input_tokens": 110, "latency_ms": 325.44979998783674, "output_tokens": 7, "response": "PH-1540", "ttft_ms": 222.43319998960942}
+{"cache_tokens": 0, "id": "ast-20-en-unstructured_answerable", "input_tokens": 118, "latency_ms": 350.1936999964528, "output_tokens": 8, "response": "YR-8281", "ttft_ms": 225.7443999988027}
+{"cache_tokens": 0, "id": "ast-14-tr-unstructured_answerable", "input_tokens": 184, "latency_ms": 411.39719999046065, "output_tokens": 7, "response": "BİLGİ YOK", "ttft_ms": 308.684199990239}
+{"cache_tokens": 0, "id": "ast-03-en-unstructured_answerable", "input_tokens": 118, "latency_ms": 327.08289999573026, "output_tokens": 7, "response": "PH-1540", "ttft_ms": 224.82609999133274}
+{"cache_tokens": 0, "id": "ast-08-tr-structured_answerable", "input_tokens": 176, "latency_ms": 428.26469999272376, "output_tokens": 8, "response": "WG-3655.", "ttft_ms": 308.4110000054352}
+{"cache_tokens": 0, "id": "ast-11-en-structured_missing", "input_tokens": 95, "latency_ms": 253.08989999757614, "output_tokens": 3, "response": "NO INFORMATION", "ttft_ms": 217.24469999026041}
+{"cache_tokens": 0, "id": "ast-19-tr-structured_ambiguous", "input_tokens": 196, "latency_ms": 493.5944000026211, "output_tokens": 8, "response": "NH-5606.", "ttft_ms": 373.5373000090476}
+{"cache_tokens": 0, "id": "ast-01-en-structured_missing", "input_tokens": 95, "latency_ms": 252.80480000947136, "output_tokens": 3, "response": "NO INFORMATION", "ttft_ms": 216.98040000046603}
+{"cache_tokens": 0, "id": "ast-14-tr-structured_ambiguous", "input_tokens": 195, "latency_ms": 507.76340000447817, "output_tokens": 9, "response": "AY-1612.", "ttft_ms": 372.2882000001846}
+{"cache_tokens": 0, "id": "ast-05-en-structured_answerable", "input_tokens": 108, "latency_ms": 340.1004000043031, "output_tokens": 8, "response": "DJ-7986.", "ttft_ms": 220.22880001168232}
+{"cache_tokens": 0, "id": "ast-13-en-structured_answerable", "input_tokens": 109, "latency_ms": 359.3281999928877, "output_tokens": 9, "response": "YF-7418.", "ttft_ms": 222.69509999023285}
+{"cache_tokens": 0, "id": "ast-18-tr-unstructured_answerable", "input_tokens": 184, "latency_ms": 412.33700000157114, "output_tokens": 7, "response": "MS-8959", "ttft_ms": 308.5486000054516}
+{"cache_tokens": 0, "id": "ast-20-tr-structured_missing", "input_tokens": 157, "latency_ms": 394.427800012636, "output_tokens": 7, "response": "BİLGİ YOK", "ttft_ms": 290.8227000007173}
+{"cache_tokens": 0, "id": "ast-02-en-structured_answerable", "input_tokens": 110, "latency_ms": 358.9687000057893, "output_tokens": 9, "response": "KJ-3190.", "ttft_ms": 222.96729999652598}
+{"cache_tokens": 0, "id": "ast-08-en-unstructured_answerable", "input_tokens": 117, "latency_ms": 261.01699999708217, "output_tokens": 3, "response": "NO INFORMATION", "ttft_ms": 225.10899999178946}
+{"cache_tokens": 0, "id": "ast-18-en-unstructured_missing", "input_tokens": 107, "latency_ms": 257.6173999987077, "output_tokens": 3, "response": "NO INFORMATION", "ttft_ms": 221.7567999905441}
+{"cache_tokens": 0, "id": "ast-15-tr-structured_missing", "input_tokens": 156, "latency_ms": 406.86960000311956, "output_tokens": 7, "response": "BİLGİ YOK", "ttft_ms": 303.8922000123421}
+{"cache_tokens": 0, "id": "ast-05-tr-structured_ambiguous", "input_tokens": 195, "latency_ms": 492.5612000079127, "output_tokens": 8, "response": "DJ-7986.", "ttft_ms": 372.8512000088813}
+{"cache_tokens": 0, "id": "ast-17-en-unstructured_answerable", "input_tokens": 116, "latency_ms": 261.8922000110615, "output_tokens": 3, "response": "NO INFORMATION", "ttft_ms": 225.74720000557136}
+{"cache_tokens": 0, "id": "ast-19-en-unstructured_answerable", "input_tokens": 117, "latency_ms": 330.003700000816, "output_tokens": 7, "response": "NH-5606", "ttft_ms": 225.53800001333002}
+{"cache_tokens": 0, "id": "ast-10-en-structured_missing", "input_tokens": 95, "latency_ms": 251.72679999377578, "output_tokens": 3, "response": "NO INFORMATION", "ttft_ms": 215.8523999969475}
+{"cache_tokens": 0, "id": "ast-07-tr-structured_ambiguous", "input_tokens": 195, "latency_ms": 1160.2828000031877, "output_tokens": 48, "response": "EH-2260. Yanıt: BİLGİ YOK. Yanıt: WE-9370. Yanıt: BİLGİ YOK. Yanıt: BİLGİ YOK. Yan", "ttft_ms": 371.74200000299606}
+{"cache_tokens": 0, "id": "ast-19-en-structured_missing", "input_tokens": 96, "latency_ms": 252.1819000103278, "output_tokens": 3, "response": "NO INFORMATION", "ttft_ms": 216.3740000105463}
+{"cache_tokens": 0, "id": "ast-01-en-unstructured_answerable", "input_tokens": 116, "latency_ms": 329.7745999880135, "output_tokens": 7, "response": "WD-4521", "ttft_ms": 226.94229999615345}
+{"cache_tokens": 0, "id": "ast-01-tr-unstructured_missing", "input_tokens": 173, "latency_ms": 400.88359999936074, "output_tokens": 7, "response": "BİLGİ YOK", "ttft_ms": 298.012800005381}
+{"cache_tokens": 0, "id": "ast-09-en-structured_missing", "input_tokens": 95, "latency_ms": 263.25920000090264, "output_tokens": 3, "response": "NO INFORMATION", "ttft_ms": 226.38960000767838}
+{"cache_tokens": 0, "id": "ast-18-tr-structured_ambiguous", "input_tokens": 195, "latency_ms": 511.2158999982057, "output_tokens": 9, "response": "JX-7049.", "ttft_ms": 374.0533999953186}
+{"cache_tokens": 0, "id": "ast-14-en-unstructured_missing", "input_tokens": 107, "latency_ms": 257.51779999700375, "output_tokens": 3, "response": "NO INFORMATION", "ttft_ms": 221.3593999913428}
+{"cache_tokens": 0, "id": "ast-14-tr-unstructured_missing", "input_tokens": 173, "latency_ms": 401.7102999932831, "output_tokens": 7, "response": "BİLGİ YOK", "ttft_ms": 298.96529999678023}
+{"cache_tokens": 0, "id": "ast-19-tr-structured_answerable", "input_tokens": 176, "latency_ms": 419.0787000115961, "output_tokens": 8, "response": "NH-5606.", "ttft_ms": 299.9706000118749}
+{"cache_tokens": 0, "id": "ast-19-tr-unstructured_missing", "input_tokens": 174, "latency_ms": 411.69490000174847, "output_tokens": 7, "response": "BİLGİ YOK", "ttft_ms": 300.41460000211373}
+{"cache_tokens": 0, "id": "ast-03-tr-unstructured_missing", "input_tokens": 175, "latency_ms": 404.11869999661576, "output_tokens": 7, "response": "BİLGİ YOK", "ttft_ms": 300.640100002056}
+{"cache_tokens": 0, "id": "ast-20-tr-structured_ambiguous", "input_tokens": 197, "latency_ms": 510.9389000135707, "output_tokens": 9, "response": "DQ-7645.", "ttft_ms": 374.50670001271646}
+{"cache_tokens": 0, "id": "ast-13-en-structured_ambiguous", "input_tokens": 122, "latency_ms": 346.6052000003401, "output_tokens": 8, "response": "RC-9971.", "ttft_ms": 227.38240000035148}
+{"cache_tokens": 0, "id": "ast-15-en-unstructured_answerable", "input_tokens": 117, "latency_ms": 346.8980999896303, "output_tokens": 8, "response": "YD-1172", "ttft_ms": 226.18739999597892}
+{"cache_tokens": 0, "id": "ast-01-en-structured_ambiguous", "input_tokens": 121, "latency_ms": 348.43880000698846, "output_tokens": 8, "response": "GK-1640.", "ttft_ms": 229.06240000156686}
+{"cache_tokens": 0, "id": "ast-16-tr-structured_answerable", "input_tokens": 175, "latency_ms": 419.6033000043826, "output_tokens": 8, "response": "KL-1713.", "ttft_ms": 299.5247000071686}
+{"cache_tokens": 0, "id": "ast-20-en-structured_answerable", "input_tokens": 110, "latency_ms": 384.3168999883346, "output_tokens": 9, "response": "YR-8281.", "ttft_ms": 248.37139999726787}
+{"cache_tokens": 0, "id": "ast-10-en-unstructured_answerable", "input_tokens": 117, "latency_ms": 345.67429999879096, "output_tokens": 8, "response": "QL-2455", "ttft_ms": 225.95750000618864}
+{"cache_tokens": 0, "id": "ast-14-en-structured_missing", "input_tokens": 95, "latency_ms": 252.990699998918, "output_tokens": 3, "response": "NO INFORMATION", "ttft_ms": 217.16379999998026}
+{"cache_tokens": 0, "id": "ast-03-tr-structured_ambiguous", "input_tokens": 196, "latency_ms": 517.0858999917982, "output_tokens": 8, "response": "PH-1540.", "ttft_ms": 397.5044999970123}
+{"cache_tokens": 0, "id": "ast-07-tr-unstructured_missing", "input_tokens": 174, "latency_ms": 401.65310000884347, "output_tokens": 7, "response": "BİLGİ YOK", "ttft_ms": 299.59780001081526}
+{"cache_tokens": 0, "id": "ast-09-en-unstructured_missing", "input_tokens": 107, "latency_ms": 256.76660001045093, "output_tokens": 3, "response": "NO INFORMATION", "ttft_ms": 221.5790000045672}
+{"cache_tokens": 0, "id": "ast-15-en-structured_answerable", "input_tokens": 109, "latency_ms": 360.36910000257194, "output_tokens": 9, "response": "YD-1172.", "ttft_ms": 222.60850000020582}
+{"cache_tokens": 0, "id": "ast-05-tr-unstructured_missing", "input_tokens": 173, "latency_ms": 414.66460000083316, "output_tokens": 7, "response": "BİLGİ YOK", "ttft_ms": 308.4365999966394}
+{"cache_tokens": 0, "id": "ast-02-en-unstructured_missing", "input_tokens": 108, "latency_ms": 258.69820000662, "output_tokens": 3, "response": "NO INFORMATION", "ttft_ms": 220.74600000632927}
+{"cache_tokens": 0, "id": "ast-03-tr-unstructured_answerable", "input_tokens": 186, "latency_ms": 427.6608999934979, "output_tokens": 7, "response": "PH-1540", "ttft_ms": 319.1420999937691}
+{"cache_tokens": 0, "id": "ast-10-en-structured_answerable", "input_tokens": 109, "latency_ms": 360.16350000863895, "output_tokens": 9, "response": "QL-2455.", "ttft_ms": 224.8050000052899}
+{"cache_tokens": 0, "id": "ast-12-en-unstructured_missing", "input_tokens": 108, "latency_ms": 266.7445000115549, "output_tokens": 3, "response": "NO INFORMATION", "ttft_ms": 231.14360000181478}
+{"cache_tokens": 0, "id": "ast-11-tr-structured_answerable", "input_tokens": 175, "latency_ms": 418.1472000054782, "output_tokens": 8, "response": "TB-2482.", "ttft_ms": 298.5649000038393}
+{"cache_tokens": 0, "id": "ast-06-tr-structured_missing", "input_tokens": 157, "latency_ms": 393.02060000773054, "output_tokens": 7, "response": "BİLGİ YOK", "ttft_ms": 290.63920000044163}
+{"cache_tokens": 0, "id": "ast-03-tr-structured_answerable", "input_tokens": 177, "latency_ms": 418.9829999959329, "output_tokens": 8, "response": "PH-1540.", "ttft_ms": 300.59159999655094}
+{"cache_tokens": 0, "id": "ast-08-en-unstructured_missing", "input_tokens": 108, "latency_ms": 260.1710000017192, "output_tokens": 3, "response": "NO INFORMATION", "ttft_ms": 222.32659999281168}
+{"cache_tokens": 0, "id": "ast-06-tr-structured_answerable", "input_tokens": 176, "latency_ms": 424.663400001009, "output_tokens": 8, "response": "MA-2801.", "ttft_ms": 302.8167000011308}
+{"cache_tokens": 0, "id": "ast-13-en-unstructured_answerable", "input_tokens": 117, "latency_ms": 344.23979998973664, "output_tokens": 8, "response": "YF-7418", "ttft_ms": 225.04579999076668}
+{"cache_tokens": 0, "id": "ast-04-en-structured_missing", "input_tokens": 95, "latency_ms": 252.27640000230167, "output_tokens": 3, "response": "NO INFORMATION", "ttft_ms": 216.46330000658054}
+{"cache_tokens": 0, "id": "ast-08-tr-unstructured_answerable", "input_tokens": 185, "latency_ms": 421.80709999229293, "output_tokens": 7, "response": "WG-3655", "ttft_ms": 318.94159999501426}
+{"cache_tokens": 0, "id": "ast-15-tr-structured_ambiguous", "input_tokens": 195, "latency_ms": 507.12969999585766, "output_tokens": 9, "response": "YD-1172.", "ttft_ms": 371.1812999972608}
+{"cache_tokens": 0, "id": "ast-10-tr-unstructured_missing", "input_tokens": 173, "latency_ms": 401.7615999910049, "output_tokens": 7, "response": "BİLGİ YOK", "ttft_ms": 298.9386999979615}
+{"cache_tokens": 0, "id": "ast-10-en-unstructured_missing", "input_tokens": 107, "latency_ms": 256.760000003851, "output_tokens": 3, "response": "NO INFORMATION", "ttft_ms": 220.87720000126865}
+{"cache_tokens": 0, "id": "ast-05-en-unstructured_missing", "input_tokens": 107, "latency_ms": 256.81629999598954, "output_tokens": 3, "response": "NO INFORMATION", "ttft_ms": 220.98120000737254}
+{"cache_tokens": 0, "id": "ast-04-en-structured_ambiguous", "input_tokens": 121, "latency_ms": 358.1994999985909, "output_tokens": 8, "response": "DJ-5910.", "ttft_ms": 238.78439998952672}
+{"cache_tokens": 0, "id": "ast-17-en-structured_ambiguous", "input_tokens": 121, "latency_ms": 346.35079999861773, "output_tokens": 8, "response": "CD-7768.", "ttft_ms": 227.5902999972459}
+{"cache_tokens": 0, "id": "ast-19-en-structured_ambiguous", "input_tokens": 123, "latency_ms": 350.1507000037236, "output_tokens": 8, "response": "NH-5606.", "ttft_ms": 230.65489999135025}
+{"cache_tokens": 0, "id": "ast-09-en-structured_ambiguous", "input_tokens": 121, "latency_ms": 357.6524999953108, "output_tokens": 8, "response": "HA-9807.", "ttft_ms": 237.54400000325404}
+{"cache_tokens": 0, "id": "ast-12-tr-structured_missing", "input_tokens": 157, "latency_ms": 393.8835000008112, "output_tokens": 7, "response": "BİLGİ YOK", "ttft_ms": 290.9756000008201}
+{"cache_tokens": 0, "id": "ast-15-en-structured_missing", "input_tokens": 95, "latency_ms": 253.39519999397453, "output_tokens": 3, "response": "NO INFORMATION", "ttft_ms": 215.79339999880176}
+{"cache_tokens": 0, "id": "ast-02-tr-structured_ambiguous", "input_tokens": 196, "latency_ms": 514.3103000009432, "output_tokens": 8, "response": "LG-6133.", "ttft_ms": 393.7517000013031}
+{"cache_tokens": 0, "id": "ast-13-tr-structured_missing", "input_tokens": 156, "latency_ms": 392.4893999937922, "output_tokens": 7, "response": "BİLGİ YOK", "ttft_ms": 290.30959999363404}
+{"cache_tokens": 0, "id": "ast-02-en-unstructured_answerable", "input_tokens": 118, "latency_ms": 261.65069999115076, "output_tokens": 3, "response": "NO INFORMATION", "ttft_ms": 225.40769999613985}
+{"cache_tokens": 0, "id": "ast-16-en-unstructured_answerable", "input_tokens": 116, "latency_ms": 270.11649998894427, "output_tokens": 3, "response": "NO INFORMATION", "ttft_ms": 234.5733999973163}
+{"cache_tokens": 0, "id": "ast-17-tr-structured_missing", "input_tokens": 156, "latency_ms": 393.4993000002578, "output_tokens": 7, "response": "BİLGİ YOK", "ttft_ms": 290.7059000135632}
+{"cache_tokens": 0, "id": "ast-19-tr-unstructured_answerable", "input_tokens": 185, "latency_ms": 430.81340000208, "output_tokens": 7, "response": "NH-5606", "ttft_ms": 327.43470001150854}
+{"cache_tokens": 0, "id": "ast-13-tr-structured_ambiguous", "input_tokens": 195, "latency_ms": 508.2995000120718, "output_tokens": 8, "response": "RC-9971.", "ttft_ms": 388.8957000017399}
+{"cache_tokens": 0, "id": "ast-20-en-unstructured_missing", "input_tokens": 108, "latency_ms": 256.6506000002846, "output_tokens": 3, "response": "NO INFORMATION", "ttft_ms": 220.94169999763835}
+{"cache_tokens": 0, "id": "ast-12-tr-unstructured_missing", "input_tokens": 174, "latency_ms": 407.39100000064354, "output_tokens": 7, "response": "BİLGİ YOK", "ttft_ms": 301.60500000056345}
+{"cache_tokens": 0, "id": "ast-15-tr-unstructured_missing", "input_tokens": 173, "latency_ms": 401.9039000122575, "output_tokens": 7, "response": "BİLGİ YOK", "ttft_ms": 298.93689999880735}
+{"cache_tokens": 0, "id": "ast-11-en-unstructured_missing", "input_tokens": 107, "latency_ms": 256.30829999863636, "output_tokens": 3, "response": "NO INFORMATION", "ttft_ms": 220.72479999042116}
+{"cache_tokens": 0, "id": "ast-06-tr-structured_ambiguous", "input_tokens": 195, "latency_ms": 491.953700009617, "output_tokens": 8, "response": "HT-9931.", "ttft_ms": 371.9129000091925}
