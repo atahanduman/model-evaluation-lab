@@ -1,0 +1,43 @@
+{
+  "artifact": {
+    "engine": {
+      "server_executable_sha256": "bee7af47d12354b085f2331f36acb0e8e37df8f2a816b5acf0ceeab4d69db9bd"
+    },
+    "model": {
+      "eos_alignment": true,
+      "expected_bytes": 5027783520,
+      "local_sha256": "b73a309ec4905cb438ebe2346464146c0ee15899a796a17d80e4aabe8442d883",
+      "original_sha256": "194c2d00e5cfb9b6e3685ed1a818fffa959b6518333b678982f59add80d60d4b",
+      "repo": "Antigma/Qwen3-8B-Base-GGUF",
+      "revision": "39e3e606b9f228715a5663ac9f538d9c47efa81c"
+    }
+  },
+  "protocol": {
+    "budget_s": 355,
+    "context": 3072,
+    "gate": "cold/off cache_n==0, on warm cache_n>=1900, same input hash across arms and shared prefix >=2000; stop on first bad counter without effectiveness claim",
+    "input": 2048,
+    "mode": "native completion",
+    "model": "Qwen3 8B Base Q4_K_M",
+    "order": [
+      [
+        "off",
+        "on"
+      ],
+      [
+        "on",
+        "off"
+      ]
+    ],
+    "output": 24,
+    "records": "each fresh server: one cold primer and two sequential warm probes, same token IDs for both arms of each pair",
+    "runtime": "5303dd9",
+    "script_sha256": "a93a0dca1f537c468cdd83586813a3f25b3153afb218cbf61e6c3ca67a49a980",
+    "slots": 1,
+    "tenant": "single synthetic tenant; no cross-tenant claims",
+    "timeout_s": 24,
+    "workloads_sha256": "2abba52a3a2d287e40614c7c7c988d4ac8d58306f463fe2dbf1ec1078fd558e7"
+  },
+  "source_protocol_sha256": "958032e0f0fe1c1fb2084ff2da8e6b1becdaed9a8bfc83fb71a76d58ac500758",
+  "source_requests_sha256": "45ca2c8294b5c3ad2d0513e798c606e596c6459000298f0786c50cbf11ff13a5"
+}

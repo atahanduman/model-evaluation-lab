@@ -1,0 +1,64 @@
+{
+  "artifact": {
+    "engine": {
+      "server_executable_sha256": "bee7af47d12354b085f2331f36acb0e8e37df8f2a816b5acf0ceeab4d69db9bd"
+    },
+    "model": {
+      "eos_alignment": true,
+      "expected_bytes": 5027783520,
+      "local_sha256": "b73a309ec4905cb438ebe2346464146c0ee15899a796a17d80e4aabe8442d883",
+      "original_sha256": "194c2d00e5cfb9b6e3685ed1a818fffa959b6518333b678982f59add80d60d4b",
+      "repo": "Antigma/Qwen3-8B-Base-GGUF",
+      "revision": "39e3e606b9f228715a5663ac9f538d9c47efa81c"
+    }
+  },
+  "protocol": {
+    "arm_sequences": {
+      "alternating": [
+        "a1",
+        "b1",
+        "a2",
+        "b2",
+        "a3",
+        "b3"
+      ],
+      "grouped": [
+        "a1",
+        "a2",
+        "a3",
+        "b1",
+        "b2",
+        "b3"
+      ]
+    },
+    "budget_s": 355,
+    "cache_host_mb": 256,
+    "cache_request": true,
+    "cache_server": true,
+    "cold_start": "fresh server per arm; warm A0 then B0; ignore primers in measured metrics",
+    "context": 3072,
+    "groups": "two synthetic unrelated static prefixes with distinct suffixes; single tenant",
+    "input": 2048,
+    "model": "Qwen3 8B Base Q4_K_M",
+    "order": [
+      [
+        "grouped",
+        "alternating"
+      ],
+      [
+        "alternating",
+        "grouped"
+      ]
+    ],
+    "output": 24,
+    "runtime": "5303dd9",
+    "schedule": "10s exact spacing, same offered items and schedule; all results retained; max 150ms timing deviation; sequential owned worker",
+    "script_sha256": "7fd6c5e9967685cf3dfb13aece155f719629f75279461d5373cd7382e8836f43",
+    "slots": 1,
+    "timeout_s": 24,
+    "validity": "same prompt hashes matched across arms; 24 output tokens; cache counter mandatory, no threshold favoring either arm",
+    "workloads_sha256": "2abba52a3a2d287e40614c7c7c988d4ac8d58306f463fe2dbf1ec1078fd558e7"
+  },
+  "source_protocol_sha256": "e4182c18df7f9f82e110106df52ecd3cb4ece09e07c047cf106d3c12771e6205",
+  "source_requests_sha256": "0b360328069ec149e6b959df616b411e2088acc16ab274a637f81802ec91bfa5"
+}
