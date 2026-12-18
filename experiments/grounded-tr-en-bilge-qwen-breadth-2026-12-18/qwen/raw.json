@@ -1,0 +1,722 @@
+[
+  {
+    "cache_tokens": 0,
+    "decode_tps": 58.263174760392694,
+    "id": "bp17-en-completion",
+    "input_tokens": 63,
+    "latency_ms": 254.43189998622984,
+    "output_tokens": 7,
+    "response": "PQ-9635",
+    "ttft_ms": 151.2663000030443
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 58.10068849315864,
+    "id": "bp13-tr-completion",
+    "input_tokens": 91,
+    "latency_ms": 353.85309997946024,
+    "output_tokens": 9,
+    "response": "CQ-9195.",
+    "ttft_ms": 215.82589999889024
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 56.47377734272054,
+    "id": "bp16-tr-completion",
+    "input_tokens": 108,
+    "latency_ms": 330.93550000921823,
+    "output_tokens": 7,
+    "response": "BİLGİ YOK",
+    "ttft_ms": 224.30739999981597
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 58.55543736032088,
+    "id": "bp12-en-completion",
+    "input_tokens": 60,
+    "latency_ms": 238.8848999980837,
+    "output_tokens": 7,
+    "response": "WS-8153",
+    "ttft_ms": 136.0901999869384
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 56.589893045102144,
+    "id": "bp09-en-completion",
+    "input_tokens": 56,
+    "latency_ms": 169.8690000048373,
+    "output_tokens": 3,
+    "response": "NO INFORMATION",
+    "ttft_ms": 134.15060000261292
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 57.595945245454715,
+    "id": "bp15-tr-qa",
+    "input_tokens": 99,
+    "latency_ms": 324.00950000737794,
+    "output_tokens": 7,
+    "response": "BİLGİ YOK",
+    "ttft_ms": 219.41309998510405
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 58.34305717619603,
+    "id": "bp13-en-qa",
+    "input_tokens": 57,
+    "latency_ms": 254.7220999840647,
+    "output_tokens": 8,
+    "response": "CQ-9195",
+    "ttft_ms": 134.40750000881962
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 58.105752469494476,
+    "id": "bp15-tr-completion",
+    "input_tokens": 93,
+    "latency_ms": 320.41290000779554,
+    "output_tokens": 7,
+    "response": "BİLGİ YOK",
+    "ttft_ms": 216.877700004261
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 58.87403409787809,
+    "id": "bp13-tr-qa",
+    "input_tokens": 97,
+    "latency_ms": 629.9794999940787,
+    "output_tokens": 25,
+    "response": "CQ-9195. Açıklama: Yedek silindir için onaylı kart.",
+    "ttft_ms": 221.98470000876114
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 54.31486326233174,
+    "id": "bp08-tr-completion",
+    "input_tokens": 116,
+    "latency_ms": 357.43819997878745,
+    "output_tokens": 7,
+    "response": "KN-1786",
+    "ttft_ms": 246.64850000408478
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 38.37813981156334,
+    "id": "bp05-en-qa",
+    "input_tokens": 68,
+    "latency_ms": 260.399699996924,
+    "output_tokens": 3,
+    "response": "NO INFORMATION",
+    "ttft_ms": 207.87990000098944
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 56.52591713300548,
+    "id": "bp09-tr-completion",
+    "input_tokens": 92,
+    "latency_ms": 335.1289000129327,
+    "output_tokens": 7,
+    "response": "BİLGİ YOK",
+    "ttft_ms": 228.6274000070989
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 56.01927062909641,
+    "id": "bp18-en-completion",
+    "input_tokens": 59,
+    "latency_ms": 244.5505000068806,
+    "output_tokens": 7,
+    "response": "BX-3926",
+    "ttft_ms": 137.01000000583008
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 51.15787319668496,
+    "id": "bp10-tr-completion",
+    "input_tokens": 104,
+    "latency_ms": 344.98600001097657,
+    "output_tokens": 7,
+    "response": "BİLGİ YOK",
+    "ttft_ms": 227.14910001377575
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 54.57969089701722,
+    "id": "bp06-en-qa",
+    "input_tokens": 64,
+    "latency_ms": 259.10240001394413,
+    "output_tokens": 7,
+    "response": "WX-8264",
+    "ttft_ms": 148.86610000394285
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 49.04154431823058,
+    "id": "bp02-tr-qa",
+    "input_tokens": 124,
+    "latency_ms": 405.22770001553,
+    "output_tokens": 9,
+    "response": "**BİLGİ YOK**",
+    "ttft_ms": 241.73060001339763
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 57.14503409653702,
+    "id": "bp02-en-qa",
+    "input_tokens": 72,
+    "latency_ms": 313.6700000031851,
+    "output_tokens": 7,
+    "response": "WD-1911",
+    "ttft_ms": 208.43739999691024
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 53.58769626493757,
+    "id": "bp15-en-completion",
+    "input_tokens": 56,
+    "latency_ms": 199.87020001281053,
+    "output_tokens": 3,
+    "response": "NO INFORMATION",
+    "ttft_ms": 162.35600001527928
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 54.2255239541252,
+    "id": "bp16-en-completion",
+    "input_tokens": 61,
+    "latency_ms": 184.0020999952685,
+    "output_tokens": 3,
+    "response": "NO INFORMATION",
+    "ttft_ms": 146.95719999144785
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 52.95488244016098,
+    "id": "bp10-en-completion",
+    "input_tokens": 60,
+    "latency_ms": 195.944100007182,
+    "output_tokens": 3,
+    "response": "NO INFORMATION",
+    "ttft_ms": 157.94309999910183
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 57.16805775607207,
+    "id": "bp01-en-completion",
+    "input_tokens": 52,
+    "latency_ms": 281.3908999960404,
+    "output_tokens": 8,
+    "response": "MZ-1143",
+    "ttft_ms": 158.72850001323968
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 56.84240443370754,
+    "id": "bp17-en-qa",
+    "input_tokens": 68,
+    "latency_ms": 329.98130001942627,
+    "output_tokens": 7,
+    "response": "PQ-9635",
+    "ttft_ms": 224.1502999968361
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 56.87904670717719,
+    "id": "bp03-tr-completion",
+    "input_tokens": 94,
+    "latency_ms": 324.4948000065051,
+    "output_tokens": 7,
+    "response": "BİLGİ YOK",
+    "ttft_ms": 218.66300000692718
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 56.79774323633541,
+    "id": "bp08-en-completion",
+    "input_tokens": 68,
+    "latency_ms": 322.5992000079714,
+    "output_tokens": 7,
+    "response": "KN-1786",
+    "ttft_ms": 216.6946000070311
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 56.5877581816467,
+    "id": "bp12-en-qa",
+    "input_tokens": 65,
+    "latency_ms": 310.7374999963213,
+    "output_tokens": 7,
+    "response": "WS-8153",
+    "ttft_ms": 204.42679998814128
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 57.03815139351333,
+    "id": "bp07-en-completion",
+    "input_tokens": 52,
+    "latency_ms": 292.87080001085997,
+    "output_tokens": 9,
+    "response": "KZ-3595.",
+    "ttft_ms": 152.24900000612251
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 54.72854640980736,
+    "id": "bp16-en-qa",
+    "input_tokens": 66,
+    "latency_ms": 240.36089997389354,
+    "output_tokens": 3,
+    "response": "NO INFORMATION",
+    "ttft_ms": 203.60859998618253
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 51.73841059602649,
+    "id": "bp04-en-qa",
+    "input_tokens": 67,
+    "latency_ms": 240.5293000047095,
+    "output_tokens": 3,
+    "response": "NO INFORMATION",
+    "ttft_ms": 202.78379999217577
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 51.15482006292042,
+    "id": "bp14-tr-qa",
+    "input_tokens": 121,
+    "latency_ms": 348.3612999843899,
+    "output_tokens": 7,
+    "response": "BİLGİ YOK",
+    "ttft_ms": 236.37169998255558
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 53.3731853116994,
+    "id": "bp05-tr-qa",
+    "input_tokens": 108,
+    "latency_ms": 342.8130999964196,
+    "output_tokens": 7,
+    "response": "PV-4939",
+    "ttft_ms": 230.0600000016857
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 56.017701593703606,
+    "id": "bp04-en-completion",
+    "input_tokens": 62,
+    "latency_ms": 184.4081000017468,
+    "output_tokens": 3,
+    "response": "NO INFORMATION",
+    "ttft_ms": 148.46930000931025
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 57.409675443968155,
+    "id": "bp03-tr-qa",
+    "input_tokens": 100,
+    "latency_ms": 324.539100023685,
+    "output_tokens": 7,
+    "response": "BİLGİ YOK",
+    "ttft_ms": 219.7442000033334
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 58.628675285081925,
+    "id": "bp11-tr-qa",
+    "input_tokens": 109,
+    "latency_ms": 351.78309999173507,
+    "output_tokens": 7,
+    "response": "MV-2722",
+    "ttft_ms": 249.13479998940602
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 58.12505189736776,
+    "id": "bp07-en-qa",
+    "input_tokens": 57,
+    "latency_ms": 275.46580001944676,
+    "output_tokens": 8,
+    "response": "KZ-3595",
+    "ttft_ms": 154.78240000084043
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 58.451047247929864,
+    "id": "bp11-tr-completion",
+    "input_tokens": 103,
+    "latency_ms": 325.9484000154771,
+    "output_tokens": 7,
+    "response": "MV-2722",
+    "ttft_ms": 222.90230001090094
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 57.621389059618934,
+    "id": "bp16-tr-qa",
+    "input_tokens": 114,
+    "latency_ms": 342.2924999904353,
+    "output_tokens": 7,
+    "response": "BİLGİ YOK",
+    "ttft_ms": 237.65029999776743
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 56.77130919961325,
+    "id": "bp07-tr-qa",
+    "input_tokens": 94,
+    "latency_ms": 781.8385999999009,
+    "output_tokens": 33,
+    "response": "KZ-3595. Açıklama: Bu kod, prob lambası için geçerli onaylı kartın mod kodudur.",
+    "ttft_ms": 217.5723999971524
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 56.90817865374218,
+    "id": "bp17-tr-completion",
+    "input_tokens": 103,
+    "latency_ms": 331.6462000075262,
+    "output_tokens": 7,
+    "response": "PQ-9635",
+    "ttft_ms": 225.8739999961108
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 55.07994460531286,
+    "id": "bp13-en-completion",
+    "input_tokens": 52,
+    "latency_ms": 264.30780001101084,
+    "output_tokens": 8,
+    "response": "CQ-9195",
+    "ttft_ms": 136.97449999745004
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 55.45389009038985,
+    "id": "bp09-tr-qa",
+    "input_tokens": 98,
+    "latency_ms": 334.8670999985188,
+    "output_tokens": 7,
+    "response": "BİLGİ YOK",
+    "ttft_ms": 223.80969999358058
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 58.42681623931624,
+    "id": "bp04-tr-completion",
+    "input_tokens": 106,
+    "latency_ms": 354.9201999849174,
+    "output_tokens": 8,
+    "response": "BZ-8528",
+    "ttft_ms": 234.75869998219423
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 58.605053220713955,
+    "id": "bp07-tr-completion",
+    "input_tokens": 88,
+    "latency_ms": 350.36569999647327,
+    "output_tokens": 9,
+    "response": "KZ-3595.",
+    "ttft_ms": 213.60289998119697
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 52.15803885773895,
+    "id": "bp03-en-qa",
+    "input_tokens": 61,
+    "latency_ms": 183.75570001080632,
+    "output_tokens": 3,
+    "response": "NO INFORMATION",
+    "ttft_ms": 145.03670000704005
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 51.442975461700705,
+    "id": "bp05-en-completion",
+    "input_tokens": 63,
+    "latency_ms": 187.26429998059757,
+    "output_tokens": 3,
+    "response": "NO INFORMATION",
+    "ttft_ms": 148.14730000216514
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 55.884654073991285,
+    "id": "bp08-en-qa",
+    "input_tokens": 73,
+    "latency_ms": 242.33740000636317,
+    "output_tokens": 3,
+    "response": "NO INFORMATION",
+    "ttft_ms": 206.36839998769574
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 55.67308762943993,
+    "id": "bp15-en-qa",
+    "input_tokens": 61,
+    "latency_ms": 180.81610000808723,
+    "output_tokens": 3,
+    "response": "NO INFORMATION",
+    "ttft_ms": 144.49860001332127
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 57.691198246187575,
+    "id": "bp17-tr-qa",
+    "input_tokens": 109,
+    "latency_ms": 352.81599999871105,
+    "output_tokens": 7,
+    "response": "PQ-9635",
+    "ttft_ms": 248.46440000692382
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 57.9451910923755,
+    "id": "bp01-tr-qa",
+    "input_tokens": 94,
+    "latency_ms": 769.227899989346,
+    "output_tokens": 33,
+    "response": "MZ-1143. Açıklama: Bu kod, fan seçici için onaylı kartın geçerli mod kodudur.",
+    "ttft_ms": 216.68189999763854
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 55.63282336578581,
+    "id": "bp02-en-completion",
+    "input_tokens": 67,
+    "latency_ms": 239.266199991107,
+    "output_tokens": 3,
+    "response": "NO INFORMATION",
+    "ttft_ms": 203.029800002696
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 57.817950546379635,
+    "id": "bp06-en-completion",
+    "input_tokens": 59,
+    "latency_ms": 238.24409997905605,
+    "output_tokens": 7,
+    "response": "WX-8264",
+    "ttft_ms": 134.1041999985464
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 58.30847124906464,
+    "id": "bp18-en-qa",
+    "input_tokens": 64,
+    "latency_ms": 258.46529999398626,
+    "output_tokens": 7,
+    "response": "BX-3926",
+    "ttft_ms": 155.34120000666007
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 55.11615730151294,
+    "id": "bp09-en-qa",
+    "input_tokens": 61,
+    "latency_ms": 181.61659999168478,
+    "output_tokens": 3,
+    "response": "NO INFORMATION",
+    "ttft_ms": 144.6429000061471
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 56.88767528514947,
+    "id": "bp02-tr-completion",
+    "input_tokens": 118,
+    "latency_ms": 352.90689999237657,
+    "output_tokens": 7,
+    "response": "WD-1911",
+    "ttft_ms": 247.12019998696633
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 57.0864696911622,
+    "id": "bp12-tr-completion",
+    "input_tokens": 97,
+    "latency_ms": 341.36489999946207,
+    "output_tokens": 8,
+    "response": "WS-8153.",
+    "ttft_ms": 218.43949999311008
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 57.784262456120075,
+    "id": "bp08-tr-qa",
+    "input_tokens": 122,
+    "latency_ms": 368.76509999274276,
+    "output_tokens": 9,
+    "response": "**BİLGİ YOK**",
+    "ttft_ms": 229.91429999819957
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 57.5169914778991,
+    "id": "bp10-tr-qa",
+    "input_tokens": 110,
+    "latency_ms": 354.5841000159271,
+    "output_tokens": 7,
+    "response": "BİLGİ YOK",
+    "ttft_ms": 249.62119999690913
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 56.21270889044143,
+    "id": "bp01-en-qa",
+    "input_tokens": 57,
+    "latency_ms": 265.00250000390224,
+    "output_tokens": 8,
+    "response": "MZ-1143",
+    "ttft_ms": 140.1078999915626
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 54.45733267984534,
+    "id": "bp14-en-qa",
+    "input_tokens": 72,
+    "latency_ms": 316.19660000433214,
+    "output_tokens": 7,
+    "response": "PX-1477",
+    "ttft_ms": 205.701400001999
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 46.56468999557635,
+    "id": "bp10-en-qa",
+    "input_tokens": 65,
+    "latency_ms": 247.60660002357326,
+    "output_tokens": 3,
+    "response": "NO INFORMATION",
+    "ttft_ms": 204.3656000168994
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 54.10706435358967,
+    "id": "bp06-tr-qa",
+    "input_tokens": 103,
+    "latency_ms": 376.83360002120025,
+    "output_tokens": 9,
+    "response": "**BİLGİ YOK**",
+    "ttft_ms": 228.67320000659674
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 53.92192105830756,
+    "id": "bp11-en-qa",
+    "input_tokens": 68,
+    "latency_ms": 313.46340000163764,
+    "output_tokens": 7,
+    "response": "MV-2722",
+    "ttft_ms": 201.56620000489056
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": null,
+    "id": "bp06-tr-completion",
+    "input_tokens": 97,
+    "latency_ms": 232.0964999962598,
+    "output_tokens": 1,
+    "response": "",
+    "ttft_ms": null
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 54.49343808183097,
+    "id": "bp14-en-completion",
+    "input_tokens": 67,
+    "latency_ms": 323.0336999986321,
+    "output_tokens": 7,
+    "response": "PX-1477",
+    "ttft_ms": 212.67609999631532
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 54.88060039376831,
+    "id": "bp18-tr-qa",
+    "input_tokens": 102,
+    "latency_ms": 371.9548999797553,
+    "output_tokens": 9,
+    "response": "**BİLGİ YOK**",
+    "ttft_ms": 225.84050000295974
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 53.632243704915396,
+    "id": "bp03-en-completion",
+    "input_tokens": 56,
+    "latency_ms": 180.81620000884868,
+    "output_tokens": 3,
+    "response": "NO INFORMATION",
+    "ttft_ms": 143.16999999573454
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 57.71172990910402,
+    "id": "bp04-tr-qa",
+    "input_tokens": 112,
+    "latency_ms": 331.51429999270476,
+    "output_tokens": 7,
+    "response": "BİLGİ YOK",
+    "ttft_ms": 227.14329999871552
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 56.242442421799566,
+    "id": "bp11-en-completion",
+    "input_tokens": 63,
+    "latency_ms": 254.0930999966804,
+    "output_tokens": 7,
+    "response": "MV-2722",
+    "ttft_ms": 148.64070000476204
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 58.10969172808538,
+    "id": "bp14-tr-completion",
+    "input_tokens": 115,
+    "latency_ms": 330.55959999910556,
+    "output_tokens": 7,
+    "response": "PX-1477",
+    "ttft_ms": 226.98619999573566
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 57.188608029280566,
+    "id": "bp12-tr-qa",
+    "input_tokens": 103,
+    "latency_ms": 380.67990000126883,
+    "output_tokens": 9,
+    "response": "**BİLGİ YOK**",
+    "ttft_ms": 240.4116000107024
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 54.564800247360424,
+    "id": "bp05-tr-completion",
+    "input_tokens": 102,
+    "latency_ms": 334.89930001087487,
+    "output_tokens": 7,
+    "response": "PV-4939",
+    "ttft_ms": 224.35060000861995
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 55.38631957906397,
+    "id": "bp01-tr-completion",
+    "input_tokens": 88,
+    "latency_ms": 359.1493999992963,
+    "output_tokens": 9,
+    "response": "MZ-1143.",
+    "ttft_ms": 214.30890000192448
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 57.61127205688701,
+    "id": "bp18-tr-completion",
+    "input_tokens": 96,
+    "latency_ms": 342.0623000129126,
+    "output_tokens": 8,
+    "response": "BX-3926.",
+    "ttft_ms": 220.20950002479367
+  }
+]

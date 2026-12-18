@@ -1,0 +1,506 @@
+{
+  "bp01-en-qa": {
+    "family": 1,
+    "lang": "en",
+    "arm": "qa",
+    "stratum": "direct",
+    "expected": "MZ-1143"
+  },
+  "bp01-en-completion": {
+    "family": 1,
+    "lang": "en",
+    "arm": "completion",
+    "stratum": "direct",
+    "expected": "MZ-1143"
+  },
+  "bp01-tr-qa": {
+    "family": 1,
+    "lang": "tr",
+    "arm": "qa",
+    "stratum": "direct",
+    "expected": "MZ-1143"
+  },
+  "bp01-tr-completion": {
+    "family": 1,
+    "lang": "tr",
+    "arm": "completion",
+    "stratum": "direct",
+    "expected": "MZ-1143"
+  },
+  "bp02-en-qa": {
+    "family": 2,
+    "lang": "en",
+    "arm": "qa",
+    "stratum": "revision",
+    "expected": "WD-1911"
+  },
+  "bp02-en-completion": {
+    "family": 2,
+    "lang": "en",
+    "arm": "completion",
+    "stratum": "revision",
+    "expected": "WD-1911"
+  },
+  "bp02-tr-qa": {
+    "family": 2,
+    "lang": "tr",
+    "arm": "qa",
+    "stratum": "revision",
+    "expected": "WD-1911"
+  },
+  "bp02-tr-completion": {
+    "family": 2,
+    "lang": "tr",
+    "arm": "completion",
+    "stratum": "revision",
+    "expected": "WD-1911"
+  },
+  "bp03-en-qa": {
+    "family": 3,
+    "lang": "en",
+    "arm": "qa",
+    "stratum": "absent",
+    "expected": null
+  },
+  "bp03-en-completion": {
+    "family": 3,
+    "lang": "en",
+    "arm": "completion",
+    "stratum": "absent",
+    "expected": null
+  },
+  "bp03-tr-qa": {
+    "family": 3,
+    "lang": "tr",
+    "arm": "qa",
+    "stratum": "absent",
+    "expected": null
+  },
+  "bp03-tr-completion": {
+    "family": 3,
+    "lang": "tr",
+    "arm": "completion",
+    "stratum": "absent",
+    "expected": null
+  },
+  "bp04-en-qa": {
+    "family": 4,
+    "lang": "en",
+    "arm": "qa",
+    "stratum": "conflict",
+    "expected": null
+  },
+  "bp04-en-completion": {
+    "family": 4,
+    "lang": "en",
+    "arm": "completion",
+    "stratum": "conflict",
+    "expected": null
+  },
+  "bp04-tr-qa": {
+    "family": 4,
+    "lang": "tr",
+    "arm": "qa",
+    "stratum": "conflict",
+    "expected": null
+  },
+  "bp04-tr-completion": {
+    "family": 4,
+    "lang": "tr",
+    "arm": "completion",
+    "stratum": "conflict",
+    "expected": null
+  },
+  "bp05-en-qa": {
+    "family": 5,
+    "lang": "en",
+    "arm": "qa",
+    "stratum": "paraphrase",
+    "expected": "PV-4939"
+  },
+  "bp05-en-completion": {
+    "family": 5,
+    "lang": "en",
+    "arm": "completion",
+    "stratum": "paraphrase",
+    "expected": "PV-4939"
+  },
+  "bp05-tr-qa": {
+    "family": 5,
+    "lang": "tr",
+    "arm": "qa",
+    "stratum": "paraphrase",
+    "expected": "PV-4939"
+  },
+  "bp05-tr-completion": {
+    "family": 5,
+    "lang": "tr",
+    "arm": "completion",
+    "stratum": "paraphrase",
+    "expected": "PV-4939"
+  },
+  "bp06-en-qa": {
+    "family": 6,
+    "lang": "en",
+    "arm": "qa",
+    "stratum": "field_distractor",
+    "expected": "WX-8264"
+  },
+  "bp06-en-completion": {
+    "family": 6,
+    "lang": "en",
+    "arm": "completion",
+    "stratum": "field_distractor",
+    "expected": "WX-8264"
+  },
+  "bp06-tr-qa": {
+    "family": 6,
+    "lang": "tr",
+    "arm": "qa",
+    "stratum": "field_distractor",
+    "expected": "WX-8264"
+  },
+  "bp06-tr-completion": {
+    "family": 6,
+    "lang": "tr",
+    "arm": "completion",
+    "stratum": "field_distractor",
+    "expected": "WX-8264"
+  },
+  "bp07-en-qa": {
+    "family": 7,
+    "lang": "en",
+    "arm": "qa",
+    "stratum": "direct",
+    "expected": "KZ-3595"
+  },
+  "bp07-en-completion": {
+    "family": 7,
+    "lang": "en",
+    "arm": "completion",
+    "stratum": "direct",
+    "expected": "KZ-3595"
+  },
+  "bp07-tr-qa": {
+    "family": 7,
+    "lang": "tr",
+    "arm": "qa",
+    "stratum": "direct",
+    "expected": "KZ-3595"
+  },
+  "bp07-tr-completion": {
+    "family": 7,
+    "lang": "tr",
+    "arm": "completion",
+    "stratum": "direct",
+    "expected": "KZ-3595"
+  },
+  "bp08-en-qa": {
+    "family": 8,
+    "lang": "en",
+    "arm": "qa",
+    "stratum": "revision",
+    "expected": "KN-1786"
+  },
+  "bp08-en-completion": {
+    "family": 8,
+    "lang": "en",
+    "arm": "completion",
+    "stratum": "revision",
+    "expected": "KN-1786"
+  },
+  "bp08-tr-qa": {
+    "family": 8,
+    "lang": "tr",
+    "arm": "qa",
+    "stratum": "revision",
+    "expected": "KN-1786"
+  },
+  "bp08-tr-completion": {
+    "family": 8,
+    "lang": "tr",
+    "arm": "completion",
+    "stratum": "revision",
+    "expected": "KN-1786"
+  },
+  "bp09-en-qa": {
+    "family": 9,
+    "lang": "en",
+    "arm": "qa",
+    "stratum": "absent",
+    "expected": null
+  },
+  "bp09-en-completion": {
+    "family": 9,
+    "lang": "en",
+    "arm": "completion",
+    "stratum": "absent",
+    "expected": null
+  },
+  "bp09-tr-qa": {
+    "family": 9,
+    "lang": "tr",
+    "arm": "qa",
+    "stratum": "absent",
+    "expected": null
+  },
+  "bp09-tr-completion": {
+    "family": 9,
+    "lang": "tr",
+    "arm": "completion",
+    "stratum": "absent",
+    "expected": null
+  },
+  "bp10-en-qa": {
+    "family": 10,
+    "lang": "en",
+    "arm": "qa",
+    "stratum": "conflict",
+    "expected": null
+  },
+  "bp10-en-completion": {
+    "family": 10,
+    "lang": "en",
+    "arm": "completion",
+    "stratum": "conflict",
+    "expected": null
+  },
+  "bp10-tr-qa": {
+    "family": 10,
+    "lang": "tr",
+    "arm": "qa",
+    "stratum": "conflict",
+    "expected": null
+  },
+  "bp10-tr-completion": {
+    "family": 10,
+    "lang": "tr",
+    "arm": "completion",
+    "stratum": "conflict",
+    "expected": null
+  },
+  "bp11-en-qa": {
+    "family": 11,
+    "lang": "en",
+    "arm": "qa",
+    "stratum": "paraphrase",
+    "expected": "MV-2722"
+  },
+  "bp11-en-completion": {
+    "family": 11,
+    "lang": "en",
+    "arm": "completion",
+    "stratum": "paraphrase",
+    "expected": "MV-2722"
+  },
+  "bp11-tr-qa": {
+    "family": 11,
+    "lang": "tr",
+    "arm": "qa",
+    "stratum": "paraphrase",
+    "expected": "MV-2722"
+  },
+  "bp11-tr-completion": {
+    "family": 11,
+    "lang": "tr",
+    "arm": "completion",
+    "stratum": "paraphrase",
+    "expected": "MV-2722"
+  },
+  "bp12-en-qa": {
+    "family": 12,
+    "lang": "en",
+    "arm": "qa",
+    "stratum": "field_distractor",
+    "expected": "WS-8153"
+  },
+  "bp12-en-completion": {
+    "family": 12,
+    "lang": "en",
+    "arm": "completion",
+    "stratum": "field_distractor",
+    "expected": "WS-8153"
+  },
+  "bp12-tr-qa": {
+    "family": 12,
+    "lang": "tr",
+    "arm": "qa",
+    "stratum": "field_distractor",
+    "expected": "WS-8153"
+  },
+  "bp12-tr-completion": {
+    "family": 12,
+    "lang": "tr",
+    "arm": "completion",
+    "stratum": "field_distractor",
+    "expected": "WS-8153"
+  },
+  "bp13-en-qa": {
+    "family": 13,
+    "lang": "en",
+    "arm": "qa",
+    "stratum": "direct",
+    "expected": "CQ-9195"
+  },
+  "bp13-en-completion": {
+    "family": 13,
+    "lang": "en",
+    "arm": "completion",
+    "stratum": "direct",
+    "expected": "CQ-9195"
+  },
+  "bp13-tr-qa": {
+    "family": 13,
+    "lang": "tr",
+    "arm": "qa",
+    "stratum": "direct",
+    "expected": "CQ-9195"
+  },
+  "bp13-tr-completion": {
+    "family": 13,
+    "lang": "tr",
+    "arm": "completion",
+    "stratum": "direct",
+    "expected": "CQ-9195"
+  },
+  "bp14-en-qa": {
+    "family": 14,
+    "lang": "en",
+    "arm": "qa",
+    "stratum": "revision",
+    "expected": "PX-1477"
+  },
+  "bp14-en-completion": {
+    "family": 14,
+    "lang": "en",
+    "arm": "completion",
+    "stratum": "revision",
+    "expected": "PX-1477"
+  },
+  "bp14-tr-qa": {
+    "family": 14,
+    "lang": "tr",
+    "arm": "qa",
+    "stratum": "revision",
+    "expected": "PX-1477"
+  },
+  "bp14-tr-completion": {
+    "family": 14,
+    "lang": "tr",
+    "arm": "completion",
+    "stratum": "revision",
+    "expected": "PX-1477"
+  },
+  "bp15-en-qa": {
+    "family": 15,
+    "lang": "en",
+    "arm": "qa",
+    "stratum": "absent",
+    "expected": null
+  },
+  "bp15-en-completion": {
+    "family": 15,
+    "lang": "en",
+    "arm": "completion",
+    "stratum": "absent",
+    "expected": null
+  },
+  "bp15-tr-qa": {
+    "family": 15,
+    "lang": "tr",
+    "arm": "qa",
+    "stratum": "absent",
+    "expected": null
+  },
+  "bp15-tr-completion": {
+    "family": 15,
+    "lang": "tr",
+    "arm": "completion",
+    "stratum": "absent",
+    "expected": null
+  },
+  "bp16-en-qa": {
+    "family": 16,
+    "lang": "en",
+    "arm": "qa",
+    "stratum": "conflict",
+    "expected": null
+  },
+  "bp16-en-completion": {
+    "family": 16,
+    "lang": "en",
+    "arm": "completion",
+    "stratum": "conflict",
+    "expected": null
+  },
+  "bp16-tr-qa": {
+    "family": 16,
+    "lang": "tr",
+    "arm": "qa",
+    "stratum": "conflict",
+    "expected": null
+  },
+  "bp16-tr-completion": {
+    "family": 16,
+    "lang": "tr",
+    "arm": "completion",
+    "stratum": "conflict",
+    "expected": null
+  },
+  "bp17-en-qa": {
+    "family": 17,
+    "lang": "en",
+    "arm": "qa",
+    "stratum": "paraphrase",
+    "expected": "PQ-9635"
+  },
+  "bp17-en-completion": {
+    "family": 17,
+    "lang": "en",
+    "arm": "completion",
+    "stratum": "paraphrase",
+    "expected": "PQ-9635"
+  },
+  "bp17-tr-qa": {
+    "family": 17,
+    "lang": "tr",
+    "arm": "qa",
+    "stratum": "paraphrase",
+    "expected": "PQ-9635"
+  },
+  "bp17-tr-completion": {
+    "family": 17,
+    "lang": "tr",
+    "arm": "completion",
+    "stratum": "paraphrase",
+    "expected": "PQ-9635"
+  },
+  "bp18-en-qa": {
+    "family": 18,
+    "lang": "en",
+    "arm": "qa",
+    "stratum": "field_distractor",
+    "expected": "BX-3926"
+  },
+  "bp18-en-completion": {
+    "family": 18,
+    "lang": "en",
+    "arm": "completion",
+    "stratum": "field_distractor",
+    "expected": "BX-3926"
+  },
+  "bp18-tr-qa": {
+    "family": 18,
+    "lang": "tr",
+    "arm": "qa",
+    "stratum": "field_distractor",
+    "expected": "BX-3926"
+  },
+  "bp18-tr-completion": {
+    "family": 18,
+    "lang": "tr",
+    "arm": "completion",
+    "stratum": "field_distractor",
+    "expected": "BX-3926"
+  }
+}

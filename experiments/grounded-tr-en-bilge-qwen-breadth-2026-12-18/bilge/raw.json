@@ -1,0 +1,722 @@
+[
+  {
+    "cache_tokens": 0,
+    "decode_tps": 48.891387782042194,
+    "id": "bp17-en-completion",
+    "input_tokens": 63,
+    "latency_ms": 194.28279998828657,
+    "output_tokens": 3,
+    "response": "0",
+    "ttft_ms": 174.76559997885488
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 48.95241824946152,
+    "id": "bp13-tr-completion",
+    "input_tokens": 48,
+    "latency_ms": 184.22019999707118,
+    "output_tokens": 3,
+    "response": "0",
+    "ttft_ms": 164.4213999970816
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 45.49590536851683,
+    "id": "bp16-tr-completion",
+    "input_tokens": 59,
+    "latency_ms": 191.76109999534674,
+    "output_tokens": 3,
+    "response": "0",
+    "ttft_ms": 170.17749999649823
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 48.88899753110562,
+    "id": "bp12-en-completion",
+    "input_tokens": 58,
+    "latency_ms": 188.06310000945814,
+    "output_tokens": 3,
+    "response": "0",
+    "ttft_ms": 168.4112999937497
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 51.017805214019695,
+    "id": "bp09-en-completion",
+    "input_tokens": 56,
+    "latency_ms": 184.6435999905225,
+    "output_tokens": 3,
+    "response": "0",
+    "ttft_ms": 165.85769999073818
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 50.61112938735228,
+    "id": "bp15-tr-qa",
+    "input_tokens": 58,
+    "latency_ms": 184.63610002072528,
+    "output_tokens": 3,
+    "response": "Bilgi yok",
+    "ttft_ms": 144.78830000734888
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": null,
+    "id": "bp13-en-qa",
+    "input_tokens": 57,
+    "latency_ms": 147.09780001430772,
+    "output_tokens": 1,
+    "response": "",
+    "ttft_ms": null
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 48.40739665020815,
+    "id": "bp15-tr-completion",
+    "input_tokens": 54,
+    "latency_ms": 180.72689999826252,
+    "output_tokens": 3,
+    "response": "Bilgi Yok",
+    "ttft_ms": 139.09750001039356
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 50.81688136799045,
+    "id": "bp13-tr-qa",
+    "input_tokens": 52,
+    "latency_ms": 202.12470000842586,
+    "output_tokens": 3,
+    "response": "Bilgi yok.",
+    "ttft_ms": 162.41240000817925
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 50.25378159706518,
+    "id": "bp08-tr-completion",
+    "input_tokens": 64,
+    "latency_ms": 204.9453999788966,
+    "output_tokens": 3,
+    "response": "Bilgi Yok",
+    "ttft_ms": 164.76939999847673
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 49.403453301385774,
+    "id": "bp05-en-qa",
+    "input_tokens": 69,
+    "latency_ms": 267.5009000231512,
+    "output_tokens": 3,
+    "response": "0",
+    "ttft_ms": 248.23210001341067
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 49.17750620866016,
+    "id": "bp09-tr-completion",
+    "input_tokens": 53,
+    "latency_ms": 189.53619999228977,
+    "output_tokens": 3,
+    "response": "Bilgi Yok",
+    "ttft_ms": 148.58290000120178
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 50.29295647144617,
+    "id": "bp18-en-completion",
+    "input_tokens": 57,
+    "latency_ms": 202.84369998262264,
+    "output_tokens": 3,
+    "response": "0",
+    "ttft_ms": 183.5185999807436
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 47.663306403565215,
+    "id": "bp10-tr-completion",
+    "input_tokens": 58,
+    "latency_ms": 191.60859999828972,
+    "output_tokens": 3,
+    "response": "0",
+    "ttft_ms": 172.50760001479648
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 49.436424757761515,
+    "id": "bp06-en-qa",
+    "input_tokens": 63,
+    "latency_ms": 201.58900000387803,
+    "output_tokens": 3,
+    "response": "0",
+    "ttft_ms": 182.08759999834
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 49.83430094934343,
+    "id": "bp02-tr-qa",
+    "input_tokens": 68,
+    "latency_ms": 264.0112999943085,
+    "output_tokens": 3,
+    "response": "Bilgi Yok",
+    "ttft_ms": 223.54410000843927
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": null,
+    "id": "bp02-en-qa",
+    "input_tokens": 70,
+    "latency_ms": 229.47449999628589,
+    "output_tokens": 1,
+    "response": "",
+    "ttft_ms": null
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 51.322846365059405,
+    "id": "bp15-en-completion",
+    "input_tokens": 56,
+    "latency_ms": 176.50780000258237,
+    "output_tokens": 3,
+    "response": "000",
+    "ttft_ms": 157.8733999922406
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 50.24494410249969,
+    "id": "bp16-en-completion",
+    "input_tokens": 59,
+    "latency_ms": 184.88439999055117,
+    "output_tokens": 3,
+    "response": "0",
+    "ttft_ms": 165.9296000143513
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 52.60278584353827,
+    "id": "bp10-en-completion",
+    "input_tokens": 58,
+    "latency_ms": 239.9159999913536,
+    "output_tokens": 6,
+    "response": "0x0001",
+    "ttft_ms": 164.88029999891296
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 48.05612955932529,
+    "id": "bp01-en-completion",
+    "input_tokens": 52,
+    "latency_ms": 208.83380001760088,
+    "output_tokens": 3,
+    "response": "0",
+    "ttft_ms": 189.97600002330728
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 49.92137383620797,
+    "id": "bp17-en-qa",
+    "input_tokens": 68,
+    "latency_ms": 263.57770001050085,
+    "output_tokens": 3,
+    "response": "0",
+    "ttft_ms": 244.4281000061892
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 49.674631165863595,
+    "id": "bp03-tr-completion",
+    "input_tokens": 53,
+    "latency_ms": 184.6363999939058,
+    "output_tokens": 3,
+    "response": "Bilgi Yok",
+    "ttft_ms": 144.07010001013987
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 50.482953589337995,
+    "id": "bp08-en-completion",
+    "input_tokens": 65,
+    "latency_ms": 281.81909999693744,
+    "output_tokens": 4,
+    "response": "[NO]",
+    "ttft_ms": 222.11559998686425
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 49.095416942828386,
+    "id": "bp12-en-qa",
+    "input_tokens": 63,
+    "latency_ms": 190.78730000182986,
+    "output_tokens": 3,
+    "response": "0",
+    "ttft_ms": 171.16289999103174
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 45.786497561869005,
+    "id": "bp07-en-completion",
+    "input_tokens": 53,
+    "latency_ms": 208.16419998300262,
+    "output_tokens": 3,
+    "response": "0",
+    "ttft_ms": 187.89319999632426
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 50.277784760803435,
+    "id": "bp16-en-qa",
+    "input_tokens": 64,
+    "latency_ms": 212.55230001406744,
+    "output_tokens": 3,
+    "response": "0",
+    "ttft_ms": 193.27700001304038
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 46.15420118616297,
+    "id": "bp04-en-qa",
+    "input_tokens": 63,
+    "latency_ms": 192.05930002499372,
+    "output_tokens": 3,
+    "response": "0",
+    "ttft_ms": 171.56580000300892
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 50.87375677256887,
+    "id": "bp14-tr-qa",
+    "input_tokens": 69,
+    "latency_ms": 265.1552999741398,
+    "output_tokens": 3,
+    "response": "Bilgi Yok",
+    "ttft_ms": 225.42669999529608
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 50.256307166549405,
+    "id": "bp05-tr-qa",
+    "input_tokens": 57,
+    "latency_ms": 204.28639999590814,
+    "output_tokens": 3,
+    "response": "0",
+    "ttft_ms": 185.25039998348802
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 51.47157225064596,
+    "id": "bp04-en-completion",
+    "input_tokens": 58,
+    "latency_ms": 256.0161000001244,
+    "output_tokens": 6,
+    "response": "0x0001",
+    "ttft_ms": 179.2892999947071
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 46.44358265796623,
+    "id": "bp03-tr-qa",
+    "input_tokens": 57,
+    "latency_ms": 190.8302999800071,
+    "output_tokens": 3,
+    "response": "Bilgi yok",
+    "ttft_ms": 147.4504999932833
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 50.47063870593282,
+    "id": "bp11-tr-qa",
+    "input_tokens": 58,
+    "latency_ms": 189.39590000081807,
+    "output_tokens": 3,
+    "response": "0",
+    "ttft_ms": 170.30839997460134
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 49.90642545227698,
+    "id": "bp07-en-qa",
+    "input_tokens": 58,
+    "latency_ms": 185.43400001362897,
+    "output_tokens": 3,
+    "response": "0",
+    "ttft_ms": 166.51209999690764
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 51.10514884374601,
+    "id": "bp11-tr-completion",
+    "input_tokens": 54,
+    "latency_ms": 208.9288999850396,
+    "output_tokens": 3,
+    "response": "0",
+    "ttft_ms": 190.05549998837523
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 50.45281400570117,
+    "id": "bp16-tr-qa",
+    "input_tokens": 63,
+    "latency_ms": 201.20630000019446,
+    "output_tokens": 3,
+    "response": "Bilgi Yok",
+    "ttft_ms": 161.11000001546927
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 46.25132972572962,
+    "id": "bp07-tr-qa",
+    "input_tokens": 52,
+    "latency_ms": 187.5731000036467,
+    "output_tokens": 3,
+    "response": "Bilgi Yok",
+    "ttft_ms": 143.99570002569817
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 50.27525703225158,
+    "id": "bp17-tr-completion",
+    "input_tokens": 54,
+    "latency_ms": 185.63670001458377,
+    "output_tokens": 3,
+    "response": "0",
+    "ttft_ms": 166.72909999033436
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 49.92012779552716,
+    "id": "bp13-en-completion",
+    "input_tokens": 52,
+    "latency_ms": 195.21829998120666,
+    "output_tokens": 3,
+    "response": "0",
+    "ttft_ms": 175.81869999412447
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 46.93293283897311,
+    "id": "bp09-tr-qa",
+    "input_tokens": 57,
+    "latency_ms": 188.6178000131622,
+    "output_tokens": 3,
+    "response": "Bilgi yok",
+    "ttft_ms": 145.94000001670793
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 50.043788314775426,
+    "id": "bp04-tr-completion",
+    "input_tokens": 60,
+    "latency_ms": 187.53930000821128,
+    "output_tokens": 3,
+    "response": "0",
+    "ttft_ms": 168.23909999220632
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 50.85435313262815,
+    "id": "bp07-tr-completion",
+    "input_tokens": 48,
+    "latency_ms": 181.08280000160448,
+    "output_tokens": 3,
+    "response": "0",
+    "ttft_ms": 162.32990002026781
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": null,
+    "id": "bp03-en-qa",
+    "input_tokens": 61,
+    "latency_ms": 166.41750000417233,
+    "output_tokens": 1,
+    "response": "",
+    "ttft_ms": null
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 47.15980098563984,
+    "id": "bp05-en-completion",
+    "input_tokens": 64,
+    "latency_ms": 184.86660000053234,
+    "output_tokens": 3,
+    "response": "0",
+    "ttft_ms": 165.79240001738071
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 49.62163503287433,
+    "id": "bp08-en-qa",
+    "input_tokens": 70,
+    "latency_ms": 264.5859000040218,
+    "output_tokens": 3,
+    "response": "[NO]",
+    "ttft_ms": 223.94490000442602
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": null,
+    "id": "bp15-en-qa",
+    "input_tokens": 61,
+    "latency_ms": 148.3040000020992,
+    "output_tokens": 1,
+    "response": "",
+    "ttft_ms": null
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 50.55611729019211,
+    "id": "bp17-tr-qa",
+    "input_tokens": 58,
+    "latency_ms": 176.77899997215718,
+    "output_tokens": 3,
+    "response": "0",
+    "ttft_ms": 157.65739997732453
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 49.605635200158744,
+    "id": "bp01-tr-qa",
+    "input_tokens": 51,
+    "latency_ms": 194.41989998449571,
+    "output_tokens": 3,
+    "response": "Bilgi yok.",
+    "ttft_ms": 153.70160000748
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": null,
+    "id": "bp02-en-completion",
+    "input_tokens": 65,
+    "latency_ms": 223.7576000043191,
+    "output_tokens": 1,
+    "response": "",
+    "ttft_ms": null
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 50.19450370184465,
+    "id": "bp06-en-completion",
+    "input_tokens": 58,
+    "latency_ms": 177.7418999990914,
+    "output_tokens": 3,
+    "response": "0",
+    "ttft_ms": 158.79820002010092
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": null,
+    "id": "bp18-en-qa",
+    "input_tokens": 62,
+    "latency_ms": 166.03219998069108,
+    "output_tokens": 1,
+    "response": "",
+    "ttft_ms": null
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": null,
+    "id": "bp09-en-qa",
+    "input_tokens": 61,
+    "latency_ms": 155.9191000123974,
+    "output_tokens": 1,
+    "response": "",
+    "ttft_ms": null
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 46.32417658776115,
+    "id": "bp02-tr-completion",
+    "input_tokens": 64,
+    "latency_ms": 179.14990001008846,
+    "output_tokens": 2,
+    "response": "wd",
+    "ttft_ms": 157.33950000139885
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 51.043846664284615,
+    "id": "bp12-tr-completion",
+    "input_tokens": 55,
+    "latency_ms": 186.16789998486638,
+    "output_tokens": 3,
+    "response": "0",
+    "ttft_ms": 167.3086999799125
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 48.01805478860051,
+    "id": "bp08-tr-qa",
+    "input_tokens": 68,
+    "latency_ms": 263.0471999873407,
+    "output_tokens": 3,
+    "response": "Bilgi Yok",
+    "ttft_ms": 220.9644999820739
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 49.800796812749006,
+    "id": "bp10-tr-qa",
+    "input_tokens": 62,
+    "latency_ms": 192.13000001036562,
+    "output_tokens": 3,
+    "response": "Bilgi Yok",
+    "ttft_ms": 151.60800001467578
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 49.96752111127766,
+    "id": "bp01-en-qa",
+    "input_tokens": 57,
+    "latency_ms": 202.94600000488572,
+    "output_tokens": 3,
+    "response": "0",
+    "ttft_ms": 183.59460000647232
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": null,
+    "id": "bp14-en-qa",
+    "input_tokens": 70,
+    "latency_ms": 240.3335999988485,
+    "output_tokens": 1,
+    "response": "",
+    "ttft_ms": null
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 47.89616112268602,
+    "id": "bp10-en-qa",
+    "input_tokens": 63,
+    "latency_ms": 182.06580000696704,
+    "output_tokens": 3,
+    "response": "0",
+    "ttft_ms": 163.11449999921024
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 50.35753852351697,
+    "id": "bp06-tr-qa",
+    "input_tokens": 58,
+    "latency_ms": 184.0780999918934,
+    "output_tokens": 3,
+    "response": "Bilgi Yok",
+    "ttft_ms": 144.0936999861151
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 50.62137740767926,
+    "id": "bp11-en-qa",
+    "input_tokens": 68,
+    "latency_ms": 261.6367000155151,
+    "output_tokens": 3,
+    "response": "0",
+    "ttft_ms": 242.8082000114955
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 48.126669393844594,
+    "id": "bp06-tr-completion",
+    "input_tokens": 54,
+    "latency_ms": 200.17169998027384,
+    "output_tokens": 3,
+    "response": "0",
+    "ttft_ms": 179.66329999035224
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": null,
+    "id": "bp14-en-completion",
+    "input_tokens": 65,
+    "latency_ms": 223.34100000443868,
+    "output_tokens": 1,
+    "response": "",
+    "ttft_ms": null
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 51.08295872496935,
+    "id": "bp18-tr-qa",
+    "input_tokens": 57,
+    "latency_ms": 176.5097000170499,
+    "output_tokens": 3,
+    "response": "Bilgi Yok",
+    "ttft_ms": 136.93269999930635
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": null,
+    "id": "bp03-en-completion",
+    "input_tokens": 56,
+    "latency_ms": 146.0287000227254,
+    "output_tokens": 1,
+    "response": "",
+    "ttft_ms": null
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 49.83926835954048,
+    "id": "bp04-tr-qa",
+    "input_tokens": 64,
+    "latency_ms": 195.49059998826124,
+    "output_tokens": 3,
+    "response": "Bilgi Yok",
+    "ttft_ms": 154.9906000145711
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 50.46045162104201,
+    "id": "bp11-en-completion",
+    "input_tokens": 63,
+    "latency_ms": 188.46970002050512,
+    "output_tokens": 3,
+    "response": "0",
+    "ttft_ms": 169.60769999423064
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 49.98375527953415,
+    "id": "bp14-tr-completion",
+    "input_tokens": 65,
+    "latency_ms": 261.63069999893196,
+    "output_tokens": 3,
+    "response": "CXP",
+    "ttft_ms": 221.33040000335313
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 49.25623091321052,
+    "id": "bp12-tr-qa",
+    "input_tokens": 59,
+    "latency_ms": 187.10869998903945,
+    "output_tokens": 3,
+    "response": "Bilgi Yok",
+    "ttft_ms": 146.18219999829307
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 50.279048720398215,
+    "id": "bp05-tr-completion",
+    "input_tokens": 53,
+    "latency_ms": 183.0041000212077,
+    "output_tokens": 3,
+    "response": "0",
+    "ttft_ms": 163.5701000050176
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 50.75626839914729,
+    "id": "bp01-tr-completion",
+    "input_tokens": 47,
+    "latency_ms": 180.32260000472888,
+    "output_tokens": 3,
+    "response": "0",
+    "ttft_ms": 161.1964000039734
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 50.49739938393173,
+    "id": "bp18-tr-completion",
+    "input_tokens": 53,
+    "latency_ms": 183.78330001723953,
+    "output_tokens": 3,
+    "response": "0",
+    "ttft_ms": 164.84010001295246
+  }
+]

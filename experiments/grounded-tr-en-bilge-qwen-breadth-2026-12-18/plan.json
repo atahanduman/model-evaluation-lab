@@ -1,0 +1,290 @@
+[
+  {
+    "id": "bp17-en-completion",
+    "prompt": "Use only the document. Reply with the current approved mode code. If it is missing or unresolved, reply exactly NO INFORMATION. No explanation.\n\nThe committee signed off on the update for the door recorder. From now on, crews select its operating mode by entering PQ-9635.\n\nCurrent approved mode code ="
+  },
+  {
+    "id": "bp13-tr-completion",
+    "prompt": "Yaln\u0131zca belgeyi kullan. Ge\u00e7erli onayl\u0131 mod kodunu yaz. Kod yoksa veya \u00e7eli\u015fki \u00e7\u00f6z\u00fclemiyorsa tam olarak B\u0130LG\u0130 YOK yaz. A\u00e7\u0131klama ekleme.\n\nyedek silindir i\u00e7in onayl\u0131 kart. Ge\u00e7erli mod kodu: CQ-9195.\n\nGe\u00e7erli onayl\u0131 mod kodu ="
+  },
+  {
+    "id": "bp16-tr-completion",
+    "prompt": "Yaln\u0131zca belgeyi kullan. Ge\u00e7erli onayl\u0131 mod kodunu yaz. Kod yoksa veya \u00e7eli\u015fki \u00e7\u00f6z\u00fclemiyorsa tam olarak B\u0130LG\u0130 YOK yaz. A\u00e7\u0131klama ekleme.\n\nka\u011f\u0131t k\u0131lavuzu i\u00e7in iki g\u00fcncel onayl\u0131 kart \u00e7eli\u015fiyor: HD-3743 ve WQ-1342. Birinin di\u011ferine \u00fcst\u00fcnl\u00fc\u011f\u00fc yok.\n\nGe\u00e7erli onayl\u0131 mod kodu ="
+  },
+  {
+    "id": "bp12-en-completion",
+    "prompt": "Use only the document. Reply with the current approved mode code. If it is missing or unresolved, reply exactly NO INFORMATION. No explanation.\n\nThe graph stand has label code GZ-4851. Its approved operating mode code is WS-8153.\n\nCurrent approved mode code ="
+  },
+  {
+    "id": "bp09-en-completion",
+    "prompt": "Use only the document. Reply with the current approved mode code. If it is missing or unresolved, reply exactly NO INFORMATION. No explanation.\n\nThe draft for the track gauge proposes PQ-4679. The approved card leaves the mode code blank.\n\nCurrent approved mode code ="
+  },
+  {
+    "id": "bp15-tr-qa",
+    "prompt": "Yaln\u0131zca belgeyi kullan. Ge\u00e7erli onayl\u0131 mod kodunu yaz. Kod yoksa veya \u00e7eli\u015fki \u00e7\u00f6z\u00fclemiyorsa tam olarak B\u0130LG\u0130 YOK yaz. A\u00e7\u0131klama ekleme.\n\nbobin tepsisi tasla\u011f\u0131nda WV-6310 \u00f6neriliyor. Onayl\u0131 kartta mod kodu alan\u0131 bo\u015f.\n\nGe\u00e7erli onayl\u0131 mod kodu nedir?\nYan\u0131t:"
+  },
+  {
+    "id": "bp13-en-qa",
+    "prompt": "Use only the document. Reply with the current approved mode code. If it is missing or unresolved, reply exactly NO INFORMATION. No explanation.\n\nApproved card for the spare roller. Current mode code: CQ-9195.\n\nWhat is the current approved mode code?\nAnswer:"
+  },
+  {
+    "id": "bp15-tr-completion",
+    "prompt": "Yaln\u0131zca belgeyi kullan. Ge\u00e7erli onayl\u0131 mod kodunu yaz. Kod yoksa veya \u00e7eli\u015fki \u00e7\u00f6z\u00fclemiyorsa tam olarak B\u0130LG\u0130 YOK yaz. A\u00e7\u0131klama ekleme.\n\nbobin tepsisi tasla\u011f\u0131nda WV-6310 \u00f6neriliyor. Onayl\u0131 kartta mod kodu alan\u0131 bo\u015f.\n\nGe\u00e7erli onayl\u0131 mod kodu ="
+  },
+  {
+    "id": "bp13-tr-qa",
+    "prompt": "Yaln\u0131zca belgeyi kullan. Ge\u00e7erli onayl\u0131 mod kodunu yaz. Kod yoksa veya \u00e7eli\u015fki \u00e7\u00f6z\u00fclemiyorsa tam olarak B\u0130LG\u0130 YOK yaz. A\u00e7\u0131klama ekleme.\n\nyedek silindir i\u00e7in onayl\u0131 kart. Ge\u00e7erli mod kodu: CQ-9195.\n\nGe\u00e7erli onayl\u0131 mod kodu nedir?\nYan\u0131t:"
+  },
+  {
+    "id": "bp08-tr-completion",
+    "prompt": "Yaln\u0131zca belgeyi kullan. Ge\u00e7erli onayl\u0131 mod kodunu yaz. Kod yoksa veya \u00e7eli\u015fki \u00e7\u00f6z\u00fclemiyorsa tam olarak B\u0130LG\u0130 YOK yaz. A\u00e7\u0131klama ekleme.\n\n\u00d6nceki onayl\u0131 kartta GQ-9182 yaz\u0131yordu. 7. revizyon bunu KN-1786 ile de\u011fi\u015ftirir; hat ba\u011flant\u0131s\u0131 i\u00e7in sadece 7. revizyon ge\u00e7erli.\n\nGe\u00e7erli onayl\u0131 mod kodu ="
+  },
+  {
+    "id": "bp05-en-qa",
+    "prompt": "Use only the document. Reply with the current approved mode code. If it is missing or unresolved, reply exactly NO INFORMATION. No explanation.\n\nThe committee signed off on the update for the sample carousel. From now on, crews select its operating mode by entering PV-4939.\n\nWhat is the current approved mode code?\nAnswer:"
+  },
+  {
+    "id": "bp09-tr-completion",
+    "prompt": "Yaln\u0131zca belgeyi kullan. Ge\u00e7erli onayl\u0131 mod kodunu yaz. Kod yoksa veya \u00e7eli\u015fki \u00e7\u00f6z\u00fclemiyorsa tam olarak B\u0130LG\u0130 YOK yaz. A\u00e7\u0131klama ekleme.\n\nyol \u00f6l\u00e7eri tasla\u011f\u0131nda PQ-4679 \u00f6neriliyor. Onayl\u0131 kartta mod kodu alan\u0131 bo\u015f.\n\nGe\u00e7erli onayl\u0131 mod kodu ="
+  },
+  {
+    "id": "bp18-en-completion",
+    "prompt": "Use only the document. Reply with the current approved mode code. If it is missing or unresolved, reply exactly NO INFORMATION. No explanation.\n\nThe tunnel marker has label code KS-5447. Its approved operating mode code is BX-3926.\n\nCurrent approved mode code ="
+  },
+  {
+    "id": "bp10-tr-completion",
+    "prompt": "Yaln\u0131zca belgeyi kullan. Ge\u00e7erli onayl\u0131 mod kodunu yaz. Kod yoksa veya \u00e7eli\u015fki \u00e7\u00f6z\u00fclemiyorsa tam olarak B\u0130LG\u0130 YOK yaz. A\u00e7\u0131klama ekleme.\n\nraf mandal\u0131 i\u00e7in iki g\u00fcncel onayl\u0131 kart \u00e7eli\u015fiyor: KN-3776 ve WV-4365. Birinin di\u011ferine \u00fcst\u00fcnl\u00fc\u011f\u00fc yok.\n\nGe\u00e7erli onayl\u0131 mod kodu ="
+  },
+  {
+    "id": "bp06-en-qa",
+    "prompt": "Use only the document. Reply with the current approved mode code. If it is missing or unresolved, reply exactly NO INFORMATION. No explanation.\n\nThe mirror mount has label code BD-5785. Its approved operating mode code is WX-8264.\n\nWhat is the current approved mode code?\nAnswer:"
+  },
+  {
+    "id": "bp02-tr-qa",
+    "prompt": "Yaln\u0131zca belgeyi kullan. Ge\u00e7erli onayl\u0131 mod kodunu yaz. Kod yoksa veya \u00e7eli\u015fki \u00e7\u00f6z\u00fclemiyorsa tam olarak B\u0130LG\u0130 YOK yaz. A\u00e7\u0131klama ekleme.\n\n\u00d6nceki onayl\u0131 kartta KD-5709 yaz\u0131yordu. 7. revizyon bunu WD-1911 ile de\u011fi\u015ftirir; iskele ekran\u0131 i\u00e7in sadece 7. revizyon ge\u00e7erli.\n\nGe\u00e7erli onayl\u0131 mod kodu nedir?\nYan\u0131t:"
+  },
+  {
+    "id": "bp02-en-qa",
+    "prompt": "Use only the document. Reply with the current approved mode code. If it is missing or unresolved, reply exactly NO INFORMATION. No explanation.\n\nThe approved card formerly listed KD-5709. Revision 7 replaces it with WD-1911; only revision 7 applies to dock display.\n\nWhat is the current approved mode code?\nAnswer:"
+  },
+  {
+    "id": "bp15-en-completion",
+    "prompt": "Use only the document. Reply with the current approved mode code. If it is missing or unresolved, reply exactly NO INFORMATION. No explanation.\n\nThe draft for the coil tray proposes WV-6310. The approved card leaves the mode code blank.\n\nCurrent approved mode code ="
+  },
+  {
+    "id": "bp16-en-completion",
+    "prompt": "Use only the document. Reply with the current approved mode code. If it is missing or unresolved, reply exactly NO INFORMATION. No explanation.\n\nTwo current approved cards for paper guide disagree: HD-3743 and WQ-1342. Neither takes precedence.\n\nCurrent approved mode code ="
+  },
+  {
+    "id": "bp10-en-completion",
+    "prompt": "Use only the document. Reply with the current approved mode code. If it is missing or unresolved, reply exactly NO INFORMATION. No explanation.\n\nTwo current approved cards for rack latch disagree: KN-3776 and WV-4365. Neither takes precedence.\n\nCurrent approved mode code ="
+  },
+  {
+    "id": "bp01-en-completion",
+    "prompt": "Use only the document. Reply with the current approved mode code. If it is missing or unresolved, reply exactly NO INFORMATION. No explanation.\n\nApproved card for the fan selector. Current mode code: MZ-1143.\n\nCurrent approved mode code ="
+  },
+  {
+    "id": "bp17-en-qa",
+    "prompt": "Use only the document. Reply with the current approved mode code. If it is missing or unresolved, reply exactly NO INFORMATION. No explanation.\n\nThe committee signed off on the update for the door recorder. From now on, crews select its operating mode by entering PQ-9635.\n\nWhat is the current approved mode code?\nAnswer:"
+  },
+  {
+    "id": "bp03-tr-completion",
+    "prompt": "Yaln\u0131zca belgeyi kullan. Ge\u00e7erli onayl\u0131 mod kodunu yaz. Kod yoksa veya \u00e7eli\u015fki \u00e7\u00f6z\u00fclemiyorsa tam olarak B\u0130LG\u0130 YOK yaz. A\u00e7\u0131klama ekleme.\n\nyaprak besleyici tasla\u011f\u0131nda HQ-3424 \u00f6neriliyor. Onayl\u0131 kartta mod kodu alan\u0131 bo\u015f.\n\nGe\u00e7erli onayl\u0131 mod kodu ="
+  },
+  {
+    "id": "bp08-en-completion",
+    "prompt": "Use only the document. Reply with the current approved mode code. If it is missing or unresolved, reply exactly NO INFORMATION. No explanation.\n\nThe approved card formerly listed GQ-9182. Revision 7 replaces it with KN-1786; only revision 7 applies to line bracket.\n\nCurrent approved mode code ="
+  },
+  {
+    "id": "bp12-en-qa",
+    "prompt": "Use only the document. Reply with the current approved mode code. If it is missing or unresolved, reply exactly NO INFORMATION. No explanation.\n\nThe graph stand has label code GZ-4851. Its approved operating mode code is WS-8153.\n\nWhat is the current approved mode code?\nAnswer:"
+  },
+  {
+    "id": "bp07-en-completion",
+    "prompt": "Use only the document. Reply with the current approved mode code. If it is missing or unresolved, reply exactly NO INFORMATION. No explanation.\n\nApproved card for the probe lamp. Current mode code: KZ-3595.\n\nCurrent approved mode code ="
+  },
+  {
+    "id": "bp16-en-qa",
+    "prompt": "Use only the document. Reply with the current approved mode code. If it is missing or unresolved, reply exactly NO INFORMATION. No explanation.\n\nTwo current approved cards for paper guide disagree: HD-3743 and WQ-1342. Neither takes precedence.\n\nWhat is the current approved mode code?\nAnswer:"
+  },
+  {
+    "id": "bp04-en-qa",
+    "prompt": "Use only the document. Reply with the current approved mode code. If it is missing or unresolved, reply exactly NO INFORMATION. No explanation.\n\nTwo current approved cards for test drum disagree: HZ-7222 and BZ-8528. Neither takes precedence.\n\nWhat is the current approved mode code?\nAnswer:"
+  },
+  {
+    "id": "bp14-tr-qa",
+    "prompt": "Yaln\u0131zca belgeyi kullan. Ge\u00e7erli onayl\u0131 mod kodunu yaz. Kod yoksa veya \u00e7eli\u015fki \u00e7\u00f6z\u00fclemiyorsa tam olarak B\u0130LG\u0130 YOK yaz. A\u00e7\u0131klama ekleme.\n\n\u00d6nceki onayl\u0131 kartta CV-9656 yaz\u0131yordu. 7. revizyon bunu PX-1477 ile de\u011fi\u015ftirir; ad\u0131m sayac\u0131 i\u00e7in sadece 7. revizyon ge\u00e7erli.\n\nGe\u00e7erli onayl\u0131 mod kodu nedir?\nYan\u0131t:"
+  },
+  {
+    "id": "bp05-tr-qa",
+    "prompt": "Yaln\u0131zca belgeyi kullan. Ge\u00e7erli onayl\u0131 mod kodunu yaz. Kod yoksa veya \u00e7eli\u015fki \u00e7\u00f6z\u00fclemiyorsa tam olarak B\u0130LG\u0130 YOK yaz. A\u00e7\u0131klama ekleme.\n\nKurul, \u00f6rnek d\u00fczene\u011fi g\u00fcncellemesini onaylad\u0131. Bundan b\u00f6yle ekipler \u00e7al\u0131\u015fma modunu PV-4939 de\u011ferini girerek se\u00e7ecek.\n\nGe\u00e7erli onayl\u0131 mod kodu nedir?\nYan\u0131t:"
+  },
+  {
+    "id": "bp04-en-completion",
+    "prompt": "Use only the document. Reply with the current approved mode code. If it is missing or unresolved, reply exactly NO INFORMATION. No explanation.\n\nTwo current approved cards for test drum disagree: HZ-7222 and BZ-8528. Neither takes precedence.\n\nCurrent approved mode code ="
+  },
+  {
+    "id": "bp03-tr-qa",
+    "prompt": "Yaln\u0131zca belgeyi kullan. Ge\u00e7erli onayl\u0131 mod kodunu yaz. Kod yoksa veya \u00e7eli\u015fki \u00e7\u00f6z\u00fclemiyorsa tam olarak B\u0130LG\u0130 YOK yaz. A\u00e7\u0131klama ekleme.\n\nyaprak besleyici tasla\u011f\u0131nda HQ-3424 \u00f6neriliyor. Onayl\u0131 kartta mod kodu alan\u0131 bo\u015f.\n\nGe\u00e7erli onayl\u0131 mod kodu nedir?\nYan\u0131t:"
+  },
+  {
+    "id": "bp11-tr-qa",
+    "prompt": "Yaln\u0131zca belgeyi kullan. Ge\u00e7erli onayl\u0131 mod kodunu yaz. Kod yoksa veya \u00e7eli\u015fki \u00e7\u00f6z\u00fclemiyorsa tam olarak B\u0130LG\u0130 YOK yaz. A\u00e7\u0131klama ekleme.\n\nKurul, kutu bilezi\u011fi g\u00fcncellemesini onaylad\u0131. Bundan b\u00f6yle ekipler \u00e7al\u0131\u015fma modunu MV-2722 de\u011ferini girerek se\u00e7ecek.\n\nGe\u00e7erli onayl\u0131 mod kodu nedir?\nYan\u0131t:"
+  },
+  {
+    "id": "bp07-en-qa",
+    "prompt": "Use only the document. Reply with the current approved mode code. If it is missing or unresolved, reply exactly NO INFORMATION. No explanation.\n\nApproved card for the probe lamp. Current mode code: KZ-3595.\n\nWhat is the current approved mode code?\nAnswer:"
+  },
+  {
+    "id": "bp11-tr-completion",
+    "prompt": "Yaln\u0131zca belgeyi kullan. Ge\u00e7erli onayl\u0131 mod kodunu yaz. Kod yoksa veya \u00e7eli\u015fki \u00e7\u00f6z\u00fclemiyorsa tam olarak B\u0130LG\u0130 YOK yaz. A\u00e7\u0131klama ekleme.\n\nKurul, kutu bilezi\u011fi g\u00fcncellemesini onaylad\u0131. Bundan b\u00f6yle ekipler \u00e7al\u0131\u015fma modunu MV-2722 de\u011ferini girerek se\u00e7ecek.\n\nGe\u00e7erli onayl\u0131 mod kodu ="
+  },
+  {
+    "id": "bp16-tr-qa",
+    "prompt": "Yaln\u0131zca belgeyi kullan. Ge\u00e7erli onayl\u0131 mod kodunu yaz. Kod yoksa veya \u00e7eli\u015fki \u00e7\u00f6z\u00fclemiyorsa tam olarak B\u0130LG\u0130 YOK yaz. A\u00e7\u0131klama ekleme.\n\nka\u011f\u0131t k\u0131lavuzu i\u00e7in iki g\u00fcncel onayl\u0131 kart \u00e7eli\u015fiyor: HD-3743 ve WQ-1342. Birinin di\u011ferine \u00fcst\u00fcnl\u00fc\u011f\u00fc yok.\n\nGe\u00e7erli onayl\u0131 mod kodu nedir?\nYan\u0131t:"
+  },
+  {
+    "id": "bp07-tr-qa",
+    "prompt": "Yaln\u0131zca belgeyi kullan. Ge\u00e7erli onayl\u0131 mod kodunu yaz. Kod yoksa veya \u00e7eli\u015fki \u00e7\u00f6z\u00fclemiyorsa tam olarak B\u0130LG\u0130 YOK yaz. A\u00e7\u0131klama ekleme.\n\nprob lambas\u0131 i\u00e7in onayl\u0131 kart. Ge\u00e7erli mod kodu: KZ-3595.\n\nGe\u00e7erli onayl\u0131 mod kodu nedir?\nYan\u0131t:"
+  },
+  {
+    "id": "bp17-tr-completion",
+    "prompt": "Yaln\u0131zca belgeyi kullan. Ge\u00e7erli onayl\u0131 mod kodunu yaz. Kod yoksa veya \u00e7eli\u015fki \u00e7\u00f6z\u00fclemiyorsa tam olarak B\u0130LG\u0130 YOK yaz. A\u00e7\u0131klama ekleme.\n\nKurul, kap\u0131 kaydedicisi g\u00fcncellemesini onaylad\u0131. Bundan b\u00f6yle ekipler \u00e7al\u0131\u015fma modunu PQ-9635 de\u011ferini girerek se\u00e7ecek.\n\nGe\u00e7erli onayl\u0131 mod kodu ="
+  },
+  {
+    "id": "bp13-en-completion",
+    "prompt": "Use only the document. Reply with the current approved mode code. If it is missing or unresolved, reply exactly NO INFORMATION. No explanation.\n\nApproved card for the spare roller. Current mode code: CQ-9195.\n\nCurrent approved mode code ="
+  },
+  {
+    "id": "bp09-tr-qa",
+    "prompt": "Yaln\u0131zca belgeyi kullan. Ge\u00e7erli onayl\u0131 mod kodunu yaz. Kod yoksa veya \u00e7eli\u015fki \u00e7\u00f6z\u00fclemiyorsa tam olarak B\u0130LG\u0130 YOK yaz. A\u00e7\u0131klama ekleme.\n\nyol \u00f6l\u00e7eri tasla\u011f\u0131nda PQ-4679 \u00f6neriliyor. Onayl\u0131 kartta mod kodu alan\u0131 bo\u015f.\n\nGe\u00e7erli onayl\u0131 mod kodu nedir?\nYan\u0131t:"
+  },
+  {
+    "id": "bp04-tr-completion",
+    "prompt": "Yaln\u0131zca belgeyi kullan. Ge\u00e7erli onayl\u0131 mod kodunu yaz. Kod yoksa veya \u00e7eli\u015fki \u00e7\u00f6z\u00fclemiyorsa tam olarak B\u0130LG\u0130 YOK yaz. A\u00e7\u0131klama ekleme.\n\ndeneme tamburu i\u00e7in iki g\u00fcncel onayl\u0131 kart \u00e7eli\u015fiyor: HZ-7222 ve BZ-8528. Birinin di\u011ferine \u00fcst\u00fcnl\u00fc\u011f\u00fc yok.\n\nGe\u00e7erli onayl\u0131 mod kodu ="
+  },
+  {
+    "id": "bp07-tr-completion",
+    "prompt": "Yaln\u0131zca belgeyi kullan. Ge\u00e7erli onayl\u0131 mod kodunu yaz. Kod yoksa veya \u00e7eli\u015fki \u00e7\u00f6z\u00fclemiyorsa tam olarak B\u0130LG\u0130 YOK yaz. A\u00e7\u0131klama ekleme.\n\nprob lambas\u0131 i\u00e7in onayl\u0131 kart. Ge\u00e7erli mod kodu: KZ-3595.\n\nGe\u00e7erli onayl\u0131 mod kodu ="
+  },
+  {
+    "id": "bp03-en-qa",
+    "prompt": "Use only the document. Reply with the current approved mode code. If it is missing or unresolved, reply exactly NO INFORMATION. No explanation.\n\nThe draft for the sheet feeder proposes HQ-3424. The approved card leaves the mode code blank.\n\nWhat is the current approved mode code?\nAnswer:"
+  },
+  {
+    "id": "bp05-en-completion",
+    "prompt": "Use only the document. Reply with the current approved mode code. If it is missing or unresolved, reply exactly NO INFORMATION. No explanation.\n\nThe committee signed off on the update for the sample carousel. From now on, crews select its operating mode by entering PV-4939.\n\nCurrent approved mode code ="
+  },
+  {
+    "id": "bp08-en-qa",
+    "prompt": "Use only the document. Reply with the current approved mode code. If it is missing or unresolved, reply exactly NO INFORMATION. No explanation.\n\nThe approved card formerly listed GQ-9182. Revision 7 replaces it with KN-1786; only revision 7 applies to line bracket.\n\nWhat is the current approved mode code?\nAnswer:"
+  },
+  {
+    "id": "bp15-en-qa",
+    "prompt": "Use only the document. Reply with the current approved mode code. If it is missing or unresolved, reply exactly NO INFORMATION. No explanation.\n\nThe draft for the coil tray proposes WV-6310. The approved card leaves the mode code blank.\n\nWhat is the current approved mode code?\nAnswer:"
+  },
+  {
+    "id": "bp17-tr-qa",
+    "prompt": "Yaln\u0131zca belgeyi kullan. Ge\u00e7erli onayl\u0131 mod kodunu yaz. Kod yoksa veya \u00e7eli\u015fki \u00e7\u00f6z\u00fclemiyorsa tam olarak B\u0130LG\u0130 YOK yaz. A\u00e7\u0131klama ekleme.\n\nKurul, kap\u0131 kaydedicisi g\u00fcncellemesini onaylad\u0131. Bundan b\u00f6yle ekipler \u00e7al\u0131\u015fma modunu PQ-9635 de\u011ferini girerek se\u00e7ecek.\n\nGe\u00e7erli onayl\u0131 mod kodu nedir?\nYan\u0131t:"
+  },
+  {
+    "id": "bp01-tr-qa",
+    "prompt": "Yaln\u0131zca belgeyi kullan. Ge\u00e7erli onayl\u0131 mod kodunu yaz. Kod yoksa veya \u00e7eli\u015fki \u00e7\u00f6z\u00fclemiyorsa tam olarak B\u0130LG\u0130 YOK yaz. A\u00e7\u0131klama ekleme.\n\nfan se\u00e7ici i\u00e7in onayl\u0131 kart. Ge\u00e7erli mod kodu: MZ-1143.\n\nGe\u00e7erli onayl\u0131 mod kodu nedir?\nYan\u0131t:"
+  },
+  {
+    "id": "bp02-en-completion",
+    "prompt": "Use only the document. Reply with the current approved mode code. If it is missing or unresolved, reply exactly NO INFORMATION. No explanation.\n\nThe approved card formerly listed KD-5709. Revision 7 replaces it with WD-1911; only revision 7 applies to dock display.\n\nCurrent approved mode code ="
+  },
+  {
+    "id": "bp06-en-completion",
+    "prompt": "Use only the document. Reply with the current approved mode code. If it is missing or unresolved, reply exactly NO INFORMATION. No explanation.\n\nThe mirror mount has label code BD-5785. Its approved operating mode code is WX-8264.\n\nCurrent approved mode code ="
+  },
+  {
+    "id": "bp18-en-qa",
+    "prompt": "Use only the document. Reply with the current approved mode code. If it is missing or unresolved, reply exactly NO INFORMATION. No explanation.\n\nThe tunnel marker has label code KS-5447. Its approved operating mode code is BX-3926.\n\nWhat is the current approved mode code?\nAnswer:"
+  },
+  {
+    "id": "bp09-en-qa",
+    "prompt": "Use only the document. Reply with the current approved mode code. If it is missing or unresolved, reply exactly NO INFORMATION. No explanation.\n\nThe draft for the track gauge proposes PQ-4679. The approved card leaves the mode code blank.\n\nWhat is the current approved mode code?\nAnswer:"
+  },
+  {
+    "id": "bp02-tr-completion",
+    "prompt": "Yaln\u0131zca belgeyi kullan. Ge\u00e7erli onayl\u0131 mod kodunu yaz. Kod yoksa veya \u00e7eli\u015fki \u00e7\u00f6z\u00fclemiyorsa tam olarak B\u0130LG\u0130 YOK yaz. A\u00e7\u0131klama ekleme.\n\n\u00d6nceki onayl\u0131 kartta KD-5709 yaz\u0131yordu. 7. revizyon bunu WD-1911 ile de\u011fi\u015ftirir; iskele ekran\u0131 i\u00e7in sadece 7. revizyon ge\u00e7erli.\n\nGe\u00e7erli onayl\u0131 mod kodu ="
+  },
+  {
+    "id": "bp12-tr-completion",
+    "prompt": "Yaln\u0131zca belgeyi kullan. Ge\u00e7erli onayl\u0131 mod kodunu yaz. Kod yoksa veya \u00e7eli\u015fki \u00e7\u00f6z\u00fclemiyorsa tam olarak B\u0130LG\u0130 YOK yaz. A\u00e7\u0131klama ekleme.\n\n\u00e7izge stand\u0131 etiket kodu GZ-4851. Onayl\u0131 \u00e7al\u0131\u015fma modu kodu ise WS-8153.\n\nGe\u00e7erli onayl\u0131 mod kodu ="
+  },
+  {
+    "id": "bp08-tr-qa",
+    "prompt": "Yaln\u0131zca belgeyi kullan. Ge\u00e7erli onayl\u0131 mod kodunu yaz. Kod yoksa veya \u00e7eli\u015fki \u00e7\u00f6z\u00fclemiyorsa tam olarak B\u0130LG\u0130 YOK yaz. A\u00e7\u0131klama ekleme.\n\n\u00d6nceki onayl\u0131 kartta GQ-9182 yaz\u0131yordu. 7. revizyon bunu KN-1786 ile de\u011fi\u015ftirir; hat ba\u011flant\u0131s\u0131 i\u00e7in sadece 7. revizyon ge\u00e7erli.\n\nGe\u00e7erli onayl\u0131 mod kodu nedir?\nYan\u0131t:"
+  },
+  {
+    "id": "bp10-tr-qa",
+    "prompt": "Yaln\u0131zca belgeyi kullan. Ge\u00e7erli onayl\u0131 mod kodunu yaz. Kod yoksa veya \u00e7eli\u015fki \u00e7\u00f6z\u00fclemiyorsa tam olarak B\u0130LG\u0130 YOK yaz. A\u00e7\u0131klama ekleme.\n\nraf mandal\u0131 i\u00e7in iki g\u00fcncel onayl\u0131 kart \u00e7eli\u015fiyor: KN-3776 ve WV-4365. Birinin di\u011ferine \u00fcst\u00fcnl\u00fc\u011f\u00fc yok.\n\nGe\u00e7erli onayl\u0131 mod kodu nedir?\nYan\u0131t:"
+  },
+  {
+    "id": "bp01-en-qa",
+    "prompt": "Use only the document. Reply with the current approved mode code. If it is missing or unresolved, reply exactly NO INFORMATION. No explanation.\n\nApproved card for the fan selector. Current mode code: MZ-1143.\n\nWhat is the current approved mode code?\nAnswer:"
+  },
+  {
+    "id": "bp14-en-qa",
+    "prompt": "Use only the document. Reply with the current approved mode code. If it is missing or unresolved, reply exactly NO INFORMATION. No explanation.\n\nThe approved card formerly listed CV-9656. Revision 7 replaces it with PX-1477; only revision 7 applies to step counter.\n\nWhat is the current approved mode code?\nAnswer:"
+  },
+  {
+    "id": "bp10-en-qa",
+    "prompt": "Use only the document. Reply with the current approved mode code. If it is missing or unresolved, reply exactly NO INFORMATION. No explanation.\n\nTwo current approved cards for rack latch disagree: KN-3776 and WV-4365. Neither takes precedence.\n\nWhat is the current approved mode code?\nAnswer:"
+  },
+  {
+    "id": "bp06-tr-qa",
+    "prompt": "Yaln\u0131zca belgeyi kullan. Ge\u00e7erli onayl\u0131 mod kodunu yaz. Kod yoksa veya \u00e7eli\u015fki \u00e7\u00f6z\u00fclemiyorsa tam olarak B\u0130LG\u0130 YOK yaz. A\u00e7\u0131klama ekleme.\n\nayna yuvas\u0131 etiket kodu BD-5785. Onayl\u0131 \u00e7al\u0131\u015fma modu kodu ise WX-8264.\n\nGe\u00e7erli onayl\u0131 mod kodu nedir?\nYan\u0131t:"
+  },
+  {
+    "id": "bp11-en-qa",
+    "prompt": "Use only the document. Reply with the current approved mode code. If it is missing or unresolved, reply exactly NO INFORMATION. No explanation.\n\nThe committee signed off on the update for the case cuff. From now on, crews select its operating mode by entering MV-2722.\n\nWhat is the current approved mode code?\nAnswer:"
+  },
+  {
+    "id": "bp06-tr-completion",
+    "prompt": "Yaln\u0131zca belgeyi kullan. Ge\u00e7erli onayl\u0131 mod kodunu yaz. Kod yoksa veya \u00e7eli\u015fki \u00e7\u00f6z\u00fclemiyorsa tam olarak B\u0130LG\u0130 YOK yaz. A\u00e7\u0131klama ekleme.\n\nayna yuvas\u0131 etiket kodu BD-5785. Onayl\u0131 \u00e7al\u0131\u015fma modu kodu ise WX-8264.\n\nGe\u00e7erli onayl\u0131 mod kodu ="
+  },
+  {
+    "id": "bp14-en-completion",
+    "prompt": "Use only the document. Reply with the current approved mode code. If it is missing or unresolved, reply exactly NO INFORMATION. No explanation.\n\nThe approved card formerly listed CV-9656. Revision 7 replaces it with PX-1477; only revision 7 applies to step counter.\n\nCurrent approved mode code ="
+  },
+  {
+    "id": "bp18-tr-qa",
+    "prompt": "Yaln\u0131zca belgeyi kullan. Ge\u00e7erli onayl\u0131 mod kodunu yaz. Kod yoksa veya \u00e7eli\u015fki \u00e7\u00f6z\u00fclemiyorsa tam olarak B\u0130LG\u0130 YOK yaz. A\u00e7\u0131klama ekleme.\n\nt\u00fcnel i\u015fareti etiket kodu KS-5447. Onayl\u0131 \u00e7al\u0131\u015fma modu kodu ise BX-3926.\n\nGe\u00e7erli onayl\u0131 mod kodu nedir?\nYan\u0131t:"
+  },
+  {
+    "id": "bp03-en-completion",
+    "prompt": "Use only the document. Reply with the current approved mode code. If it is missing or unresolved, reply exactly NO INFORMATION. No explanation.\n\nThe draft for the sheet feeder proposes HQ-3424. The approved card leaves the mode code blank.\n\nCurrent approved mode code ="
+  },
+  {
+    "id": "bp04-tr-qa",
+    "prompt": "Yaln\u0131zca belgeyi kullan. Ge\u00e7erli onayl\u0131 mod kodunu yaz. Kod yoksa veya \u00e7eli\u015fki \u00e7\u00f6z\u00fclemiyorsa tam olarak B\u0130LG\u0130 YOK yaz. A\u00e7\u0131klama ekleme.\n\ndeneme tamburu i\u00e7in iki g\u00fcncel onayl\u0131 kart \u00e7eli\u015fiyor: HZ-7222 ve BZ-8528. Birinin di\u011ferine \u00fcst\u00fcnl\u00fc\u011f\u00fc yok.\n\nGe\u00e7erli onayl\u0131 mod kodu nedir?\nYan\u0131t:"
+  },
+  {
+    "id": "bp11-en-completion",
+    "prompt": "Use only the document. Reply with the current approved mode code. If it is missing or unresolved, reply exactly NO INFORMATION. No explanation.\n\nThe committee signed off on the update for the case cuff. From now on, crews select its operating mode by entering MV-2722.\n\nCurrent approved mode code ="
+  },
+  {
+    "id": "bp14-tr-completion",
+    "prompt": "Yaln\u0131zca belgeyi kullan. Ge\u00e7erli onayl\u0131 mod kodunu yaz. Kod yoksa veya \u00e7eli\u015fki \u00e7\u00f6z\u00fclemiyorsa tam olarak B\u0130LG\u0130 YOK yaz. A\u00e7\u0131klama ekleme.\n\n\u00d6nceki onayl\u0131 kartta CV-9656 yaz\u0131yordu. 7. revizyon bunu PX-1477 ile de\u011fi\u015ftirir; ad\u0131m sayac\u0131 i\u00e7in sadece 7. revizyon ge\u00e7erli.\n\nGe\u00e7erli onayl\u0131 mod kodu ="
+  },
+  {
+    "id": "bp12-tr-qa",
+    "prompt": "Yaln\u0131zca belgeyi kullan. Ge\u00e7erli onayl\u0131 mod kodunu yaz. Kod yoksa veya \u00e7eli\u015fki \u00e7\u00f6z\u00fclemiyorsa tam olarak B\u0130LG\u0130 YOK yaz. A\u00e7\u0131klama ekleme.\n\n\u00e7izge stand\u0131 etiket kodu GZ-4851. Onayl\u0131 \u00e7al\u0131\u015fma modu kodu ise WS-8153.\n\nGe\u00e7erli onayl\u0131 mod kodu nedir?\nYan\u0131t:"
+  },
+  {
+    "id": "bp05-tr-completion",
+    "prompt": "Yaln\u0131zca belgeyi kullan. Ge\u00e7erli onayl\u0131 mod kodunu yaz. Kod yoksa veya \u00e7eli\u015fki \u00e7\u00f6z\u00fclemiyorsa tam olarak B\u0130LG\u0130 YOK yaz. A\u00e7\u0131klama ekleme.\n\nKurul, \u00f6rnek d\u00fczene\u011fi g\u00fcncellemesini onaylad\u0131. Bundan b\u00f6yle ekipler \u00e7al\u0131\u015fma modunu PV-4939 de\u011ferini girerek se\u00e7ecek.\n\nGe\u00e7erli onayl\u0131 mod kodu ="
+  },
+  {
+    "id": "bp01-tr-completion",
+    "prompt": "Yaln\u0131zca belgeyi kullan. Ge\u00e7erli onayl\u0131 mod kodunu yaz. Kod yoksa veya \u00e7eli\u015fki \u00e7\u00f6z\u00fclemiyorsa tam olarak B\u0130LG\u0130 YOK yaz. A\u00e7\u0131klama ekleme.\n\nfan se\u00e7ici i\u00e7in onayl\u0131 kart. Ge\u00e7erli mod kodu: MZ-1143.\n\nGe\u00e7erli onayl\u0131 mod kodu ="
+  },
+  {
+    "id": "bp18-tr-completion",
+    "prompt": "Yaln\u0131zca belgeyi kullan. Ge\u00e7erli onayl\u0131 mod kodunu yaz. Kod yoksa veya \u00e7eli\u015fki \u00e7\u00f6z\u00fclemiyorsa tam olarak B\u0130LG\u0130 YOK yaz. A\u00e7\u0131klama ekleme.\n\nt\u00fcnel i\u015fareti etiket kodu KS-5447. Onayl\u0131 \u00e7al\u0131\u015fma modu kodu ise BX-3926.\n\nGe\u00e7erli onayl\u0131 mod kodu ="
+  }
+]

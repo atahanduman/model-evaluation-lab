@@ -1,0 +1,7 @@
+{
+  "plan_sha256": "18b8f6fd2caa344e145dd41f6eeb36e5ac30d90ef37057434fb633e534ce6ba2",
+  "scorer_sha256": "5c08c982c76708fd6cb738610079fb39b2edbc3b6944960baaf3b460384b6c3f",
+  "runner_sha256": "cd9f159a509dc3c42460dff7ade68af4c5d5fcbbe1ef5a5585908d0bd6d32cd9",
+  "gold_sha256": "e2e4aee8f8317b3a4662a3b3597f9229391689250812e38d25f4238f77834067",
+  "design": "18 synthetic families, six strata x 3 families, paired two languages and two native completion cue variants, both models see identical prompts; 72 responses per model. Single prompt order seed. Existing content scorer applied, strict format separately, conflict and missing handled separately despite common abstention marker. No human or population inference. Controls matched tokens not requested; record tokens and TTFT descriptively."
+}

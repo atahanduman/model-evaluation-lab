@@ -1,0 +1,9 @@
+{
+  "model": {
+    "local_sha256": "ca9771410848de87f306ef1482080458133b933534a69e79d61e693dcec92dff",
+    "revision": "5945afddb3a87c5accd174a0a9d5f2c65d021ddf"
+  },
+  "engine": {
+    "server_executable_sha256": "bee7af47d12354b085f2331f36acb0e8e37df8f2a816b5acf0ceeab4d69db9bd"
+  }
+}

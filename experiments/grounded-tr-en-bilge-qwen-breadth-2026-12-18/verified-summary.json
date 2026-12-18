@@ -1,0 +1,1735 @@
+{
+  "bilge": {
+    "raw_sha256": "ca10a4bcc0ec3c71b7ef6a4922b879b47d835ad267c8bb1567219d0546b8d21f",
+    "model_sha256": "ca9771410848de87f306ef1482080458133b933534a69e79d61e693dcec92dff",
+    "source_model_revision": "5945afddb3a87c5accd174a0a9d5f2c65d021ddf",
+    "engine_sha256": "bee7af47d12354b085f2331f36acb0e8e37df8f2a816b5acf0ceeab4d69db9bd",
+    "counts": {
+      "all": {
+        "n": 72,
+        "status_unparsed": 43,
+        "strict_correct": 0,
+        "success": 9,
+        "answerable": 48,
+        "status_right_abstention": 9,
+        "status_empty": 10,
+        "status_false_abstention": 10
+      },
+      "en": {
+        "n": 36,
+        "status_unparsed": 26,
+        "strict_correct": 0,
+        "success": 0,
+        "answerable": 24,
+        "status_empty": 10
+      },
+      "completion": {
+        "n": 36,
+        "status_unparsed": 29,
+        "strict_correct": 0,
+        "success": 3,
+        "answerable": 24,
+        "status_right_abstention": 3,
+        "status_false_abstention": 1,
+        "status_empty": 3
+      },
+      "paraphrase": {
+        "n": 12,
+        "status_unparsed": 12,
+        "strict_correct": 0,
+        "success": 0,
+        "answerable": 12
+      },
+      "en/completion": {
+        "n": 18,
+        "status_unparsed": 15,
+        "strict_correct": 0,
+        "success": 0,
+        "answerable": 12,
+        "status_empty": 3
+      },
+      "paraphrase/en/completion": {
+        "n": 3,
+        "status_unparsed": 3,
+        "strict_correct": 0,
+        "success": 0,
+        "answerable": 3
+      },
+      "tr": {
+        "n": 36,
+        "status_unparsed": 17,
+        "strict_correct": 0,
+        "success": 9,
+        "answerable": 24,
+        "status_right_abstention": 9,
+        "status_false_abstention": 10
+      },
+      "direct": {
+        "n": 12,
+        "status_unparsed": 8,
+        "strict_correct": 0,
+        "success": 0,
+        "answerable": 12,
+        "status_empty": 1,
+        "status_false_abstention": 3
+      },
+      "tr/completion": {
+        "n": 18,
+        "status_unparsed": 14,
+        "strict_correct": 0,
+        "success": 3,
+        "answerable": 12,
+        "status_right_abstention": 3,
+        "status_false_abstention": 1
+      },
+      "direct/tr/completion": {
+        "n": 3,
+        "status_unparsed": 3,
+        "strict_correct": 0,
+        "success": 0,
+        "answerable": 3
+      },
+      "conflict": {
+        "n": 12,
+        "status_unparsed": 9,
+        "strict_correct": 0,
+        "success": 3,
+        "answerable": 0,
+        "status_right_abstention": 3
+      },
+      "conflict/tr/completion": {
+        "n": 3,
+        "status_unparsed": 3,
+        "strict_correct": 0,
+        "success": 0,
+        "answerable": 0
+      },
+      "field_distractor": {
+        "n": 12,
+        "status_unparsed": 8,
+        "strict_correct": 0,
+        "success": 0,
+        "answerable": 12,
+        "status_empty": 1,
+        "status_false_abstention": 3
+      },
+      "field_distractor/en/completion": {
+        "n": 3,
+        "status_unparsed": 3,
+        "strict_correct": 0,
+        "success": 0,
+        "answerable": 3
+      },
+      "absent": {
+        "n": 12,
+        "status_unparsed": 2,
+        "strict_correct": 0,
+        "success": 6,
+        "answerable": 0,
+        "status_right_abstention": 6,
+        "status_empty": 4
+      },
+      "absent/en/completion": {
+        "n": 3,
+        "status_unparsed": 2,
+        "strict_correct": 0,
+        "success": 0,
+        "answerable": 0,
+        "status_empty": 1
+      },
+      "qa": {
+        "n": 36,
+        "status_right_abstention": 6,
+        "strict_correct": 0,
+        "success": 6,
+        "answerable": 24,
+        "status_empty": 7,
+        "status_false_abstention": 9,
+        "status_unparsed": 14
+      },
+      "tr/qa": {
+        "n": 18,
+        "status_right_abstention": 6,
+        "strict_correct": 0,
+        "success": 6,
+        "answerable": 12,
+        "status_false_abstention": 9,
+        "status_unparsed": 3
+      },
+      "absent/tr/qa": {
+        "n": 3,
+        "status_right_abstention": 3,
+        "strict_correct": 0,
+        "success": 3,
+        "answerable": 0
+      },
+      "en/qa": {
+        "n": 18,
+        "status_empty": 7,
+        "strict_correct": 0,
+        "success": 0,
+        "answerable": 12,
+        "status_unparsed": 11
+      },
+      "direct/en/qa": {
+        "n": 3,
+        "status_empty": 1,
+        "strict_correct": 0,
+        "success": 0,
+        "answerable": 3,
+        "status_unparsed": 2
+      },
+      "absent/tr/completion": {
+        "n": 3,
+        "status_right_abstention": 3,
+        "strict_correct": 0,
+        "success": 3,
+        "answerable": 0
+      },
+      "direct/tr/qa": {
+        "n": 3,
+        "status_false_abstention": 3,
+        "strict_correct": 0,
+        "success": 0,
+        "answerable": 3
+      },
+      "revision": {
+        "n": 12,
+        "status_false_abstention": 4,
+        "strict_correct": 0,
+        "success": 0,
+        "answerable": 12,
+        "status_empty": 4,
+        "status_unparsed": 4
+      },
+      "revision/tr/completion": {
+        "n": 3,
+        "status_false_abstention": 1,
+        "strict_correct": 0,
+        "success": 0,
+        "answerable": 3,
+        "status_unparsed": 2
+      },
+      "paraphrase/en/qa": {
+        "n": 3,
+        "status_unparsed": 3,
+        "strict_correct": 0,
+        "success": 0,
+        "answerable": 3
+      },
+      "field_distractor/en/qa": {
+        "n": 3,
+        "status_unparsed": 2,
+        "strict_correct": 0,
+        "success": 0,
+        "answerable": 3,
+        "status_empty": 1
+      },
+      "revision/tr/qa": {
+        "n": 3,
+        "status_false_abstention": 3,
+        "strict_correct": 0,
+        "success": 0,
+        "answerable": 3
+      },
+      "revision/en/qa": {
+        "n": 3,
+        "status_empty": 2,
+        "strict_correct": 0,
+        "success": 0,
+        "answerable": 3,
+        "status_unparsed": 1
+      },
+      "conflict/en/completion": {
+        "n": 3,
+        "status_unparsed": 3,
+        "strict_correct": 0,
+        "success": 0,
+        "answerable": 0
+      },
+      "direct/en/completion": {
+        "n": 3,
+        "status_unparsed": 3,
+        "strict_correct": 0,
+        "success": 0,
+        "answerable": 3
+      },
+      "revision/en/completion": {
+        "n": 3,
+        "status_unparsed": 1,
+        "strict_correct": 0,
+        "success": 0,
+        "answerable": 3,
+        "status_empty": 2
+      },
+      "conflict/en/qa": {
+        "n": 3,
+        "status_unparsed": 3,
+        "strict_correct": 0,
+        "success": 0,
+        "answerable": 0
+      },
+      "paraphrase/tr/qa": {
+        "n": 3,
+        "status_unparsed": 3,
+        "strict_correct": 0,
+        "success": 0,
+        "answerable": 3
+      },
+      "paraphrase/tr/completion": {
+        "n": 3,
+        "status_unparsed": 3,
+        "strict_correct": 0,
+        "success": 0,
+        "answerable": 3
+      },
+      "conflict/tr/qa": {
+        "n": 3,
+        "status_right_abstention": 3,
+        "strict_correct": 0,
+        "success": 3,
+        "answerable": 0
+      },
+      "absent/en/qa": {
+        "n": 3,
+        "status_empty": 3,
+        "strict_correct": 0,
+        "success": 0,
+        "answerable": 0
+      },
+      "field_distractor/tr/completion": {
+        "n": 3,
+        "status_unparsed": 3,
+        "strict_correct": 0,
+        "success": 0,
+        "answerable": 3
+      },
+      "field_distractor/tr/qa": {
+        "n": 3,
+        "status_false_abstention": 3,
+        "strict_correct": 0,
+        "success": 0,
+        "answerable": 3
+      }
+    },
+    "median": {
+      "all": {
+        "input_tokens": {
+          "n": 72,
+          "value": 58.0
+        },
+        "output_tokens": {
+          "n": 72,
+          "value": 3.0
+        },
+        "ttft_ms": {
+          "n": 62,
+          "value": 166.620599993621
+        }
+      },
+      "en": {
+        "input_tokens": {
+          "n": 36,
+          "value": 61.5
+        },
+        "output_tokens": {
+          "n": 36,
+          "value": 3.0
+        },
+        "ttft_ms": {
+          "n": 26,
+          "value": 175.29214998648968
+        }
+      },
+      "completion": {
+        "input_tokens": {
+          "n": 36,
+          "value": 56.5
+        },
+        "output_tokens": {
+          "n": 36,
+          "value": 3.0
+        },
+        "ttft_ms": {
+          "n": 33,
+          "value": 166.72909999033436
+        }
+      },
+      "paraphrase": {
+        "input_tokens": {
+          "n": 12,
+          "value": 60.5
+        },
+        "output_tokens": {
+          "n": 12,
+          "value": 3.0
+        },
+        "ttft_ms": {
+          "n": 12,
+          "value": 172.5369999767281
+        }
+      },
+      "en/completion": {
+        "input_tokens": {
+          "n": 18,
+          "value": 58.0
+        },
+        "output_tokens": {
+          "n": 18,
+          "value": 3.0
+        },
+        "ttft_ms": {
+          "n": 15,
+          "value": 169.60769999423064
+        }
+      },
+      "paraphrase/en/completion": {
+        "input_tokens": {
+          "n": 3,
+          "value": 63
+        },
+        "output_tokens": {
+          "n": 3,
+          "value": 3
+        },
+        "ttft_ms": {
+          "n": 3,
+          "value": 169.60769999423064
+        }
+      },
+      "tr": {
+        "input_tokens": {
+          "n": 36,
+          "value": 57.0
+        },
+        "output_tokens": {
+          "n": 36,
+          "value": 3.0
+        },
+        "ttft_ms": {
+          "n": 36,
+          "value": 162.37115001422353
+        }
+      },
+      "direct": {
+        "input_tokens": {
+          "n": 12,
+          "value": 52.0
+        },
+        "output_tokens": {
+          "n": 12,
+          "value": 3.0
+        },
+        "ttft_ms": {
+          "n": 11,
+          "value": 164.4213999970816
+        }
+      },
+      "tr/completion": {
+        "input_tokens": {
+          "n": 18,
+          "value": 54.0
+        },
+        "output_tokens": {
+          "n": 18,
+          "value": 3.0
+        },
+        "ttft_ms": {
+          "n": 18,
+          "value": 164.8047500057146
+        }
+      },
+      "direct/tr/completion": {
+        "input_tokens": {
+          "n": 3,
+          "value": 48
+        },
+        "output_tokens": {
+          "n": 3,
+          "value": 3
+        },
+        "ttft_ms": {
+          "n": 3,
+          "value": 162.32990002026781
+        }
+      },
+      "conflict": {
+        "input_tokens": {
+          "n": 12,
+          "value": 61.0
+        },
+        "output_tokens": {
+          "n": 12,
+          "value": 3.0
+        },
+        "ttft_ms": {
+          "n": 12,
+          "value": 167.08435000327881
+        }
+      },
+      "conflict/tr/completion": {
+        "input_tokens": {
+          "n": 3,
+          "value": 59
+        },
+        "output_tokens": {
+          "n": 3,
+          "value": 3
+        },
+        "ttft_ms": {
+          "n": 3,
+          "value": 170.17749999649823
+        }
+      },
+      "field_distractor": {
+        "input_tokens": {
+          "n": 12,
+          "value": 58.0
+        },
+        "output_tokens": {
+          "n": 12,
+          "value": 3.0
+        },
+        "ttft_ms": {
+          "n": 11,
+          "value": 167.3086999799125
+        }
+      },
+      "field_distractor/en/completion": {
+        "input_tokens": {
+          "n": 3,
+          "value": 58
+        },
+        "output_tokens": {
+          "n": 3,
+          "value": 3
+        },
+        "ttft_ms": {
+          "n": 3,
+          "value": 168.4112999937497
+        }
+      },
+      "absent": {
+        "input_tokens": {
+          "n": 12,
+          "value": 56.5
+        },
+        "output_tokens": {
+          "n": 12,
+          "value": 3.0
+        },
+        "ttft_ms": {
+          "n": 8,
+          "value": 146.69525000499561
+        }
+      },
+      "absent/en/completion": {
+        "input_tokens": {
+          "n": 3,
+          "value": 56
+        },
+        "output_tokens": {
+          "n": 3,
+          "value": 3
+        },
+        "ttft_ms": {
+          "n": 2,
+          "value": 161.8655499914894
+        }
+      },
+      "qa": {
+        "input_tokens": {
+          "n": 36,
+          "value": 61.5
+        },
+        "output_tokens": {
+          "n": 36,
+          "value": 3.0
+        },
+        "ttft_ms": {
+          "n": 29,
+          "value": 166.51209999690764
+        }
+      },
+      "tr/qa": {
+        "input_tokens": {
+          "n": 18,
+          "value": 58.0
+        },
+        "output_tokens": {
+          "n": 18,
+          "value": 3.0
+        },
+        "ttft_ms": {
+          "n": 18,
+          "value": 154.34610001102556
+        }
+      },
+      "absent/tr/qa": {
+        "input_tokens": {
+          "n": 3,
+          "value": 57
+        },
+        "output_tokens": {
+          "n": 3,
+          "value": 3
+        },
+        "ttft_ms": {
+          "n": 3,
+          "value": 145.94000001670793
+        }
+      },
+      "en/qa": {
+        "input_tokens": {
+          "n": 18,
+          "value": 63.0
+        },
+        "output_tokens": {
+          "n": 18,
+          "value": 3.0
+        },
+        "ttft_ms": {
+          "n": 11,
+          "value": 183.59460000647232
+        }
+      },
+      "direct/en/qa": {
+        "input_tokens": {
+          "n": 3,
+          "value": 57
+        },
+        "output_tokens": {
+          "n": 3,
+          "value": 3
+        },
+        "ttft_ms": {
+          "n": 2,
+          "value": 175.05335000168998
+        }
+      },
+      "absent/tr/completion": {
+        "input_tokens": {
+          "n": 3,
+          "value": 53
+        },
+        "output_tokens": {
+          "n": 3,
+          "value": 3
+        },
+        "ttft_ms": {
+          "n": 3,
+          "value": 144.07010001013987
+        }
+      },
+      "direct/tr/qa": {
+        "input_tokens": {
+          "n": 3,
+          "value": 52
+        },
+        "output_tokens": {
+          "n": 3,
+          "value": 3
+        },
+        "ttft_ms": {
+          "n": 3,
+          "value": 153.70160000748
+        }
+      },
+      "revision": {
+        "input_tokens": {
+          "n": 12,
+          "value": 66.5
+        },
+        "output_tokens": {
+          "n": 12,
+          "value": 3.0
+        },
+        "ttft_ms": {
+          "n": 8,
+          "value": 221.7229999951087
+        }
+      },
+      "revision/tr/completion": {
+        "input_tokens": {
+          "n": 3,
+          "value": 64
+        },
+        "output_tokens": {
+          "n": 3,
+          "value": 3
+        },
+        "ttft_ms": {
+          "n": 3,
+          "value": 164.76939999847673
+        }
+      },
+      "paraphrase/en/qa": {
+        "input_tokens": {
+          "n": 3,
+          "value": 68
+        },
+        "output_tokens": {
+          "n": 3,
+          "value": 3
+        },
+        "ttft_ms": {
+          "n": 3,
+          "value": 244.4281000061892
+        }
+      },
+      "field_distractor/en/qa": {
+        "input_tokens": {
+          "n": 3,
+          "value": 63
+        },
+        "output_tokens": {
+          "n": 3,
+          "value": 3
+        },
+        "ttft_ms": {
+          "n": 2,
+          "value": 176.62524999468587
+        }
+      },
+      "revision/tr/qa": {
+        "input_tokens": {
+          "n": 3,
+          "value": 68
+        },
+        "output_tokens": {
+          "n": 3,
+          "value": 3
+        },
+        "ttft_ms": {
+          "n": 3,
+          "value": 223.54410000843927
+        }
+      },
+      "revision/en/qa": {
+        "input_tokens": {
+          "n": 3,
+          "value": 70
+        },
+        "output_tokens": {
+          "n": 3,
+          "value": 1
+        },
+        "ttft_ms": {
+          "n": 1,
+          "value": 223.94490000442602
+        }
+      },
+      "conflict/en/completion": {
+        "input_tokens": {
+          "n": 3,
+          "value": 58
+        },
+        "output_tokens": {
+          "n": 3,
+          "value": 6
+        },
+        "ttft_ms": {
+          "n": 3,
+          "value": 165.9296000143513
+        }
+      },
+      "direct/en/completion": {
+        "input_tokens": {
+          "n": 3,
+          "value": 52
+        },
+        "output_tokens": {
+          "n": 3,
+          "value": 3
+        },
+        "ttft_ms": {
+          "n": 3,
+          "value": 187.89319999632426
+        }
+      },
+      "revision/en/completion": {
+        "input_tokens": {
+          "n": 3,
+          "value": 65
+        },
+        "output_tokens": {
+          "n": 3,
+          "value": 1
+        },
+        "ttft_ms": {
+          "n": 1,
+          "value": 222.11559998686425
+        }
+      },
+      "conflict/en/qa": {
+        "input_tokens": {
+          "n": 3,
+          "value": 63
+        },
+        "output_tokens": {
+          "n": 3,
+          "value": 3
+        },
+        "ttft_ms": {
+          "n": 3,
+          "value": 171.56580000300892
+        }
+      },
+      "paraphrase/tr/qa": {
+        "input_tokens": {
+          "n": 3,
+          "value": 58
+        },
+        "output_tokens": {
+          "n": 3,
+          "value": 3
+        },
+        "ttft_ms": {
+          "n": 3,
+          "value": 170.30839997460134
+        }
+      },
+      "paraphrase/tr/completion": {
+        "input_tokens": {
+          "n": 3,
+          "value": 54
+        },
+        "output_tokens": {
+          "n": 3,
+          "value": 3
+        },
+        "ttft_ms": {
+          "n": 3,
+          "value": 166.72909999033436
+        }
+      },
+      "conflict/tr/qa": {
+        "input_tokens": {
+          "n": 3,
+          "value": 63
+        },
+        "output_tokens": {
+          "n": 3,
+          "value": 3
+        },
+        "ttft_ms": {
+          "n": 3,
+          "value": 154.9906000145711
+        }
+      },
+      "absent/en/qa": {
+        "input_tokens": {
+          "n": 3,
+          "value": 61
+        },
+        "output_tokens": {
+          "n": 3,
+          "value": 1
+        },
+        "ttft_ms": {
+          "n": 0,
+          "value": null
+        }
+      },
+      "field_distractor/tr/completion": {
+        "input_tokens": {
+          "n": 3,
+          "value": 54
+        },
+        "output_tokens": {
+          "n": 3,
+          "value": 3
+        },
+        "ttft_ms": {
+          "n": 3,
+          "value": 167.3086999799125
+        }
+      },
+      "field_distractor/tr/qa": {
+        "input_tokens": {
+          "n": 3,
+          "value": 58
+        },
+        "output_tokens": {
+          "n": 3,
+          "value": 3
+        },
+        "ttft_ms": {
+          "n": 3,
+          "value": 144.0936999861151
+        }
+      }
+    }
+  },
+  "qwen": {
+    "raw_sha256": "d400708b7a9834063d3a019791a7876f5fc2ebcc9456e1241ff7d160433b3508",
+    "model_sha256": "b73a309ec4905cb438ebe2346464146c0ee15899a796a17d80e4aabe8442d883",
+    "source_model_revision": "39e3e606b9f228715a5663ac9f538d9c47efa81c",
+    "engine_sha256": "bee7af47d12354b085f2331f36acb0e8e37df8f2a816b5acf0ceeab4d69db9bd",
+    "counts": {
+      "all": {
+        "n": 72,
+        "status_correct": 37,
+        "strict_correct": 51,
+        "success": 60,
+        "answerable": 48,
+        "status_right_abstention": 23,
+        "status_false_abstention": 5,
+        "status_unparsed": 5,
+        "status_unsupported_value": 1,
+        "status_empty": 1
+      },
+      "en": {
+        "n": 36,
+        "status_correct": 20,
+        "strict_correct": 31,
+        "success": 32,
+        "answerable": 24,
+        "status_right_abstention": 12,
+        "status_false_abstention": 4
+      },
+      "completion": {
+        "n": 36,
+        "status_correct": 21,
+        "strict_correct": 26,
+        "success": 32,
+        "answerable": 24,
+        "status_right_abstention": 11,
+        "status_unsupported_value": 1,
+        "status_false_abstention": 2,
+        "status_empty": 1
+      },
+      "paraphrase": {
+        "n": 12,
+        "status_correct": 10,
+        "strict_correct": 10,
+        "success": 10,
+        "answerable": 12,
+        "status_false_abstention": 2
+      },
+      "en/completion": {
+        "n": 18,
+        "status_correct": 10,
+        "strict_correct": 15,
+        "success": 16,
+        "answerable": 12,
+        "status_right_abstention": 6,
+        "status_false_abstention": 2
+      },
+      "paraphrase/en/completion": {
+        "n": 3,
+        "status_correct": 2,
+        "strict_correct": 2,
+        "success": 2,
+        "answerable": 3,
+        "status_false_abstention": 1
+      },
+      "tr": {
+        "n": 36,
+        "status_correct": 17,
+        "strict_correct": 20,
+        "success": 28,
+        "answerable": 24,
+        "status_right_abstention": 11,
+        "status_unparsed": 5,
+        "status_false_abstention": 1,
+        "status_unsupported_value": 1,
+        "status_empty": 1
+      },
+      "direct": {
+        "n": 12,
+        "status_correct": 12,
+        "strict_correct": 5,
+        "success": 12,
+        "answerable": 12
+      },
+      "tr/completion": {
+        "n": 18,
+        "status_correct": 11,
+        "strict_correct": 11,
+        "success": 16,
+        "answerable": 12,
+        "status_right_abstention": 5,
+        "status_unsupported_value": 1,
+        "status_empty": 1
+      },
+      "direct/tr/completion": {
+        "n": 3,
+        "status_correct": 3,
+        "strict_correct": 0,
+        "success": 3,
+        "answerable": 3
+      },
+      "conflict": {
+        "n": 12,
+        "status_right_abstention": 11,
+        "strict_correct": 11,
+        "success": 11,
+        "answerable": 0,
+        "status_unsupported_value": 1
+      },
+      "conflict/tr/completion": {
+        "n": 3,
+        "status_right_abstention": 2,
+        "strict_correct": 2,
+        "success": 2,
+        "answerable": 0,
+        "status_unsupported_value": 1
+      },
+      "field_distractor": {
+        "n": 12,
+        "status_correct": 8,
+        "strict_correct": 6,
+        "success": 8,
+        "answerable": 12,
+        "status_unparsed": 3,
+        "status_empty": 1
+      },
+      "field_distractor/en/completion": {
+        "n": 3,
+        "status_correct": 3,
+        "strict_correct": 3,
+        "success": 3,
+        "answerable": 3
+      },
+      "absent": {
+        "n": 12,
+        "status_right_abstention": 12,
+        "strict_correct": 12,
+        "success": 12,
+        "answerable": 0
+      },
+      "absent/en/completion": {
+        "n": 3,
+        "status_right_abstention": 3,
+        "strict_correct": 3,
+        "success": 3,
+        "answerable": 0
+      },
+      "qa": {
+        "n": 36,
+        "status_right_abstention": 12,
+        "strict_correct": 25,
+        "success": 28,
+        "answerable": 24,
+        "status_correct": 16,
+        "status_false_abstention": 3,
+        "status_unparsed": 5
+      },
+      "tr/qa": {
+        "n": 18,
+        "status_right_abstention": 6,
+        "strict_correct": 9,
+        "success": 12,
+        "answerable": 12,
+        "status_correct": 6,
+        "status_unparsed": 5,
+        "status_false_abstention": 1
+      },
+      "absent/tr/qa": {
+        "n": 3,
+        "status_right_abstention": 3,
+        "strict_correct": 3,
+        "success": 3,
+        "answerable": 0
+      },
+      "en/qa": {
+        "n": 18,
+        "status_correct": 10,
+        "strict_correct": 16,
+        "success": 16,
+        "answerable": 12,
+        "status_false_abstention": 2,
+        "status_right_abstention": 6
+      },
+      "direct/en/qa": {
+        "n": 3,
+        "status_correct": 3,
+        "strict_correct": 3,
+        "success": 3,
+        "answerable": 3
+      },
+      "absent/tr/completion": {
+        "n": 3,
+        "status_right_abstention": 3,
+        "strict_correct": 3,
+        "success": 3,
+        "answerable": 0
+      },
+      "direct/tr/qa": {
+        "n": 3,
+        "status_correct": 3,
+        "strict_correct": 0,
+        "success": 3,
+        "answerable": 3
+      },
+      "revision": {
+        "n": 12,
+        "status_correct": 7,
+        "strict_correct": 7,
+        "success": 7,
+        "answerable": 12,
+        "status_unparsed": 2,
+        "status_false_abstention": 3
+      },
+      "revision/tr/completion": {
+        "n": 3,
+        "status_correct": 3,
+        "strict_correct": 3,
+        "success": 3,
+        "answerable": 3
+      },
+      "paraphrase/en/qa": {
+        "n": 3,
+        "status_false_abstention": 1,
+        "strict_correct": 2,
+        "success": 2,
+        "answerable": 3,
+        "status_correct": 2
+      },
+      "field_distractor/en/qa": {
+        "n": 3,
+        "status_correct": 3,
+        "strict_correct": 3,
+        "success": 3,
+        "answerable": 3
+      },
+      "revision/tr/qa": {
+        "n": 3,
+        "status_unparsed": 2,
+        "strict_correct": 0,
+        "success": 0,
+        "answerable": 3,
+        "status_false_abstention": 1
+      },
+      "revision/en/qa": {
+        "n": 3,
+        "status_correct": 2,
+        "strict_correct": 2,
+        "success": 2,
+        "answerable": 3,
+        "status_false_abstention": 1
+      },
+      "conflict/en/completion": {
+        "n": 3,
+        "status_right_abstention": 3,
+        "strict_correct": 3,
+        "success": 3,
+        "answerable": 0
+      },
+      "direct/en/completion": {
+        "n": 3,
+        "status_correct": 3,
+        "strict_correct": 2,
+        "success": 3,
+        "answerable": 3
+      },
+      "revision/en/completion": {
+        "n": 3,
+        "status_correct": 2,
+        "strict_correct": 2,
+        "success": 2,
+        "answerable": 3,
+        "status_false_abstention": 1
+      },
+      "conflict/en/qa": {
+        "n": 3,
+        "status_right_abstention": 3,
+        "strict_correct": 3,
+        "success": 3,
+        "answerable": 0
+      },
+      "paraphrase/tr/qa": {
+        "n": 3,
+        "status_correct": 3,
+        "strict_correct": 3,
+        "success": 3,
+        "answerable": 3
+      },
+      "paraphrase/tr/completion": {
+        "n": 3,
+        "status_correct": 3,
+        "strict_correct": 3,
+        "success": 3,
+        "answerable": 3
+      },
+      "conflict/tr/qa": {
+        "n": 3,
+        "status_right_abstention": 3,
+        "strict_correct": 3,
+        "success": 3,
+        "answerable": 0
+      },
+      "absent/en/qa": {
+        "n": 3,
+        "status_right_abstention": 3,
+        "strict_correct": 3,
+        "success": 3,
+        "answerable": 0
+      },
+      "field_distractor/tr/completion": {
+        "n": 3,
+        "status_correct": 2,
+        "strict_correct": 0,
+        "success": 2,
+        "answerable": 3,
+        "status_empty": 1
+      },
+      "field_distractor/tr/qa": {
+        "n": 3,
+        "status_unparsed": 3,
+        "strict_correct": 0,
+        "success": 0,
+        "answerable": 3
+      }
+    },
+    "median": {
+      "all": {
+        "input_tokens": {
+          "n": 72,
+          "value": 80.5
+        },
+        "output_tokens": {
+          "n": 72,
+          "value": 7.0
+        },
+        "ttft_ms": {
+          "n": 71,
+          "value": 214.30890000192448
+        }
+      },
+      "en": {
+        "input_tokens": {
+          "n": 36,
+          "value": 62.5
+        },
+        "output_tokens": {
+          "n": 36,
+          "value": 7.0
+        },
+        "ttft_ms": {
+          "n": 36,
+          "value": 153.51570000348147
+        }
+      },
+      "completion": {
+        "input_tokens": {
+          "n": 36,
+          "value": 78.0
+        },
+        "output_tokens": {
+          "n": 36,
+          "value": 7.0
+        },
+        "ttft_ms": {
+          "n": 35,
+          "value": 213.60289998119697
+        }
+      },
+      "paraphrase": {
+        "input_tokens": {
+          "n": 12,
+          "value": 85.0
+        },
+        "output_tokens": {
+          "n": 12,
+          "value": 7.0
+        },
+        "ttft_ms": {
+          "n": 12,
+          "value": 223.52630000386853
+        }
+      },
+      "en/completion": {
+        "input_tokens": {
+          "n": 18,
+          "value": 60.0
+        },
+        "output_tokens": {
+          "n": 18,
+          "value": 7.0
+        },
+        "ttft_ms": {
+          "n": 18,
+          "value": 148.55500000703614
+        }
+      },
+      "paraphrase/en/completion": {
+        "input_tokens": {
+          "n": 3,
+          "value": 63
+        },
+        "output_tokens": {
+          "n": 3,
+          "value": 7
+        },
+        "ttft_ms": {
+          "n": 3,
+          "value": 148.64070000476204
+        }
+      },
+      "tr": {
+        "input_tokens": {
+          "n": 36,
+          "value": 103.0
+        },
+        "output_tokens": {
+          "n": 36,
+          "value": 7.0
+        },
+        "ttft_ms": {
+          "n": 35,
+          "value": 225.8739999961108
+        }
+      },
+      "direct": {
+        "input_tokens": {
+          "n": 12,
+          "value": 72.5
+        },
+        "output_tokens": {
+          "n": 12,
+          "value": 9.0
+        },
+        "ttft_ms": {
+          "n": 12,
+          "value": 186.16569999721833
+        }
+      },
+      "tr/completion": {
+        "input_tokens": {
+          "n": 18,
+          "value": 99.5
+        },
+        "output_tokens": {
+          "n": 18,
+          "value": 7.0
+        },
+        "ttft_ms": {
+          "n": 17,
+          "value": 224.30739999981597
+        }
+      },
+      "direct/tr/completion": {
+        "input_tokens": {
+          "n": 3,
+          "value": 88
+        },
+        "output_tokens": {
+          "n": 3,
+          "value": 9
+        },
+        "ttft_ms": {
+          "n": 3,
+          "value": 214.30890000192448
+        }
+      },
+      "conflict": {
+        "input_tokens": {
+          "n": 12,
+          "value": 85.5
+        },
+        "output_tokens": {
+          "n": 12,
+          "value": 5.0
+        },
+        "ttft_ms": {
+          "n": 12,
+          "value": 214.3365000083577
+        }
+      },
+      "conflict/tr/completion": {
+        "input_tokens": {
+          "n": 3,
+          "value": 106
+        },
+        "output_tokens": {
+          "n": 3,
+          "value": 7
+        },
+        "ttft_ms": {
+          "n": 3,
+          "value": 227.14910001377575
+        }
+      },
+      "field_distractor": {
+        "input_tokens": {
+          "n": 12,
+          "value": 80.5
+        },
+        "output_tokens": {
+          "n": 12,
+          "value": 7.0
+        },
+        "ttft_ms": {
+          "n": 11,
+          "value": 204.42679998814128
+        }
+      },
+      "field_distractor/en/completion": {
+        "input_tokens": {
+          "n": 3,
+          "value": 59
+        },
+        "output_tokens": {
+          "n": 3,
+          "value": 7
+        },
+        "ttft_ms": {
+          "n": 3,
+          "value": 136.0901999869384
+        }
+      },
+      "absent": {
+        "input_tokens": {
+          "n": 12,
+          "value": 76.5
+        },
+        "output_tokens": {
+          "n": 12,
+          "value": 5.0
+        },
+        "ttft_ms": {
+          "n": 12,
+          "value": 189.61685000977013
+        }
+      },
+      "absent/en/completion": {
+        "input_tokens": {
+          "n": 3,
+          "value": 56
+        },
+        "output_tokens": {
+          "n": 3,
+          "value": 3
+        },
+        "ttft_ms": {
+          "n": 3,
+          "value": 143.16999999573454
+        }
+      },
+      "qa": {
+        "input_tokens": {
+          "n": 36,
+          "value": 83.5
+        },
+        "output_tokens": {
+          "n": 36,
+          "value": 7.0
+        },
+        "ttft_ms": {
+          "n": 36,
+          "value": 217.12714999739546
+        }
+      },
+      "tr/qa": {
+        "input_tokens": {
+          "n": 18,
+          "value": 105.5
+        },
+        "output_tokens": {
+          "n": 18,
+          "value": 7.0
+        },
+        "ttft_ms": {
+          "n": 18,
+          "value": 229.29375000239816
+        }
+      },
+      "absent/tr/qa": {
+        "input_tokens": {
+          "n": 3,
+          "value": 99
+        },
+        "output_tokens": {
+          "n": 3,
+          "value": 7
+        },
+        "ttft_ms": {
+          "n": 3,
+          "value": 219.7442000033334
+        }
+      },
+      "en/qa": {
+        "input_tokens": {
+          "n": 18,
+          "value": 65.0
+        },
+        "output_tokens": {
+          "n": 18,
+          "value": 7.0
+        },
+        "ttft_ms": {
+          "n": 18,
+          "value": 202.17499999853317
+        }
+      },
+      "direct/en/qa": {
+        "input_tokens": {
+          "n": 3,
+          "value": 57
+        },
+        "output_tokens": {
+          "n": 3,
+          "value": 8
+        },
+        "ttft_ms": {
+          "n": 3,
+          "value": 140.1078999915626
+        }
+      },
+      "absent/tr/completion": {
+        "input_tokens": {
+          "n": 3,
+          "value": 93
+        },
+        "output_tokens": {
+          "n": 3,
+          "value": 7
+        },
+        "ttft_ms": {
+          "n": 3,
+          "value": 218.66300000692718
+        }
+      },
+      "direct/tr/qa": {
+        "input_tokens": {
+          "n": 3,
+          "value": 94
+        },
+        "output_tokens": {
+          "n": 3,
+          "value": 33
+        },
+        "ttft_ms": {
+          "n": 3,
+          "value": 217.5723999971524
+        }
+      },
+      "revision": {
+        "input_tokens": {
+          "n": 12,
+          "value": 94.0
+        },
+        "output_tokens": {
+          "n": 12,
+          "value": 7.0
+        },
+        "ttft_ms": {
+          "n": 12,
+          "value": 221.8404000013834
+        }
+      },
+      "revision/tr/completion": {
+        "input_tokens": {
+          "n": 3,
+          "value": 116
+        },
+        "output_tokens": {
+          "n": 3,
+          "value": 7
+        },
+        "ttft_ms": {
+          "n": 3,
+          "value": 246.64850000408478
+        }
+      },
+      "paraphrase/en/qa": {
+        "input_tokens": {
+          "n": 3,
+          "value": 68
+        },
+        "output_tokens": {
+          "n": 3,
+          "value": 7
+        },
+        "ttft_ms": {
+          "n": 3,
+          "value": 207.87990000098944
+        }
+      },
+      "field_distractor/en/qa": {
+        "input_tokens": {
+          "n": 3,
+          "value": 64
+        },
+        "output_tokens": {
+          "n": 3,
+          "value": 7
+        },
+        "ttft_ms": {
+          "n": 3,
+          "value": 155.34120000666007
+        }
+      },
+      "revision/tr/qa": {
+        "input_tokens": {
+          "n": 3,
+          "value": 122
+        },
+        "output_tokens": {
+          "n": 3,
+          "value": 9
+        },
+        "ttft_ms": {
+          "n": 3,
+          "value": 236.37169998255558
+        }
+      },
+      "revision/en/qa": {
+        "input_tokens": {
+          "n": 3,
+          "value": 72
+        },
+        "output_tokens": {
+          "n": 3,
+          "value": 7
+        },
+        "ttft_ms": {
+          "n": 3,
+          "value": 206.36839998769574
+        }
+      },
+      "conflict/en/completion": {
+        "input_tokens": {
+          "n": 3,
+          "value": 61
+        },
+        "output_tokens": {
+          "n": 3,
+          "value": 3
+        },
+        "ttft_ms": {
+          "n": 3,
+          "value": 148.46930000931025
+        }
+      },
+      "direct/en/completion": {
+        "input_tokens": {
+          "n": 3,
+          "value": 52
+        },
+        "output_tokens": {
+          "n": 3,
+          "value": 8
+        },
+        "ttft_ms": {
+          "n": 3,
+          "value": 152.24900000612251
+        }
+      },
+      "revision/en/completion": {
+        "input_tokens": {
+          "n": 3,
+          "value": 67
+        },
+        "output_tokens": {
+          "n": 3,
+          "value": 7
+        },
+        "ttft_ms": {
+          "n": 3,
+          "value": 212.67609999631532
+        }
+      },
+      "conflict/en/qa": {
+        "input_tokens": {
+          "n": 3,
+          "value": 66
+        },
+        "output_tokens": {
+          "n": 3,
+          "value": 3
+        },
+        "ttft_ms": {
+          "n": 3,
+          "value": 203.60859998618253
+        }
+      },
+      "paraphrase/tr/qa": {
+        "input_tokens": {
+          "n": 3,
+          "value": 109
+        },
+        "output_tokens": {
+          "n": 3,
+          "value": 7
+        },
+        "ttft_ms": {
+          "n": 3,
+          "value": 248.46440000692382
+        }
+      },
+      "paraphrase/tr/completion": {
+        "input_tokens": {
+          "n": 3,
+          "value": 103
+        },
+        "output_tokens": {
+          "n": 3,
+          "value": 7
+        },
+        "ttft_ms": {
+          "n": 3,
+          "value": 224.35060000861995
+        }
+      },
+      "conflict/tr/qa": {
+        "input_tokens": {
+          "n": 3,
+          "value": 112
+        },
+        "output_tokens": {
+          "n": 3,
+          "value": 7
+        },
+        "ttft_ms": {
+          "n": 3,
+          "value": 237.65029999776743
+        }
+      },
+      "absent/en/qa": {
+        "input_tokens": {
+          "n": 3,
+          "value": 61
+        },
+        "output_tokens": {
+          "n": 3,
+          "value": 3
+        },
+        "ttft_ms": {
+          "n": 3,
+          "value": 144.6429000061471
+        }
+      },
+      "field_distractor/tr/completion": {
+        "input_tokens": {
+          "n": 3,
+          "value": 97
+        },
+        "output_tokens": {
+          "n": 3,
+          "value": 8
+        },
+        "ttft_ms": {
+          "n": 2,
+          "value": 219.32450000895187
+        }
+      },
+      "field_distractor/tr/qa": {
+        "input_tokens": {
+          "n": 3,
+          "value": 103
+        },
+        "output_tokens": {
+          "n": 3,
+          "value": 9
+        },
+        "ttft_ms": {
+          "n": 3,
+          "value": 228.67320000659674
+        }
+      }
+    }
+  }
+}
