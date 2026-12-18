@@ -1,0 +1,24 @@
+{
+  "arms": [
+    "full",
+    "first_match",
+    "unique_gate"
+  ],
+  "balanced": "16 independent families; 4 each class; TR/EN paired; document order alternated",
+  "boundary": "Gate only uses count of exact section IDs; never reads Gold to route. Missing is typed no-evidence. Duplicate always requests review, not falsely labelled CONFLICT. Not a security, permissions or production benchmark.",
+  "fixture_sha": "e6e7eee57353a4d5757295d333405de8bba55ba3ee451669260c743e1d7fdde4",
+  "gpu": "RX 6700 XT Vulkan, 1 slot 3072 context, Qwen3 8B Base Q4_K_M",
+  "params": {
+    "cache_prompt": false,
+    "n_predict": 24,
+    "seed": 42,
+    "stop": [
+      "\n"
+    ],
+    "stream": true,
+    "temperature": 0
+  },
+  "report": "normalized whole answer with final punctuation ignored; REVIEW is not counted as correct resolution or valid abstention",
+  "runner_sha": "893d21c87ee1075165ef799174023ca6cbeab9d25ba8cb4b382131750612829a",
+  "runtime": "5303dd9"
+}

@@ -1,0 +1,96 @@
+{
+  "metrics": {
+    "first_match": {
+      "agree": {
+        "correct": 8,
+        "model_calls": 8,
+        "n": 8,
+        "review_only": 0,
+        "unsupported_codes": 0
+      },
+      "conflict": {
+        "correct": 0,
+        "model_calls": 8,
+        "n": 8,
+        "review_only": 0,
+        "unsupported_codes": 8
+      },
+      "missing": {
+        "correct": 8,
+        "model_calls": 0,
+        "n": 8,
+        "review_only": 0,
+        "unsupported_codes": 0
+      },
+      "unique": {
+        "correct": 8,
+        "model_calls": 8,
+        "n": 8,
+        "review_only": 0,
+        "unsupported_codes": 0
+      }
+    },
+    "full": {
+      "agree": {
+        "correct": 4,
+        "model_calls": 8,
+        "n": 8,
+        "review_only": 0,
+        "unsupported_codes": 0
+      },
+      "conflict": {
+        "correct": 6,
+        "model_calls": 8,
+        "n": 8,
+        "review_only": 0,
+        "unsupported_codes": 2
+      },
+      "missing": {
+        "correct": 1,
+        "model_calls": 8,
+        "n": 8,
+        "review_only": 0,
+        "unsupported_codes": 4
+      },
+      "unique": {
+        "correct": 7,
+        "model_calls": 8,
+        "n": 8,
+        "review_only": 0,
+        "unsupported_codes": 0
+      }
+    },
+    "unique_gate": {
+      "agree": {
+        "correct": 0,
+        "model_calls": 0,
+        "n": 8,
+        "review_only": 8,
+        "unsupported_codes": 0
+      },
+      "conflict": {
+        "correct": 0,
+        "model_calls": 0,
+        "n": 8,
+        "review_only": 8,
+        "unsupported_codes": 0
+      },
+      "missing": {
+        "correct": 8,
+        "model_calls": 0,
+        "n": 8,
+        "review_only": 0,
+        "unsupported_codes": 0
+      },
+      "unique": {
+        "correct": 8,
+        "model_calls": 8,
+        "n": 8,
+        "review_only": 0,
+        "unsupported_codes": 0
+      }
+    }
+  },
+  "protocol_sha": "b89705564ad59c2a0a884f3be692fcbe8f88b2993ba1541216b9bb8a5cec52a6",
+  "raw_sha": "f7819553bcba263799dd5471b51d525ab9477fca3d9ef11a777fb64bf4b9940d"
+}

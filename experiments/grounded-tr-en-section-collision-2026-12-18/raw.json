@@ -1,0 +1,962 @@
+[
+  {
+    "arm": "first_match",
+    "cache_tokens": 0,
+    "decode_tps": 58.80870368814585,
+    "id": "c05-en",
+    "input_tokens": 61,
+    "latency_ms": 269.04470002045855,
+    "output_tokens": 8,
+    "response": "NX-91859",
+    "source": "model",
+    "ttft_ms": 149.87009999458678
+  },
+  {
+    "arm": "full",
+    "cache_tokens": 0,
+    "decode_tps": 59.005504370622,
+    "id": "c10-en",
+    "input_tokens": 61,
+    "latency_ms": 263.99900001706555,
+    "output_tokens": 8,
+    "response": "NX-68828",
+    "source": "model",
+    "ttft_ms": 145.1842999958899
+  },
+  {
+    "arm": "first_match",
+    "id": "c06-en",
+    "response": "NO INFORMATION",
+    "source": "gate_missing"
+  },
+  {
+    "arm": "full",
+    "cache_tokens": 0,
+    "decode_tps": 57.8293744307421,
+    "id": "c06-tr",
+    "input_tokens": 81,
+    "latency_ms": 279.6238999872003,
+    "output_tokens": 5,
+    "response": "ÇELİŞKİ",
+    "source": "model",
+    "ttft_ms": 210.24299997952767
+  },
+  {
+    "arm": "unique_gate",
+    "id": "c10-en",
+    "response": "NO INFORMATION",
+    "source": "gate_missing"
+  },
+  {
+    "arm": "first_match",
+    "id": "c10-en",
+    "response": "NO INFORMATION",
+    "source": "gate_missing"
+  },
+  {
+    "arm": "first_match",
+    "cache_tokens": 0,
+    "decode_tps": 46.31773969430292,
+    "id": "c04-en",
+    "input_tokens": 61,
+    "latency_ms": 297.40499999024905,
+    "output_tokens": 8,
+    "response": "NX-26611",
+    "source": "model",
+    "ttft_ms": 146.18819998577237
+  },
+  {
+    "arm": "first_match",
+    "id": "c02-en",
+    "response": "NO INFORMATION",
+    "source": "gate_missing"
+  },
+  {
+    "arm": "first_match",
+    "cache_tokens": 0,
+    "decode_tps": 58.78203620973431,
+    "id": "c12-tr",
+    "input_tokens": 81,
+    "latency_ms": 328.8658000237774,
+    "output_tokens": 8,
+    "response": "NX-42079",
+    "source": "model",
+    "ttft_ms": 209.64870002353564
+  },
+  {
+    "arm": "full",
+    "cache_tokens": 0,
+    "decode_tps": 57.90555603810186,
+    "id": "c05-tr",
+    "input_tokens": 121,
+    "latency_ms": 298.9487999875564,
+    "output_tokens": 5,
+    "response": "ÇELİŞKİ",
+    "source": "model",
+    "ttft_ms": 229.5764999871608
+  },
+  {
+    "arm": "full",
+    "cache_tokens": 0,
+    "decode_tps": 57.45805561939784,
+    "id": "c11-tr",
+    "input_tokens": 121,
+    "latency_ms": 321.85050001135096,
+    "output_tokens": 5,
+    "response": "ÇELİŞKİ",
+    "source": "model",
+    "ttft_ms": 251.75779999699444
+  },
+  {
+    "arm": "full",
+    "cache_tokens": 0,
+    "decode_tps": 54.10011225773294,
+    "id": "c14-tr",
+    "input_tokens": 81,
+    "latency_ms": 284.77299999212846,
+    "output_tokens": 5,
+    "response": "ÇELİŞKİ",
+    "source": "model",
+    "ttft_ms": 210.5124999943655
+  },
+  {
+    "arm": "first_match",
+    "cache_tokens": 0,
+    "decode_tps": 58.78302346282395,
+    "id": "c08-tr",
+    "input_tokens": 81,
+    "latency_ms": 355.0047999888193,
+    "output_tokens": 8,
+    "response": "NX-59412",
+    "source": "model",
+    "ttft_ms": 235.76139999204315
+  },
+  {
+    "arm": "unique_gate",
+    "id": "c15-tr",
+    "response": "REVIEW",
+    "source": "gate_review"
+  },
+  {
+    "arm": "unique_gate",
+    "cache_tokens": 0,
+    "decode_tps": 58.893310561253244,
+    "id": "c00-en",
+    "input_tokens": 61,
+    "latency_ms": 263.0185000016354,
+    "output_tokens": 8,
+    "response": "NX-96673",
+    "source": "model",
+    "ttft_ms": 143.99720000801608
+  },
+  {
+    "arm": "full",
+    "cache_tokens": 0,
+    "decode_tps": 58.62409254790077,
+    "id": "c10-tr",
+    "input_tokens": 81,
+    "latency_ms": 312.30379999033175,
+    "output_tokens": 7,
+    "response": "BİLGİ YOK",
+    "source": "model",
+    "ttft_ms": 209.73060000687838
+  },
+  {
+    "arm": "unique_gate",
+    "cache_tokens": 0,
+    "decode_tps": 58.02579661129348,
+    "id": "c12-tr",
+    "input_tokens": 81,
+    "latency_ms": 329.67490001465194,
+    "output_tokens": 8,
+    "response": "NX-42079",
+    "source": "model",
+    "ttft_ms": 208.86460001929663
+  },
+  {
+    "arm": "unique_gate",
+    "id": "c02-en",
+    "response": "NO INFORMATION",
+    "source": "gate_missing"
+  },
+  {
+    "arm": "unique_gate",
+    "id": "c11-en",
+    "response": "REVIEW",
+    "source": "gate_review"
+  },
+  {
+    "arm": "full",
+    "cache_tokens": 0,
+    "decode_tps": 57.40280986754301,
+    "id": "c07-tr",
+    "input_tokens": 121,
+    "latency_ms": 298.22510000667535,
+    "output_tokens": 5,
+    "response": "ÇELİŞKİ",
+    "source": "model",
+    "ttft_ms": 228.28550002304837
+  },
+  {
+    "arm": "unique_gate",
+    "cache_tokens": 0,
+    "decode_tps": 58.72581754727429,
+    "id": "c04-tr",
+    "input_tokens": 81,
+    "latency_ms": 330.43699999689125,
+    "output_tokens": 8,
+    "response": "NX-26611",
+    "source": "model",
+    "ttft_ms": 210.9823999926448
+  },
+  {
+    "arm": "full",
+    "cache_tokens": 0,
+    "decode_tps": 58.63088507508942,
+    "id": "c01-en",
+    "input_tokens": 97,
+    "latency_ms": 337.4867000093218,
+    "output_tokens": 8,
+    "response": "NX-96463",
+    "source": "model",
+    "ttft_ms": 217.97689999220893
+  },
+  {
+    "arm": "full",
+    "cache_tokens": 0,
+    "decode_tps": 57.57549586895817,
+    "id": "c02-tr",
+    "input_tokens": 81,
+    "latency_ms": 278.4094999951776,
+    "output_tokens": 5,
+    "response": "ÇELİŞKİ",
+    "source": "model",
+    "ttft_ms": 208.74229999026284
+  },
+  {
+    "arm": "first_match",
+    "cache_tokens": 0,
+    "decode_tps": 58.69479544863786,
+    "id": "c09-tr",
+    "input_tokens": 81,
+    "latency_ms": 328.5257000243291,
+    "output_tokens": 8,
+    "response": "NX-72163",
+    "source": "model",
+    "ttft_ms": 209.04880002490245
+  },
+  {
+    "arm": "full",
+    "cache_tokens": 0,
+    "decode_tps": 54.761513608236136,
+    "id": "c11-en",
+    "input_tokens": 97,
+    "latency_ms": 254.28069999907166,
+    "output_tokens": 3,
+    "response": "CONFLICT",
+    "source": "model",
+    "ttft_ms": 217.60460000950843
+  },
+  {
+    "arm": "full",
+    "cache_tokens": 0,
+    "decode_tps": 57.43825387708213,
+    "id": "c08-tr",
+    "input_tokens": 101,
+    "latency_ms": 343.7312000023667,
+    "output_tokens": 8,
+    "response": "NX-59412",
+    "source": "model",
+    "ttft_ms": 221.56080001150258
+  },
+  {
+    "arm": "first_match",
+    "id": "c02-tr",
+    "response": "BİLGİ YOK",
+    "source": "gate_missing"
+  },
+  {
+    "arm": "full",
+    "cache_tokens": 0,
+    "decode_tps": 57.892146930268915,
+    "id": "c01-tr",
+    "input_tokens": 121,
+    "latency_ms": 315.65569998929277,
+    "output_tokens": 5,
+    "response": "ÇELİŞKİ",
+    "source": "model",
+    "ttft_ms": 246.30050000268966
+  },
+  {
+    "arm": "unique_gate",
+    "id": "c06-tr",
+    "response": "BİLGİ YOK",
+    "source": "gate_missing"
+  },
+  {
+    "arm": "unique_gate",
+    "id": "c07-en",
+    "response": "REVIEW",
+    "source": "gate_review"
+  },
+  {
+    "arm": "unique_gate",
+    "id": "c03-tr",
+    "response": "REVIEW",
+    "source": "gate_review"
+  },
+  {
+    "arm": "first_match",
+    "cache_tokens": 0,
+    "decode_tps": 58.14871117535159,
+    "id": "c11-en",
+    "input_tokens": 61,
+    "latency_ms": 267.5137000042014,
+    "output_tokens": 8,
+    "response": "NX-12734",
+    "source": "model",
+    "ttft_ms": 146.95710001979023
+  },
+  {
+    "arm": "first_match",
+    "cache_tokens": 0,
+    "decode_tps": 58.129878757681446,
+    "id": "c07-tr",
+    "input_tokens": 81,
+    "latency_ms": 330.57339998777024,
+    "output_tokens": 8,
+    "response": "NX-33376",
+    "source": "model",
+    "ttft_ms": 209.92399999522604
+  },
+  {
+    "arm": "unique_gate",
+    "cache_tokens": 0,
+    "decode_tps": 58.497614133023575,
+    "id": "c12-en",
+    "input_tokens": 61,
+    "latency_ms": 265.13559999875724,
+    "output_tokens": 8,
+    "response": "NX-42079",
+    "source": "model",
+    "ttft_ms": 145.320499985246
+  },
+  {
+    "arm": "first_match",
+    "cache_tokens": 0,
+    "decode_tps": 58.68347808591261,
+    "id": "c04-tr",
+    "input_tokens": 81,
+    "latency_ms": 352.11059998255223,
+    "output_tokens": 8,
+    "response": "NX-26611",
+    "source": "model",
+    "ttft_ms": 232.51879998133518
+  },
+  {
+    "arm": "first_match",
+    "cache_tokens": 0,
+    "decode_tps": 58.887860688146716,
+    "id": "c01-en",
+    "input_tokens": 61,
+    "latency_ms": 265.41620001080446,
+    "output_tokens": 8,
+    "response": "NX-78542",
+    "source": "model",
+    "ttft_ms": 146.35060000000522
+  },
+  {
+    "arm": "full",
+    "cache_tokens": 0,
+    "decode_tps": 55.76778295178875,
+    "id": "c05-en",
+    "input_tokens": 97,
+    "latency_ms": 253.24250000994653,
+    "output_tokens": 3,
+    "response": "CONFLICT",
+    "source": "model",
+    "ttft_ms": 217.147199989995
+  },
+  {
+    "arm": "unique_gate",
+    "id": "c02-tr",
+    "response": "BİLGİ YOK",
+    "source": "gate_missing"
+  },
+  {
+    "arm": "first_match",
+    "cache_tokens": 0,
+    "decode_tps": 57.685334739756726,
+    "id": "c03-tr",
+    "input_tokens": 81,
+    "latency_ms": 330.8772000018507,
+    "output_tokens": 8,
+    "response": "NX-32491",
+    "source": "model",
+    "ttft_ms": 209.39169998746365
+  },
+  {
+    "arm": "full",
+    "cache_tokens": 0,
+    "decode_tps": 58.11672744707746,
+    "id": "c13-tr",
+    "input_tokens": 121,
+    "latency_ms": 318.8788999977987,
+    "output_tokens": 5,
+    "response": "ÇELİŞKİ",
+    "source": "model",
+    "ttft_ms": 249.86389998230152
+  },
+  {
+    "arm": "unique_gate",
+    "id": "c13-en",
+    "response": "REVIEW",
+    "source": "gate_review"
+  },
+  {
+    "arm": "full",
+    "cache_tokens": 0,
+    "decode_tps": 56.005824605759,
+    "id": "c02-en",
+    "input_tokens": 61,
+    "latency_ms": 272.568099986529,
+    "output_tokens": 8,
+    "response": "NX-93787",
+    "source": "model",
+    "ttft_ms": 147.32369998819195
+  },
+  {
+    "arm": "first_match",
+    "cache_tokens": 0,
+    "decode_tps": 58.94587926199759,
+    "id": "c09-en",
+    "input_tokens": 61,
+    "latency_ms": 263.497300009476,
+    "output_tokens": 8,
+    "response": "NX-72163",
+    "source": "model",
+    "ttft_ms": 144.53590000630356
+  },
+  {
+    "arm": "unique_gate",
+    "id": "c05-tr",
+    "response": "REVIEW",
+    "source": "gate_review"
+  },
+  {
+    "arm": "first_match",
+    "id": "c10-tr",
+    "response": "BİLGİ YOK",
+    "source": "gate_missing"
+  },
+  {
+    "arm": "first_match",
+    "cache_tokens": 0,
+    "decode_tps": 58.82204650302934,
+    "id": "c13-en",
+    "input_tokens": 61,
+    "latency_ms": 273.65889999782667,
+    "output_tokens": 8,
+    "response": "NX-11922",
+    "source": "model",
+    "ttft_ms": 154.51719998964109
+  },
+  {
+    "arm": "full",
+    "cache_tokens": 0,
+    "decode_tps": 58.66085644850415,
+    "id": "c14-en",
+    "input_tokens": 61,
+    "latency_ms": 284.6509000228252,
+    "output_tokens": 8,
+    "response": "NX-99288",
+    "source": "model",
+    "ttft_ms": 165.19200001494028
+  },
+  {
+    "arm": "first_match",
+    "cache_tokens": 0,
+    "decode_tps": 58.53674853449069,
+    "id": "c03-en",
+    "input_tokens": 61,
+    "latency_ms": 264.1093999845907,
+    "output_tokens": 8,
+    "response": "NX-32491",
+    "source": "model",
+    "ttft_ms": 144.1381999757141
+  },
+  {
+    "arm": "first_match",
+    "cache_tokens": 0,
+    "decode_tps": 57.855064797672576,
+    "id": "c01-tr",
+    "input_tokens": 81,
+    "latency_ms": 334.57750000525266,
+    "output_tokens": 8,
+    "response": "NX-78542",
+    "source": "model",
+    "ttft_ms": 213.4739000175614
+  },
+  {
+    "arm": "full",
+    "cache_tokens": 0,
+    "decode_tps": 58.0421551881395,
+    "id": "c03-tr",
+    "input_tokens": 121,
+    "latency_ms": 368.6965999950189,
+    "output_tokens": 8,
+    "response": "NX-32491",
+    "source": "model",
+    "ttft_ms": 247.83469998510554
+  },
+  {
+    "arm": "unique_gate",
+    "id": "c13-tr",
+    "response": "REVIEW",
+    "source": "gate_review"
+  },
+  {
+    "arm": "full",
+    "cache_tokens": 0,
+    "decode_tps": 57.53491650245243,
+    "id": "c04-tr",
+    "input_tokens": 101,
+    "latency_ms": 292.1818000031635,
+    "output_tokens": 5,
+    "response": "ÇELİŞKİ",
+    "source": "model",
+    "ttft_ms": 221.94629997829907
+  },
+  {
+    "arm": "full",
+    "cache_tokens": 0,
+    "decode_tps": 58.15933997457606,
+    "id": "c13-en",
+    "input_tokens": 97,
+    "latency_ms": 337.91780000319704,
+    "output_tokens": 8,
+    "response": "NX-15599",
+    "source": "model",
+    "ttft_ms": 217.33029998722486
+  },
+  {
+    "arm": "unique_gate",
+    "id": "c05-en",
+    "response": "REVIEW",
+    "source": "gate_review"
+  },
+  {
+    "arm": "unique_gate",
+    "id": "c09-en",
+    "response": "REVIEW",
+    "source": "gate_review"
+  },
+  {
+    "arm": "first_match",
+    "id": "c14-tr",
+    "response": "BİLGİ YOK",
+    "source": "gate_missing"
+  },
+  {
+    "arm": "full",
+    "cache_tokens": 0,
+    "decode_tps": 58.476112508040465,
+    "id": "c15-en",
+    "input_tokens": 97,
+    "latency_ms": 338.8632999849506,
+    "output_tokens": 8,
+    "response": "NX-83625",
+    "source": "model",
+    "ttft_ms": 218.84349998435937
+  },
+  {
+    "arm": "full",
+    "cache_tokens": 0,
+    "decode_tps": 55.24709262175078,
+    "id": "c09-en",
+    "input_tokens": 97,
+    "latency_ms": 256.4686999830883,
+    "output_tokens": 3,
+    "response": "CONFLICT",
+    "source": "model",
+    "ttft_ms": 220.06189997773618
+  },
+  {
+    "arm": "unique_gate",
+    "id": "c07-tr",
+    "response": "REVIEW",
+    "source": "gate_review"
+  },
+  {
+    "arm": "unique_gate",
+    "id": "c09-tr",
+    "response": "REVIEW",
+    "source": "gate_review"
+  },
+  {
+    "arm": "full",
+    "cache_tokens": 0,
+    "decode_tps": 58.6191014529163,
+    "id": "c15-tr",
+    "input_tokens": 121,
+    "latency_ms": 365.5397999973502,
+    "output_tokens": 8,
+    "response": "NX-83625",
+    "source": "model",
+    "ttft_ms": 245.76479999814183
+  },
+  {
+    "arm": "unique_gate",
+    "id": "c01-tr",
+    "response": "REVIEW",
+    "source": "gate_review"
+  },
+  {
+    "arm": "full",
+    "cache_tokens": 0,
+    "decode_tps": 55.995744323431424,
+    "id": "c07-en",
+    "input_tokens": 97,
+    "latency_ms": 261.8437000201084,
+    "output_tokens": 3,
+    "response": "CONFLICT",
+    "source": "model",
+    "ttft_ms": 225.79990001395345
+  },
+  {
+    "arm": "full",
+    "cache_tokens": 0,
+    "decode_tps": 58.078754791497275,
+    "id": "c08-en",
+    "input_tokens": 79,
+    "latency_ms": 327.3073000018485,
+    "output_tokens": 8,
+    "response": "NX-59412",
+    "source": "model",
+    "ttft_ms": 207.82010001130402
+  },
+  {
+    "arm": "unique_gate",
+    "cache_tokens": 0,
+    "decode_tps": 58.36884104496902,
+    "id": "c08-en",
+    "input_tokens": 61,
+    "latency_ms": 264.6777000045404,
+    "output_tokens": 8,
+    "response": "NX-59412",
+    "source": "model",
+    "ttft_ms": 144.45819999673404
+  },
+  {
+    "arm": "unique_gate",
+    "id": "c10-tr",
+    "response": "BİLGİ YOK",
+    "source": "gate_missing"
+  },
+  {
+    "arm": "full",
+    "cache_tokens": 0,
+    "decode_tps": 58.85518261922378,
+    "id": "c04-en",
+    "input_tokens": 79,
+    "latency_ms": 338.7980999832507,
+    "output_tokens": 8,
+    "response": "NX-26611",
+    "source": "model",
+    "ttft_ms": 219.63479998521507
+  },
+  {
+    "arm": "unique_gate",
+    "id": "c11-tr",
+    "response": "REVIEW",
+    "source": "gate_review"
+  },
+  {
+    "arm": "first_match",
+    "cache_tokens": 0,
+    "decode_tps": 58.286703970157205,
+    "id": "c15-en",
+    "input_tokens": 61,
+    "latency_ms": 266.4713000121992,
+    "output_tokens": 8,
+    "response": "NX-83625",
+    "source": "model",
+    "ttft_ms": 146.0537000093609
+  },
+  {
+    "arm": "full",
+    "cache_tokens": 0,
+    "decode_tps": 58.678558854594534,
+    "id": "c00-en",
+    "input_tokens": 79,
+    "latency_ms": 325.6810999882873,
+    "output_tokens": 8,
+    "response": "NX-96673",
+    "source": "model",
+    "ttft_ms": 206.16400000290014
+  },
+  {
+    "arm": "full",
+    "cache_tokens": 0,
+    "decode_tps": 58.360081704114386,
+    "id": "c06-en",
+    "input_tokens": 61,
+    "latency_ms": 265.92830001027323,
+    "output_tokens": 8,
+    "response": "NX-55650",
+    "source": "model",
+    "ttft_ms": 145.79049998428673
+  },
+  {
+    "arm": "first_match",
+    "cache_tokens": 0,
+    "decode_tps": 58.59603890776983,
+    "id": "c05-tr",
+    "input_tokens": 81,
+    "latency_ms": 327.9958000057377,
+    "output_tokens": 8,
+    "response": "NX-91859",
+    "source": "model",
+    "ttft_ms": 208.33749999292195
+  },
+  {
+    "arm": "unique_gate",
+    "cache_tokens": 0,
+    "decode_tps": 58.27069233906883,
+    "id": "c00-tr",
+    "input_tokens": 81,
+    "latency_ms": 328.9535000221804,
+    "output_tokens": 8,
+    "response": "NX-96673",
+    "source": "model",
+    "ttft_ms": 208.45040000858717
+  },
+  {
+    "arm": "full",
+    "cache_tokens": 0,
+    "decode_tps": 58.10768183553866,
+    "id": "c03-en",
+    "input_tokens": 97,
+    "latency_ms": 340.29769999324344,
+    "output_tokens": 8,
+    "response": "NX-32491",
+    "source": "model",
+    "ttft_ms": 219.5672999951057
+  },
+  {
+    "arm": "full",
+    "cache_tokens": 0,
+    "decode_tps": 57.3436770404109,
+    "id": "c12-en",
+    "input_tokens": 79,
+    "latency_ms": 341.51580001343973,
+    "output_tokens": 8,
+    "response": "NX-42079",
+    "source": "model",
+    "ttft_ms": 219.31660000700504
+  },
+  {
+    "arm": "full",
+    "cache_tokens": 0,
+    "decode_tps": 57.25163524983182,
+    "id": "c09-tr",
+    "input_tokens": 121,
+    "latency_ms": 301.33229997591116,
+    "output_tokens": 5,
+    "response": "ÇELİŞKİ",
+    "source": "model",
+    "ttft_ms": 231.19859999860637
+  },
+  {
+    "arm": "first_match",
+    "cache_tokens": 0,
+    "decode_tps": 58.77858108505261,
+    "id": "c07-en",
+    "input_tokens": 61,
+    "latency_ms": 263.5642000241205,
+    "output_tokens": 8,
+    "response": "NX-33376",
+    "source": "model",
+    "ttft_ms": 144.30559999891557
+  },
+  {
+    "arm": "first_match",
+    "cache_tokens": 0,
+    "decode_tps": 57.89478037201532,
+    "id": "c12-en",
+    "input_tokens": 61,
+    "latency_ms": 279.4067999930121,
+    "output_tokens": 8,
+    "response": "NX-42079",
+    "source": "model",
+    "ttft_ms": 158.20700000040233
+  },
+  {
+    "arm": "full",
+    "cache_tokens": 0,
+    "decode_tps": 58.90966623466245,
+    "id": "c12-tr",
+    "input_tokens": 101,
+    "latency_ms": 344.77460000198334,
+    "output_tokens": 8,
+    "response": "NX-42079",
+    "source": "model",
+    "ttft_ms": 225.7425999850966
+  },
+  {
+    "arm": "first_match",
+    "cache_tokens": 0,
+    "decode_tps": 58.16465583142221,
+    "id": "c13-tr",
+    "input_tokens": 81,
+    "latency_ms": 331.0631000204012,
+    "output_tokens": 8,
+    "response": "NX-11922",
+    "source": "model",
+    "ttft_ms": 210.24580000084825
+  },
+  {
+    "arm": "first_match",
+    "id": "c06-tr",
+    "response": "BİLGİ YOK",
+    "source": "gate_missing"
+  },
+  {
+    "arm": "first_match",
+    "cache_tokens": 0,
+    "decode_tps": 58.22706893253146,
+    "id": "c15-tr",
+    "input_tokens": 81,
+    "latency_ms": 342.9410000098869,
+    "output_tokens": 8,
+    "response": "NX-83625",
+    "source": "model",
+    "ttft_ms": 222.48900000704452
+  },
+  {
+    "arm": "unique_gate",
+    "id": "c15-en",
+    "response": "REVIEW",
+    "source": "gate_review"
+  },
+  {
+    "arm": "first_match",
+    "id": "c14-en",
+    "response": "NO INFORMATION",
+    "source": "gate_missing"
+  },
+  {
+    "arm": "full",
+    "cache_tokens": 0,
+    "decode_tps": 57.685334739756726,
+    "id": "c00-tr",
+    "input_tokens": 101,
+    "latency_ms": 344.3672000139486,
+    "output_tokens": 8,
+    "response": "NX-96673",
+    "source": "model",
+    "ttft_ms": 222.74450000259094
+  },
+  {
+    "arm": "first_match",
+    "cache_tokens": 0,
+    "decode_tps": 58.935953457435616,
+    "id": "c00-en",
+    "input_tokens": 61,
+    "latency_ms": 267.3089999880176,
+    "output_tokens": 8,
+    "response": "NX-96673",
+    "source": "model",
+    "ttft_ms": 148.3672999893315
+  },
+  {
+    "arm": "unique_gate",
+    "id": "c14-en",
+    "response": "NO INFORMATION",
+    "source": "gate_missing"
+  },
+  {
+    "arm": "first_match",
+    "cache_tokens": 0,
+    "decode_tps": 59.026899401298586,
+    "id": "c08-en",
+    "input_tokens": 61,
+    "latency_ms": 276.6512999951374,
+    "output_tokens": 8,
+    "response": "NX-59412",
+    "source": "model",
+    "ttft_ms": 157.85210000467487
+  },
+  {
+    "arm": "first_match",
+    "cache_tokens": 0,
+    "decode_tps": 57.85936867163155,
+    "id": "c00-tr",
+    "input_tokens": 81,
+    "latency_ms": 329.72750000772066,
+    "output_tokens": 8,
+    "response": "NX-96673",
+    "source": "model",
+    "ttft_ms": 208.57070002239197
+  },
+  {
+    "arm": "unique_gate",
+    "id": "c03-en",
+    "response": "REVIEW",
+    "source": "gate_review"
+  },
+  {
+    "arm": "unique_gate",
+    "id": "c01-en",
+    "response": "REVIEW",
+    "source": "gate_review"
+  },
+  {
+    "arm": "first_match",
+    "cache_tokens": 0,
+    "decode_tps": 58.7529271547636,
+    "id": "c11-tr",
+    "input_tokens": 81,
+    "latency_ms": 328.63830000860617,
+    "output_tokens": 8,
+    "response": "NX-12734",
+    "source": "model",
+    "ttft_ms": 209.1493000043556
+  },
+  {
+    "arm": "unique_gate",
+    "cache_tokens": 0,
+    "decode_tps": 58.76081828636665,
+    "id": "c04-en",
+    "input_tokens": 61,
+    "latency_ms": 265.373299975181,
+    "output_tokens": 8,
+    "response": "NX-26611",
+    "source": "model",
+    "ttft_ms": 146.08719997340813
+  },
+  {
+    "arm": "unique_gate",
+    "id": "c14-tr",
+    "response": "BİLGİ YOK",
+    "source": "gate_missing"
+  },
+  {
+    "arm": "unique_gate",
+    "cache_tokens": 0,
+    "decode_tps": 58.2517808401571,
+    "id": "c08-tr",
+    "input_tokens": 81,
+    "latency_ms": 334.9187000130769,
+    "output_tokens": 8,
+    "response": "NX-59412",
+    "source": "model",
+    "ttft_ms": 214.5240000099875
+  },
+  {
+    "arm": "unique_gate",
+    "id": "c06-en",
+    "response": "NO INFORMATION",
+    "source": "gate_missing"
+  }
+]

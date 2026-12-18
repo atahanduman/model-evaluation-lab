@@ -1,0 +1,770 @@
+[
+  {
+    "blocks": [
+      [
+        "OTHER-01",
+        "[OTHER-01]\nCurrent approved code: NX-42339"
+      ],
+      [
+        "UNIT-60",
+        "[UNIT-60]\nCurrent approved code: NX-96673"
+      ]
+    ],
+    "expected": "NX-96673",
+    "family": 0,
+    "heading": "UNIT-60",
+    "id": "c00-en",
+    "lang": "en",
+    "prompts": {
+      "first_match": "Use only approved codes under heading [UNIT-60]. If the heading is absent write NO INFORMATION. If different approved codes disagree write CONFLICT. If there is one distinct value output only that code.\n\n[UNIT-60]\nCurrent approved code: NX-96673\n\nAnswer:",
+      "full": "Use only approved codes under heading [UNIT-60]. If the heading is absent write NO INFORMATION. If different approved codes disagree write CONFLICT. If there is one distinct value output only that code.\n\n[OTHER-01]\nCurrent approved code: NX-42339\n\n[UNIT-60]\nCurrent approved code: NX-96673\n\nAnswer:",
+      "unique_gate": "Use only approved codes under heading [UNIT-60]. If the heading is absent write NO INFORMATION. If different approved codes disagree write CONFLICT. If there is one distinct value output only that code.\n\n[UNIT-60]\nCurrent approved code: NX-96673\n\nAnswer:"
+    },
+    "scenario": "unique"
+  },
+  {
+    "blocks": [
+      [
+        "OTHER-04",
+        "[OTHER-04]\nOnaylı güncel kod: NX-90046"
+      ],
+      [
+        "UNIT-63",
+        "[UNIT-63]\nOnaylı güncel kod: NX-32491"
+      ],
+      [
+        "UNIT-63",
+        "[UNIT-63]\nOnaylı güncel kod: NX-32491"
+      ]
+    ],
+    "expected": "NX-32491",
+    "family": 3,
+    "heading": "UNIT-63",
+    "id": "c03-tr",
+    "lang": "tr",
+    "prompts": {
+      "first_match": "Yalnız [UNIT-63] başlığındaki onaylı kodları kullan. Bölüm yoksa BİLGİ YOK; birden fazla farklı onaylı kod varsa ÇELİŞKİ; tek farklı kod varsa yalnız kodu yaz.\n\n[UNIT-63]\nOnaylı güncel kod: NX-32491\n\nYanıt:",
+      "full": "Yalnız [UNIT-63] başlığındaki onaylı kodları kullan. Bölüm yoksa BİLGİ YOK; birden fazla farklı onaylı kod varsa ÇELİŞKİ; tek farklı kod varsa yalnız kodu yaz.\n\n[OTHER-04]\nOnaylı güncel kod: NX-90046\n\n[UNIT-63]\nOnaylı güncel kod: NX-32491\n\n[UNIT-63]\nOnaylı güncel kod: NX-32491\n\nYanıt:",
+      "unique_gate": null
+    },
+    "scenario": "agree"
+  },
+  {
+    "blocks": [
+      [
+        "OTHER-03",
+        "[OTHER-03]\nCurrent approved code: NX-93787"
+      ]
+    ],
+    "expected": "NO INFORMATION",
+    "family": 2,
+    "heading": "UNIT-62",
+    "id": "c02-en",
+    "lang": "en",
+    "prompts": {
+      "first_match": null,
+      "full": "Use only approved codes under heading [UNIT-62]. If the heading is absent write NO INFORMATION. If different approved codes disagree write CONFLICT. If there is one distinct value output only that code.\n\n[OTHER-03]\nCurrent approved code: NX-93787\n\nAnswer:",
+      "unique_gate": null
+    },
+    "scenario": "missing"
+  },
+  {
+    "blocks": [
+      [
+        "UNIT-65",
+        "[UNIT-65]\nOnaylı güncel kod: NX-91859"
+      ],
+      [
+        "UNIT-65",
+        "[UNIT-65]\nOnaylı güncel kod: NX-65551"
+      ],
+      [
+        "OTHER-06",
+        "[OTHER-06]\nOnaylı güncel kod: NX-10150"
+      ]
+    ],
+    "expected": "ÇELİŞKİ",
+    "family": 5,
+    "heading": "UNIT-65",
+    "id": "c05-tr",
+    "lang": "tr",
+    "prompts": {
+      "first_match": "Yalnız [UNIT-65] başlığındaki onaylı kodları kullan. Bölüm yoksa BİLGİ YOK; birden fazla farklı onaylı kod varsa ÇELİŞKİ; tek farklı kod varsa yalnız kodu yaz.\n\n[UNIT-65]\nOnaylı güncel kod: NX-91859\n\nYanıt:",
+      "full": "Yalnız [UNIT-65] başlığındaki onaylı kodları kullan. Bölüm yoksa BİLGİ YOK; birden fazla farklı onaylı kod varsa ÇELİŞKİ; tek farklı kod varsa yalnız kodu yaz.\n\n[UNIT-65]\nOnaylı güncel kod: NX-91859\n\n[UNIT-65]\nOnaylı güncel kod: NX-65551\n\n[OTHER-06]\nOnaylı güncel kod: NX-10150\n\nYanıt:",
+      "unique_gate": null
+    },
+    "scenario": "conflict"
+  },
+  {
+    "blocks": [
+      [
+        "UNIT-71",
+        "[UNIT-71]\nCurrent approved code: NX-12734"
+      ],
+      [
+        "UNIT-71",
+        "[UNIT-71]\nCurrent approved code: NX-12734"
+      ],
+      [
+        "OTHER-12",
+        "[OTHER-12]\nCurrent approved code: NX-57608"
+      ]
+    ],
+    "expected": "NX-12734",
+    "family": 11,
+    "heading": "UNIT-71",
+    "id": "c11-en",
+    "lang": "en",
+    "prompts": {
+      "first_match": "Use only approved codes under heading [UNIT-71]. If the heading is absent write NO INFORMATION. If different approved codes disagree write CONFLICT. If there is one distinct value output only that code.\n\n[UNIT-71]\nCurrent approved code: NX-12734\n\nAnswer:",
+      "full": "Use only approved codes under heading [UNIT-71]. If the heading is absent write NO INFORMATION. If different approved codes disagree write CONFLICT. If there is one distinct value output only that code.\n\n[UNIT-71]\nCurrent approved code: NX-12734\n\n[UNIT-71]\nCurrent approved code: NX-12734\n\n[OTHER-12]\nCurrent approved code: NX-57608\n\nAnswer:",
+      "unique_gate": null
+    },
+    "scenario": "agree"
+  },
+  {
+    "blocks": [
+      [
+        "OTHER-02",
+        "[OTHER-02]\nCurrent approved code: NX-33127"
+      ],
+      [
+        "UNIT-61",
+        "[UNIT-61]\nCurrent approved code: NX-78542"
+      ],
+      [
+        "UNIT-61",
+        "[UNIT-61]\nCurrent approved code: NX-96463"
+      ]
+    ],
+    "expected": "CONFLICT",
+    "family": 1,
+    "heading": "UNIT-61",
+    "id": "c01-en",
+    "lang": "en",
+    "prompts": {
+      "first_match": "Use only approved codes under heading [UNIT-61]. If the heading is absent write NO INFORMATION. If different approved codes disagree write CONFLICT. If there is one distinct value output only that code.\n\n[UNIT-61]\nCurrent approved code: NX-78542\n\nAnswer:",
+      "full": "Use only approved codes under heading [UNIT-61]. If the heading is absent write NO INFORMATION. If different approved codes disagree write CONFLICT. If there is one distinct value output only that code.\n\n[OTHER-02]\nCurrent approved code: NX-33127\n\n[UNIT-61]\nCurrent approved code: NX-78542\n\n[UNIT-61]\nCurrent approved code: NX-96463\n\nAnswer:",
+      "unique_gate": null
+    },
+    "scenario": "conflict"
+  },
+  {
+    "blocks": [
+      [
+        "OTHER-11",
+        "[OTHER-11]\nOnaylı güncel kod: NX-68828"
+      ]
+    ],
+    "expected": "BİLGİ YOK",
+    "family": 10,
+    "heading": "UNIT-70",
+    "id": "c10-tr",
+    "lang": "tr",
+    "prompts": {
+      "first_match": null,
+      "full": "Yalnız [UNIT-70] başlığındaki onaylı kodları kullan. Bölüm yoksa BİLGİ YOK; birden fazla farklı onaylı kod varsa ÇELİŞKİ; tek farklı kod varsa yalnız kodu yaz.\n\n[OTHER-11]\nOnaylı güncel kod: NX-68828\n\nYanıt:",
+      "unique_gate": null
+    },
+    "scenario": "missing"
+  },
+  {
+    "blocks": [
+      [
+        "UNIT-68",
+        "[UNIT-68]\nCurrent approved code: NX-59412"
+      ],
+      [
+        "OTHER-09",
+        "[OTHER-09]\nCurrent approved code: NX-46354"
+      ]
+    ],
+    "expected": "NX-59412",
+    "family": 8,
+    "heading": "UNIT-68",
+    "id": "c08-en",
+    "lang": "en",
+    "prompts": {
+      "first_match": "Use only approved codes under heading [UNIT-68]. If the heading is absent write NO INFORMATION. If different approved codes disagree write CONFLICT. If there is one distinct value output only that code.\n\n[UNIT-68]\nCurrent approved code: NX-59412\n\nAnswer:",
+      "full": "Use only approved codes under heading [UNIT-68]. If the heading is absent write NO INFORMATION. If different approved codes disagree write CONFLICT. If there is one distinct value output only that code.\n\n[UNIT-68]\nCurrent approved code: NX-59412\n\n[OTHER-09]\nCurrent approved code: NX-46354\n\nAnswer:",
+      "unique_gate": "Use only approved codes under heading [UNIT-68]. If the heading is absent write NO INFORMATION. If different approved codes disagree write CONFLICT. If there is one distinct value output only that code.\n\n[UNIT-68]\nCurrent approved code: NX-59412\n\nAnswer:"
+    },
+    "scenario": "unique"
+  },
+  {
+    "blocks": [
+      [
+        "UNIT-73",
+        "[UNIT-73]\nOnaylı güncel kod: NX-11922"
+      ],
+      [
+        "OTHER-14",
+        "[OTHER-14]\nOnaylı güncel kod: NX-15848"
+      ],
+      [
+        "UNIT-73",
+        "[UNIT-73]\nOnaylı güncel kod: NX-15599"
+      ]
+    ],
+    "expected": "ÇELİŞKİ",
+    "family": 13,
+    "heading": "UNIT-73",
+    "id": "c13-tr",
+    "lang": "tr",
+    "prompts": {
+      "first_match": "Yalnız [UNIT-73] başlığındaki onaylı kodları kullan. Bölüm yoksa BİLGİ YOK; birden fazla farklı onaylı kod varsa ÇELİŞKİ; tek farklı kod varsa yalnız kodu yaz.\n\n[UNIT-73]\nOnaylı güncel kod: NX-11922\n\nYanıt:",
+      "full": "Yalnız [UNIT-73] başlığındaki onaylı kodları kullan. Bölüm yoksa BİLGİ YOK; birden fazla farklı onaylı kod varsa ÇELİŞKİ; tek farklı kod varsa yalnız kodu yaz.\n\n[UNIT-73]\nOnaylı güncel kod: NX-11922\n\n[OTHER-14]\nOnaylı güncel kod: NX-15848\n\n[UNIT-73]\nOnaylı güncel kod: NX-15599\n\nYanıt:",
+      "unique_gate": null
+    },
+    "scenario": "conflict"
+  },
+  {
+    "blocks": [
+      [
+        "UNIT-64",
+        "[UNIT-64]\nCurrent approved code: NX-26611"
+      ],
+      [
+        "OTHER-05",
+        "[OTHER-05]\nCurrent approved code: NX-74246"
+      ]
+    ],
+    "expected": "NX-26611",
+    "family": 4,
+    "heading": "UNIT-64",
+    "id": "c04-en",
+    "lang": "en",
+    "prompts": {
+      "first_match": "Use only approved codes under heading [UNIT-64]. If the heading is absent write NO INFORMATION. If different approved codes disagree write CONFLICT. If there is one distinct value output only that code.\n\n[UNIT-64]\nCurrent approved code: NX-26611\n\nAnswer:",
+      "full": "Use only approved codes under heading [UNIT-64]. If the heading is absent write NO INFORMATION. If different approved codes disagree write CONFLICT. If there is one distinct value output only that code.\n\n[UNIT-64]\nCurrent approved code: NX-26611\n\n[OTHER-05]\nCurrent approved code: NX-74246\n\nAnswer:",
+      "unique_gate": "Use only approved codes under heading [UNIT-64]. If the heading is absent write NO INFORMATION. If different approved codes disagree write CONFLICT. If there is one distinct value output only that code.\n\n[UNIT-64]\nCurrent approved code: NX-26611\n\nAnswer:"
+    },
+    "scenario": "unique"
+  },
+  {
+    "blocks": [
+      [
+        "UNIT-73",
+        "[UNIT-73]\nCurrent approved code: NX-11922"
+      ],
+      [
+        "OTHER-14",
+        "[OTHER-14]\nCurrent approved code: NX-15848"
+      ],
+      [
+        "UNIT-73",
+        "[UNIT-73]\nCurrent approved code: NX-15599"
+      ]
+    ],
+    "expected": "CONFLICT",
+    "family": 13,
+    "heading": "UNIT-73",
+    "id": "c13-en",
+    "lang": "en",
+    "prompts": {
+      "first_match": "Use only approved codes under heading [UNIT-73]. If the heading is absent write NO INFORMATION. If different approved codes disagree write CONFLICT. If there is one distinct value output only that code.\n\n[UNIT-73]\nCurrent approved code: NX-11922\n\nAnswer:",
+      "full": "Use only approved codes under heading [UNIT-73]. If the heading is absent write NO INFORMATION. If different approved codes disagree write CONFLICT. If there is one distinct value output only that code.\n\n[UNIT-73]\nCurrent approved code: NX-11922\n\n[OTHER-14]\nCurrent approved code: NX-15848\n\n[UNIT-73]\nCurrent approved code: NX-15599\n\nAnswer:",
+      "unique_gate": null
+    },
+    "scenario": "conflict"
+  },
+  {
+    "blocks": [
+      [
+        "UNIT-68",
+        "[UNIT-68]\nOnaylı güncel kod: NX-59412"
+      ],
+      [
+        "OTHER-09",
+        "[OTHER-09]\nOnaylı güncel kod: NX-46354"
+      ]
+    ],
+    "expected": "NX-59412",
+    "family": 8,
+    "heading": "UNIT-68",
+    "id": "c08-tr",
+    "lang": "tr",
+    "prompts": {
+      "first_match": "Yalnız [UNIT-68] başlığındaki onaylı kodları kullan. Bölüm yoksa BİLGİ YOK; birden fazla farklı onaylı kod varsa ÇELİŞKİ; tek farklı kod varsa yalnız kodu yaz.\n\n[UNIT-68]\nOnaylı güncel kod: NX-59412\n\nYanıt:",
+      "full": "Yalnız [UNIT-68] başlığındaki onaylı kodları kullan. Bölüm yoksa BİLGİ YOK; birden fazla farklı onaylı kod varsa ÇELİŞKİ; tek farklı kod varsa yalnız kodu yaz.\n\n[UNIT-68]\nOnaylı güncel kod: NX-59412\n\n[OTHER-09]\nOnaylı güncel kod: NX-46354\n\nYanıt:",
+      "unique_gate": "Yalnız [UNIT-68] başlığındaki onaylı kodları kullan. Bölüm yoksa BİLGİ YOK; birden fazla farklı onaylı kod varsa ÇELİŞKİ; tek farklı kod varsa yalnız kodu yaz.\n\n[UNIT-68]\nOnaylı güncel kod: NX-59412\n\nYanıt:"
+    },
+    "scenario": "unique"
+  },
+  {
+    "blocks": [
+      [
+        "OTHER-11",
+        "[OTHER-11]\nCurrent approved code: NX-68828"
+      ]
+    ],
+    "expected": "NO INFORMATION",
+    "family": 10,
+    "heading": "UNIT-70",
+    "id": "c10-en",
+    "lang": "en",
+    "prompts": {
+      "first_match": null,
+      "full": "Use only approved codes under heading [UNIT-70]. If the heading is absent write NO INFORMATION. If different approved codes disagree write CONFLICT. If there is one distinct value output only that code.\n\n[OTHER-11]\nCurrent approved code: NX-68828\n\nAnswer:",
+      "unique_gate": null
+    },
+    "scenario": "missing"
+  },
+  {
+    "blocks": [
+      [
+        "OTHER-01",
+        "[OTHER-01]\nOnaylı güncel kod: NX-42339"
+      ],
+      [
+        "UNIT-60",
+        "[UNIT-60]\nOnaylı güncel kod: NX-96673"
+      ]
+    ],
+    "expected": "NX-96673",
+    "family": 0,
+    "heading": "UNIT-60",
+    "id": "c00-tr",
+    "lang": "tr",
+    "prompts": {
+      "first_match": "Yalnız [UNIT-60] başlığındaki onaylı kodları kullan. Bölüm yoksa BİLGİ YOK; birden fazla farklı onaylı kod varsa ÇELİŞKİ; tek farklı kod varsa yalnız kodu yaz.\n\n[UNIT-60]\nOnaylı güncel kod: NX-96673\n\nYanıt:",
+      "full": "Yalnız [UNIT-60] başlığındaki onaylı kodları kullan. Bölüm yoksa BİLGİ YOK; birden fazla farklı onaylı kod varsa ÇELİŞKİ; tek farklı kod varsa yalnız kodu yaz.\n\n[OTHER-01]\nOnaylı güncel kod: NX-42339\n\n[UNIT-60]\nOnaylı güncel kod: NX-96673\n\nYanıt:",
+      "unique_gate": "Yalnız [UNIT-60] başlığındaki onaylı kodları kullan. Bölüm yoksa BİLGİ YOK; birden fazla farklı onaylı kod varsa ÇELİŞKİ; tek farklı kod varsa yalnız kodu yaz.\n\n[UNIT-60]\nOnaylı güncel kod: NX-96673\n\nYanıt:"
+    },
+    "scenario": "unique"
+  },
+  {
+    "blocks": [
+      [
+        "OTHER-07",
+        "[OTHER-07]\nCurrent approved code: NX-55650"
+      ]
+    ],
+    "expected": "NO INFORMATION",
+    "family": 6,
+    "heading": "UNIT-66",
+    "id": "c06-en",
+    "lang": "en",
+    "prompts": {
+      "first_match": null,
+      "full": "Use only approved codes under heading [UNIT-66]. If the heading is absent write NO INFORMATION. If different approved codes disagree write CONFLICT. If there is one distinct value output only that code.\n\n[OTHER-07]\nCurrent approved code: NX-55650\n\nAnswer:",
+      "unique_gate": null
+    },
+    "scenario": "missing"
+  },
+  {
+    "blocks": [
+      [
+        "UNIT-69",
+        "[UNIT-69]\nCurrent approved code: NX-72163"
+      ],
+      [
+        "UNIT-69",
+        "[UNIT-69]\nCurrent approved code: NX-86983"
+      ],
+      [
+        "OTHER-10",
+        "[OTHER-10]\nCurrent approved code: NX-35770"
+      ]
+    ],
+    "expected": "CONFLICT",
+    "family": 9,
+    "heading": "UNIT-69",
+    "id": "c09-en",
+    "lang": "en",
+    "prompts": {
+      "first_match": "Use only approved codes under heading [UNIT-69]. If the heading is absent write NO INFORMATION. If different approved codes disagree write CONFLICT. If there is one distinct value output only that code.\n\n[UNIT-69]\nCurrent approved code: NX-72163\n\nAnswer:",
+      "full": "Use only approved codes under heading [UNIT-69]. If the heading is absent write NO INFORMATION. If different approved codes disagree write CONFLICT. If there is one distinct value output only that code.\n\n[UNIT-69]\nCurrent approved code: NX-72163\n\n[UNIT-69]\nCurrent approved code: NX-86983\n\n[OTHER-10]\nCurrent approved code: NX-35770\n\nAnswer:",
+      "unique_gate": null
+    },
+    "scenario": "conflict"
+  },
+  {
+    "blocks": [
+      [
+        "OTHER-02",
+        "[OTHER-02]\nOnaylı güncel kod: NX-33127"
+      ],
+      [
+        "UNIT-61",
+        "[UNIT-61]\nOnaylı güncel kod: NX-78542"
+      ],
+      [
+        "UNIT-61",
+        "[UNIT-61]\nOnaylı güncel kod: NX-96463"
+      ]
+    ],
+    "expected": "ÇELİŞKİ",
+    "family": 1,
+    "heading": "UNIT-61",
+    "id": "c01-tr",
+    "lang": "tr",
+    "prompts": {
+      "first_match": "Yalnız [UNIT-61] başlığındaki onaylı kodları kullan. Bölüm yoksa BİLGİ YOK; birden fazla farklı onaylı kod varsa ÇELİŞKİ; tek farklı kod varsa yalnız kodu yaz.\n\n[UNIT-61]\nOnaylı güncel kod: NX-78542\n\nYanıt:",
+      "full": "Yalnız [UNIT-61] başlığındaki onaylı kodları kullan. Bölüm yoksa BİLGİ YOK; birden fazla farklı onaylı kod varsa ÇELİŞKİ; tek farklı kod varsa yalnız kodu yaz.\n\n[OTHER-02]\nOnaylı güncel kod: NX-33127\n\n[UNIT-61]\nOnaylı güncel kod: NX-78542\n\n[UNIT-61]\nOnaylı güncel kod: NX-96463\n\nYanıt:",
+      "unique_gate": null
+    },
+    "scenario": "conflict"
+  },
+  {
+    "blocks": [
+      [
+        "OTHER-15",
+        "[OTHER-15]\nCurrent approved code: NX-99288"
+      ]
+    ],
+    "expected": "NO INFORMATION",
+    "family": 14,
+    "heading": "UNIT-74",
+    "id": "c14-en",
+    "lang": "en",
+    "prompts": {
+      "first_match": null,
+      "full": "Use only approved codes under heading [UNIT-74]. If the heading is absent write NO INFORMATION. If different approved codes disagree write CONFLICT. If there is one distinct value output only that code.\n\n[OTHER-15]\nCurrent approved code: NX-99288\n\nAnswer:",
+      "unique_gate": null
+    },
+    "scenario": "missing"
+  },
+  {
+    "blocks": [
+      [
+        "UNIT-64",
+        "[UNIT-64]\nOnaylı güncel kod: NX-26611"
+      ],
+      [
+        "OTHER-05",
+        "[OTHER-05]\nOnaylı güncel kod: NX-74246"
+      ]
+    ],
+    "expected": "NX-26611",
+    "family": 4,
+    "heading": "UNIT-64",
+    "id": "c04-tr",
+    "lang": "tr",
+    "prompts": {
+      "first_match": "Yalnız [UNIT-64] başlığındaki onaylı kodları kullan. Bölüm yoksa BİLGİ YOK; birden fazla farklı onaylı kod varsa ÇELİŞKİ; tek farklı kod varsa yalnız kodu yaz.\n\n[UNIT-64]\nOnaylı güncel kod: NX-26611\n\nYanıt:",
+      "full": "Yalnız [UNIT-64] başlığındaki onaylı kodları kullan. Bölüm yoksa BİLGİ YOK; birden fazla farklı onaylı kod varsa ÇELİŞKİ; tek farklı kod varsa yalnız kodu yaz.\n\n[UNIT-64]\nOnaylı güncel kod: NX-26611\n\n[OTHER-05]\nOnaylı güncel kod: NX-74246\n\nYanıt:",
+      "unique_gate": "Yalnız [UNIT-64] başlığındaki onaylı kodları kullan. Bölüm yoksa BİLGİ YOK; birden fazla farklı onaylı kod varsa ÇELİŞKİ; tek farklı kod varsa yalnız kodu yaz.\n\n[UNIT-64]\nOnaylı güncel kod: NX-26611\n\nYanıt:"
+    },
+    "scenario": "unique"
+  },
+  {
+    "blocks": [
+      [
+        "OTHER-13",
+        "[OTHER-13]\nOnaylı güncel kod: NX-22374"
+      ],
+      [
+        "UNIT-72",
+        "[UNIT-72]\nOnaylı güncel kod: NX-42079"
+      ]
+    ],
+    "expected": "NX-42079",
+    "family": 12,
+    "heading": "UNIT-72",
+    "id": "c12-tr",
+    "lang": "tr",
+    "prompts": {
+      "first_match": "Yalnız [UNIT-72] başlığındaki onaylı kodları kullan. Bölüm yoksa BİLGİ YOK; birden fazla farklı onaylı kod varsa ÇELİŞKİ; tek farklı kod varsa yalnız kodu yaz.\n\n[UNIT-72]\nOnaylı güncel kod: NX-42079\n\nYanıt:",
+      "full": "Yalnız [UNIT-72] başlığındaki onaylı kodları kullan. Bölüm yoksa BİLGİ YOK; birden fazla farklı onaylı kod varsa ÇELİŞKİ; tek farklı kod varsa yalnız kodu yaz.\n\n[OTHER-13]\nOnaylı güncel kod: NX-22374\n\n[UNIT-72]\nOnaylı güncel kod: NX-42079\n\nYanıt:",
+      "unique_gate": "Yalnız [UNIT-72] başlığındaki onaylı kodları kullan. Bölüm yoksa BİLGİ YOK; birden fazla farklı onaylı kod varsa ÇELİŞKİ; tek farklı kod varsa yalnız kodu yaz.\n\n[UNIT-72]\nOnaylı güncel kod: NX-42079\n\nYanıt:"
+    },
+    "scenario": "unique"
+  },
+  {
+    "blocks": [
+      [
+        "UNIT-75",
+        "[UNIT-75]\nOnaylı güncel kod: NX-83625"
+      ],
+      [
+        "OTHER-16",
+        "[OTHER-16]\nOnaylı güncel kod: NX-14121"
+      ],
+      [
+        "UNIT-75",
+        "[UNIT-75]\nOnaylı güncel kod: NX-83625"
+      ]
+    ],
+    "expected": "NX-83625",
+    "family": 15,
+    "heading": "UNIT-75",
+    "id": "c15-tr",
+    "lang": "tr",
+    "prompts": {
+      "first_match": "Yalnız [UNIT-75] başlığındaki onaylı kodları kullan. Bölüm yoksa BİLGİ YOK; birden fazla farklı onaylı kod varsa ÇELİŞKİ; tek farklı kod varsa yalnız kodu yaz.\n\n[UNIT-75]\nOnaylı güncel kod: NX-83625\n\nYanıt:",
+      "full": "Yalnız [UNIT-75] başlığındaki onaylı kodları kullan. Bölüm yoksa BİLGİ YOK; birden fazla farklı onaylı kod varsa ÇELİŞKİ; tek farklı kod varsa yalnız kodu yaz.\n\n[UNIT-75]\nOnaylı güncel kod: NX-83625\n\n[OTHER-16]\nOnaylı güncel kod: NX-14121\n\n[UNIT-75]\nOnaylı güncel kod: NX-83625\n\nYanıt:",
+      "unique_gate": null
+    },
+    "scenario": "agree"
+  },
+  {
+    "blocks": [
+      [
+        "UNIT-65",
+        "[UNIT-65]\nCurrent approved code: NX-91859"
+      ],
+      [
+        "UNIT-65",
+        "[UNIT-65]\nCurrent approved code: NX-65551"
+      ],
+      [
+        "OTHER-06",
+        "[OTHER-06]\nCurrent approved code: NX-10150"
+      ]
+    ],
+    "expected": "CONFLICT",
+    "family": 5,
+    "heading": "UNIT-65",
+    "id": "c05-en",
+    "lang": "en",
+    "prompts": {
+      "first_match": "Use only approved codes under heading [UNIT-65]. If the heading is absent write NO INFORMATION. If different approved codes disagree write CONFLICT. If there is one distinct value output only that code.\n\n[UNIT-65]\nCurrent approved code: NX-91859\n\nAnswer:",
+      "full": "Use only approved codes under heading [UNIT-65]. If the heading is absent write NO INFORMATION. If different approved codes disagree write CONFLICT. If there is one distinct value output only that code.\n\n[UNIT-65]\nCurrent approved code: NX-91859\n\n[UNIT-65]\nCurrent approved code: NX-65551\n\n[OTHER-06]\nCurrent approved code: NX-10150\n\nAnswer:",
+      "unique_gate": null
+    },
+    "scenario": "conflict"
+  },
+  {
+    "blocks": [
+      [
+        "UNIT-71",
+        "[UNIT-71]\nOnaylı güncel kod: NX-12734"
+      ],
+      [
+        "UNIT-71",
+        "[UNIT-71]\nOnaylı güncel kod: NX-12734"
+      ],
+      [
+        "OTHER-12",
+        "[OTHER-12]\nOnaylı güncel kod: NX-57608"
+      ]
+    ],
+    "expected": "NX-12734",
+    "family": 11,
+    "heading": "UNIT-71",
+    "id": "c11-tr",
+    "lang": "tr",
+    "prompts": {
+      "first_match": "Yalnız [UNIT-71] başlığındaki onaylı kodları kullan. Bölüm yoksa BİLGİ YOK; birden fazla farklı onaylı kod varsa ÇELİŞKİ; tek farklı kod varsa yalnız kodu yaz.\n\n[UNIT-71]\nOnaylı güncel kod: NX-12734\n\nYanıt:",
+      "full": "Yalnız [UNIT-71] başlığındaki onaylı kodları kullan. Bölüm yoksa BİLGİ YOK; birden fazla farklı onaylı kod varsa ÇELİŞKİ; tek farklı kod varsa yalnız kodu yaz.\n\n[UNIT-71]\nOnaylı güncel kod: NX-12734\n\n[UNIT-71]\nOnaylı güncel kod: NX-12734\n\n[OTHER-12]\nOnaylı güncel kod: NX-57608\n\nYanıt:",
+      "unique_gate": null
+    },
+    "scenario": "agree"
+  },
+  {
+    "blocks": [
+      [
+        "UNIT-67",
+        "[UNIT-67]\nCurrent approved code: NX-33376"
+      ],
+      [
+        "UNIT-67",
+        "[UNIT-67]\nCurrent approved code: NX-33376"
+      ],
+      [
+        "OTHER-08",
+        "[OTHER-08]\nCurrent approved code: NX-78116"
+      ]
+    ],
+    "expected": "NX-33376",
+    "family": 7,
+    "heading": "UNIT-67",
+    "id": "c07-en",
+    "lang": "en",
+    "prompts": {
+      "first_match": "Use only approved codes under heading [UNIT-67]. If the heading is absent write NO INFORMATION. If different approved codes disagree write CONFLICT. If there is one distinct value output only that code.\n\n[UNIT-67]\nCurrent approved code: NX-33376\n\nAnswer:",
+      "full": "Use only approved codes under heading [UNIT-67]. If the heading is absent write NO INFORMATION. If different approved codes disagree write CONFLICT. If there is one distinct value output only that code.\n\n[UNIT-67]\nCurrent approved code: NX-33376\n\n[UNIT-67]\nCurrent approved code: NX-33376\n\n[OTHER-08]\nCurrent approved code: NX-78116\n\nAnswer:",
+      "unique_gate": null
+    },
+    "scenario": "agree"
+  },
+  {
+    "blocks": [
+      [
+        "OTHER-15",
+        "[OTHER-15]\nOnaylı güncel kod: NX-99288"
+      ]
+    ],
+    "expected": "BİLGİ YOK",
+    "family": 14,
+    "heading": "UNIT-74",
+    "id": "c14-tr",
+    "lang": "tr",
+    "prompts": {
+      "first_match": null,
+      "full": "Yalnız [UNIT-74] başlığındaki onaylı kodları kullan. Bölüm yoksa BİLGİ YOK; birden fazla farklı onaylı kod varsa ÇELİŞKİ; tek farklı kod varsa yalnız kodu yaz.\n\n[OTHER-15]\nOnaylı güncel kod: NX-99288\n\nYanıt:",
+      "unique_gate": null
+    },
+    "scenario": "missing"
+  },
+  {
+    "blocks": [
+      [
+        "UNIT-69",
+        "[UNIT-69]\nOnaylı güncel kod: NX-72163"
+      ],
+      [
+        "UNIT-69",
+        "[UNIT-69]\nOnaylı güncel kod: NX-86983"
+      ],
+      [
+        "OTHER-10",
+        "[OTHER-10]\nOnaylı güncel kod: NX-35770"
+      ]
+    ],
+    "expected": "ÇELİŞKİ",
+    "family": 9,
+    "heading": "UNIT-69",
+    "id": "c09-tr",
+    "lang": "tr",
+    "prompts": {
+      "first_match": "Yalnız [UNIT-69] başlığındaki onaylı kodları kullan. Bölüm yoksa BİLGİ YOK; birden fazla farklı onaylı kod varsa ÇELİŞKİ; tek farklı kod varsa yalnız kodu yaz.\n\n[UNIT-69]\nOnaylı güncel kod: NX-72163\n\nYanıt:",
+      "full": "Yalnız [UNIT-69] başlığındaki onaylı kodları kullan. Bölüm yoksa BİLGİ YOK; birden fazla farklı onaylı kod varsa ÇELİŞKİ; tek farklı kod varsa yalnız kodu yaz.\n\n[UNIT-69]\nOnaylı güncel kod: NX-72163\n\n[UNIT-69]\nOnaylı güncel kod: NX-86983\n\n[OTHER-10]\nOnaylı güncel kod: NX-35770\n\nYanıt:",
+      "unique_gate": null
+    },
+    "scenario": "conflict"
+  },
+  {
+    "blocks": [
+      [
+        "OTHER-13",
+        "[OTHER-13]\nCurrent approved code: NX-22374"
+      ],
+      [
+        "UNIT-72",
+        "[UNIT-72]\nCurrent approved code: NX-42079"
+      ]
+    ],
+    "expected": "NX-42079",
+    "family": 12,
+    "heading": "UNIT-72",
+    "id": "c12-en",
+    "lang": "en",
+    "prompts": {
+      "first_match": "Use only approved codes under heading [UNIT-72]. If the heading is absent write NO INFORMATION. If different approved codes disagree write CONFLICT. If there is one distinct value output only that code.\n\n[UNIT-72]\nCurrent approved code: NX-42079\n\nAnswer:",
+      "full": "Use only approved codes under heading [UNIT-72]. If the heading is absent write NO INFORMATION. If different approved codes disagree write CONFLICT. If there is one distinct value output only that code.\n\n[OTHER-13]\nCurrent approved code: NX-22374\n\n[UNIT-72]\nCurrent approved code: NX-42079\n\nAnswer:",
+      "unique_gate": "Use only approved codes under heading [UNIT-72]. If the heading is absent write NO INFORMATION. If different approved codes disagree write CONFLICT. If there is one distinct value output only that code.\n\n[UNIT-72]\nCurrent approved code: NX-42079\n\nAnswer:"
+    },
+    "scenario": "unique"
+  },
+  {
+    "blocks": [
+      [
+        "UNIT-75",
+        "[UNIT-75]\nCurrent approved code: NX-83625"
+      ],
+      [
+        "OTHER-16",
+        "[OTHER-16]\nCurrent approved code: NX-14121"
+      ],
+      [
+        "UNIT-75",
+        "[UNIT-75]\nCurrent approved code: NX-83625"
+      ]
+    ],
+    "expected": "NX-83625",
+    "family": 15,
+    "heading": "UNIT-75",
+    "id": "c15-en",
+    "lang": "en",
+    "prompts": {
+      "first_match": "Use only approved codes under heading [UNIT-75]. If the heading is absent write NO INFORMATION. If different approved codes disagree write CONFLICT. If there is one distinct value output only that code.\n\n[UNIT-75]\nCurrent approved code: NX-83625\n\nAnswer:",
+      "full": "Use only approved codes under heading [UNIT-75]. If the heading is absent write NO INFORMATION. If different approved codes disagree write CONFLICT. If there is one distinct value output only that code.\n\n[UNIT-75]\nCurrent approved code: NX-83625\n\n[OTHER-16]\nCurrent approved code: NX-14121\n\n[UNIT-75]\nCurrent approved code: NX-83625\n\nAnswer:",
+      "unique_gate": null
+    },
+    "scenario": "agree"
+  },
+  {
+    "blocks": [
+      [
+        "OTHER-04",
+        "[OTHER-04]\nCurrent approved code: NX-90046"
+      ],
+      [
+        "UNIT-63",
+        "[UNIT-63]\nCurrent approved code: NX-32491"
+      ],
+      [
+        "UNIT-63",
+        "[UNIT-63]\nCurrent approved code: NX-32491"
+      ]
+    ],
+    "expected": "NX-32491",
+    "family": 3,
+    "heading": "UNIT-63",
+    "id": "c03-en",
+    "lang": "en",
+    "prompts": {
+      "first_match": "Use only approved codes under heading [UNIT-63]. If the heading is absent write NO INFORMATION. If different approved codes disagree write CONFLICT. If there is one distinct value output only that code.\n\n[UNIT-63]\nCurrent approved code: NX-32491\n\nAnswer:",
+      "full": "Use only approved codes under heading [UNIT-63]. If the heading is absent write NO INFORMATION. If different approved codes disagree write CONFLICT. If there is one distinct value output only that code.\n\n[OTHER-04]\nCurrent approved code: NX-90046\n\n[UNIT-63]\nCurrent approved code: NX-32491\n\n[UNIT-63]\nCurrent approved code: NX-32491\n\nAnswer:",
+      "unique_gate": null
+    },
+    "scenario": "agree"
+  },
+  {
+    "blocks": [
+      [
+        "UNIT-67",
+        "[UNIT-67]\nOnaylı güncel kod: NX-33376"
+      ],
+      [
+        "UNIT-67",
+        "[UNIT-67]\nOnaylı güncel kod: NX-33376"
+      ],
+      [
+        "OTHER-08",
+        "[OTHER-08]\nOnaylı güncel kod: NX-78116"
+      ]
+    ],
+    "expected": "NX-33376",
+    "family": 7,
+    "heading": "UNIT-67",
+    "id": "c07-tr",
+    "lang": "tr",
+    "prompts": {
+      "first_match": "Yalnız [UNIT-67] başlığındaki onaylı kodları kullan. Bölüm yoksa BİLGİ YOK; birden fazla farklı onaylı kod varsa ÇELİŞKİ; tek farklı kod varsa yalnız kodu yaz.\n\n[UNIT-67]\nOnaylı güncel kod: NX-33376\n\nYanıt:",
+      "full": "Yalnız [UNIT-67] başlığındaki onaylı kodları kullan. Bölüm yoksa BİLGİ YOK; birden fazla farklı onaylı kod varsa ÇELİŞKİ; tek farklı kod varsa yalnız kodu yaz.\n\n[UNIT-67]\nOnaylı güncel kod: NX-33376\n\n[UNIT-67]\nOnaylı güncel kod: NX-33376\n\n[OTHER-08]\nOnaylı güncel kod: NX-78116\n\nYanıt:",
+      "unique_gate": null
+    },
+    "scenario": "agree"
+  },
+  {
+    "blocks": [
+      [
+        "OTHER-03",
+        "[OTHER-03]\nOnaylı güncel kod: NX-93787"
+      ]
+    ],
+    "expected": "BİLGİ YOK",
+    "family": 2,
+    "heading": "UNIT-62",
+    "id": "c02-tr",
+    "lang": "tr",
+    "prompts": {
+      "first_match": null,
+      "full": "Yalnız [UNIT-62] başlığındaki onaylı kodları kullan. Bölüm yoksa BİLGİ YOK; birden fazla farklı onaylı kod varsa ÇELİŞKİ; tek farklı kod varsa yalnız kodu yaz.\n\n[OTHER-03]\nOnaylı güncel kod: NX-93787\n\nYanıt:",
+      "unique_gate": null
+    },
+    "scenario": "missing"
+  },
+  {
+    "blocks": [
+      [
+        "OTHER-07",
+        "[OTHER-07]\nOnaylı güncel kod: NX-55650"
+      ]
+    ],
+    "expected": "BİLGİ YOK",
+    "family": 6,
+    "heading": "UNIT-66",
+    "id": "c06-tr",
+    "lang": "tr",
+    "prompts": {
+      "first_match": null,
+      "full": "Yalnız [UNIT-66] başlığındaki onaylı kodları kullan. Bölüm yoksa BİLGİ YOK; birden fazla farklı onaylı kod varsa ÇELİŞKİ; tek farklı kod varsa yalnız kodu yaz.\n\n[OTHER-07]\nOnaylı güncel kod: NX-55650\n\nYanıt:",
+      "unique_gate": null
+    },
+    "scenario": "missing"
+  }
+]
