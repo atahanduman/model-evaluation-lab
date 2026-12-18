@@ -1,0 +1,19 @@
+{
+  "bm25": [
+    1.2,
+    0.75
+  ],
+  "families": 24,
+  "k": [
+    1,
+    3,
+    5
+  ],
+  "lexical": "unique overlap / unique query tokens",
+  "limitations": "Synthetic template-based authored families with repeated constructions, not evidence of live or unseen-template accuracy. No downstream answer or calibrated rejection measured. Titles are opaque labels excluded from ranking.",
+  "per_language": 24,
+  "primary_k": 3,
+  "sections": 8,
+  "tie": "section ID",
+  "tokens": "NFC, TR I/uppercase dotted I handling then casefold; Unicode alphanumeric; no stemming or stopwords"
+}

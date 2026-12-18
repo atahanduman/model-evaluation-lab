@@ -1,0 +1,2306 @@
+[
+  {
+    "family": 1,
+    "id": "br01-en",
+    "lang": "en",
+    "query": "What value for seal interval currently applies in the North unit?",
+    "sections": [
+      {
+        "id": "s1",
+        "text": "For the South unit, seal interval is 13. North unit fields are outside scope.",
+        "title": "Annex"
+      },
+      {
+        "id": "s2",
+        "text": "Effective technical schedule. Facility: North. Seal interval: 13.",
+        "title": "Technical sheet"
+      },
+      {
+        "id": "s3",
+        "text": "The North and South units publish separate technical schedules each quarter.",
+        "title": "Overview"
+      },
+      {
+        "id": "s4",
+        "text": "General operating notes; applies across all campuses.",
+        "title": "Bulletin"
+      },
+      {
+        "id": "s5",
+        "text": "North unit inventory lists 13 and 57 spare parts. Discussion topic: seal interval.",
+        "title": "Resource note"
+      },
+      {
+        "id": "s6",
+        "text": "West unit operating value for seal interval: 57.",
+        "title": "Operations memo"
+      },
+      {
+        "id": "s7",
+        "text": "Training uses examples 13 and 57 for measurement exercises.",
+        "title": "Workshop"
+      },
+      {
+        "id": "s8",
+        "text": "The index defines seal interval as an operating variable. Code 13 identifies this index.",
+        "title": "Glossary"
+      }
+    ]
+  },
+  {
+    "family": 1,
+    "id": "br01-tr",
+    "lang": "tr",
+    "query": "Kuzey biriminde muh\u00fcr aral\u0131\u011f\u0131 i\u00e7in \u015fu anda ge\u00e7erli de\u011fer nedir?",
+    "sections": [
+      {
+        "id": "s1",
+        "text": "G\u00fcney biriminde muh\u00fcr aral\u0131\u011f\u0131: 13. Kuzey birimi kapsam d\u0131\u015f\u0131.",
+        "title": "Annex"
+      },
+      {
+        "id": "s2",
+        "text": "Y\u00fcr\u00fcrl\u00fckteki teknik \u00e7izelge. Tesis: Kuzey. muh\u00fcr aral\u0131\u011f\u0131: 13.",
+        "title": "Technical sheet"
+      },
+      {
+        "id": "s3",
+        "text": "Kuzey ve G\u00fcney birimleri \u00fc\u00e7 ayda bir ayr\u0131 teknik \u00e7izelge yay\u0131mlar.",
+        "title": "Overview"
+      },
+      {
+        "id": "s4",
+        "text": "Genel i\u015fletim bilgileri; t\u00fcm yerle\u015fkelerde uygulan\u0131r.",
+        "title": "Bulletin"
+      },
+      {
+        "id": "s5",
+        "text": "Kuzey biriminde 13 ve 57 yedek par\u00e7a var. G\u00fcndem: muh\u00fcr aral\u0131\u011f\u0131.",
+        "title": "Resource note"
+      },
+      {
+        "id": "s6",
+        "text": "Bat\u0131 birimi i\u015fletim de\u011feri, muh\u00fcr aral\u0131\u011f\u0131: 57.",
+        "title": "Operations memo"
+      },
+      {
+        "id": "s7",
+        "text": "E\u011fitimde \u00f6l\u00e7\u00fcm al\u0131\u015ft\u0131rmalar\u0131 i\u00e7in 13 ve 57 kullan\u0131l\u0131r.",
+        "title": "Workshop"
+      },
+      {
+        "id": "s8",
+        "text": "S\u00f6zl\u00fckte muh\u00fcr aral\u0131\u011f\u0131 bir i\u015fletim de\u011fi\u015fkenidir. Dizin kodu: 13.",
+        "title": "Glossary"
+      }
+    ]
+  },
+  {
+    "family": 2,
+    "id": "br02-en",
+    "lang": "en",
+    "query": "What value for battery reserve currently applies in the North unit?",
+    "sections": [
+      {
+        "id": "s1",
+        "text": "West unit operating value for battery reserve: 58.",
+        "title": "Operations memo"
+      },
+      {
+        "id": "s2",
+        "text": "Training uses examples 14 and 58 for measurement exercises.",
+        "title": "Workshop"
+      },
+      {
+        "id": "s3",
+        "text": "Approved North unit schedule. The battery reserve field is not specified.",
+        "title": "Technical sheet"
+      },
+      {
+        "id": "s4",
+        "text": "The North and South units publish separate technical schedules each quarter.",
+        "title": "Overview"
+      },
+      {
+        "id": "s5",
+        "text": "The index defines battery reserve as an operating variable. Code 14 identifies this index.",
+        "title": "Glossary"
+      },
+      {
+        "id": "s6",
+        "text": "For the South unit, battery reserve is 14. North unit fields are outside scope.",
+        "title": "Annex"
+      },
+      {
+        "id": "s7",
+        "text": "North unit inventory lists 14 and 58 spare parts. Discussion topic: battery reserve.",
+        "title": "Resource note"
+      },
+      {
+        "id": "s8",
+        "text": "General operating notes; applies across all campuses.",
+        "title": "Bulletin"
+      }
+    ]
+  },
+  {
+    "family": 2,
+    "id": "br02-tr",
+    "lang": "tr",
+    "query": "Kuzey biriminde pil rezervi i\u00e7in \u015fu anda ge\u00e7erli de\u011fer nedir?",
+    "sections": [
+      {
+        "id": "s1",
+        "text": "Bat\u0131 birimi i\u015fletim de\u011feri, pil rezervi: 58.",
+        "title": "Operations memo"
+      },
+      {
+        "id": "s2",
+        "text": "E\u011fitimde \u00f6l\u00e7\u00fcm al\u0131\u015ft\u0131rmalar\u0131 i\u00e7in 14 ve 58 kullan\u0131l\u0131r.",
+        "title": "Workshop"
+      },
+      {
+        "id": "s3",
+        "text": "Onayl\u0131 Kuzey birimi \u00e7izelgesi. pil rezervi alan\u0131 belirtilmemi\u015f.",
+        "title": "Technical sheet"
+      },
+      {
+        "id": "s4",
+        "text": "Kuzey ve G\u00fcney birimleri \u00fc\u00e7 ayda bir ayr\u0131 teknik \u00e7izelge yay\u0131mlar.",
+        "title": "Overview"
+      },
+      {
+        "id": "s5",
+        "text": "S\u00f6zl\u00fckte pil rezervi bir i\u015fletim de\u011fi\u015fkenidir. Dizin kodu: 14.",
+        "title": "Glossary"
+      },
+      {
+        "id": "s6",
+        "text": "G\u00fcney biriminde pil rezervi: 14. Kuzey birimi kapsam d\u0131\u015f\u0131.",
+        "title": "Annex"
+      },
+      {
+        "id": "s7",
+        "text": "Kuzey biriminde 14 ve 58 yedek par\u00e7a var. G\u00fcndem: pil rezervi.",
+        "title": "Resource note"
+      },
+      {
+        "id": "s8",
+        "text": "Genel i\u015fletim bilgileri; t\u00fcm yerle\u015fkelerde uygulan\u0131r.",
+        "title": "Bulletin"
+      }
+    ]
+  },
+  {
+    "family": 3,
+    "id": "br03-en",
+    "lang": "en",
+    "query": "What value for queue ceiling currently applies in the North unit?",
+    "sections": [
+      {
+        "id": "s1",
+        "text": "The index defines queue ceiling as an operating variable. Code 15 identifies this index.",
+        "title": "Glossary"
+      },
+      {
+        "id": "s2",
+        "text": "West unit operating value for queue ceiling: 59.",
+        "title": "Operations memo"
+      },
+      {
+        "id": "s3",
+        "text": "The North and South units publish separate technical schedules each quarter.",
+        "title": "Overview"
+      },
+      {
+        "id": "s4",
+        "text": "Effective technical schedule. Facility: North. Queue ceiling: 59.",
+        "title": "Technical sheet"
+      },
+      {
+        "id": "s5",
+        "text": "North unit inventory lists 15 and 59 spare parts. Discussion topic: queue ceiling.",
+        "title": "Resource note"
+      },
+      {
+        "id": "s6",
+        "text": "For the South unit, queue ceiling is 15. North unit fields are outside scope.",
+        "title": "Annex"
+      },
+      {
+        "id": "s7",
+        "text": "Training uses examples 15 and 59 for measurement exercises.",
+        "title": "Workshop"
+      },
+      {
+        "id": "s8",
+        "text": "Effective technical schedule. Facility: North. Queue ceiling: 15.",
+        "title": "Technical sheet"
+      }
+    ]
+  },
+  {
+    "family": 3,
+    "id": "br03-tr",
+    "lang": "tr",
+    "query": "Kuzey biriminde kuyruk tavan\u0131 i\u00e7in \u015fu anda ge\u00e7erli de\u011fer nedir?",
+    "sections": [
+      {
+        "id": "s1",
+        "text": "S\u00f6zl\u00fckte kuyruk tavan\u0131 bir i\u015fletim de\u011fi\u015fkenidir. Dizin kodu: 15.",
+        "title": "Glossary"
+      },
+      {
+        "id": "s2",
+        "text": "Bat\u0131 birimi i\u015fletim de\u011feri, kuyruk tavan\u0131: 59.",
+        "title": "Operations memo"
+      },
+      {
+        "id": "s3",
+        "text": "Kuzey ve G\u00fcney birimleri \u00fc\u00e7 ayda bir ayr\u0131 teknik \u00e7izelge yay\u0131mlar.",
+        "title": "Overview"
+      },
+      {
+        "id": "s4",
+        "text": "Y\u00fcr\u00fcrl\u00fckteki teknik \u00e7izelge. Tesis: Kuzey. kuyruk tavan\u0131: 59.",
+        "title": "Technical sheet"
+      },
+      {
+        "id": "s5",
+        "text": "Kuzey biriminde 15 ve 59 yedek par\u00e7a var. G\u00fcndem: kuyruk tavan\u0131.",
+        "title": "Resource note"
+      },
+      {
+        "id": "s6",
+        "text": "G\u00fcney biriminde kuyruk tavan\u0131: 15. Kuzey birimi kapsam d\u0131\u015f\u0131.",
+        "title": "Annex"
+      },
+      {
+        "id": "s7",
+        "text": "E\u011fitimde \u00f6l\u00e7\u00fcm al\u0131\u015ft\u0131rmalar\u0131 i\u00e7in 15 ve 59 kullan\u0131l\u0131r.",
+        "title": "Workshop"
+      },
+      {
+        "id": "s8",
+        "text": "Y\u00fcr\u00fcrl\u00fckteki teknik \u00e7izelge. Tesis: Kuzey. kuyruk tavan\u0131: 15.",
+        "title": "Technical sheet"
+      }
+    ]
+  },
+  {
+    "family": 4,
+    "id": "br04-en",
+    "lang": "en",
+    "query": "What value for printer margin currently applies in the North unit?",
+    "sections": [
+      {
+        "id": "s1",
+        "text": "West unit operating value for printer margin: 60.",
+        "title": "Operations memo"
+      },
+      {
+        "id": "s2",
+        "text": "The North and South units publish separate technical schedules each quarter.",
+        "title": "Overview"
+      },
+      {
+        "id": "s3",
+        "text": "North unit inventory lists 16 and 60 spare parts. Discussion topic: printer margin.",
+        "title": "Resource note"
+      },
+      {
+        "id": "s4",
+        "text": "General operating notes; applies across all campuses.",
+        "title": "Bulletin"
+      },
+      {
+        "id": "s5",
+        "text": "The index defines printer margin as an operating variable. Code 16 identifies this index.",
+        "title": "Glossary"
+      },
+      {
+        "id": "s6",
+        "text": "Training uses examples 16 and 60 for measurement exercises.",
+        "title": "Workshop"
+      },
+      {
+        "id": "s7",
+        "text": "For the South unit, printer margin is 16. North unit fields are outside scope.",
+        "title": "Annex"
+      },
+      {
+        "id": "s8",
+        "text": "Effective technical schedule. Facility: North. Printer margin: 16.",
+        "title": "Technical sheet"
+      }
+    ]
+  },
+  {
+    "family": 4,
+    "id": "br04-tr",
+    "lang": "tr",
+    "query": "Kuzey biriminde yaz\u0131c\u0131 kenar bo\u015flu\u011fu i\u00e7in \u015fu anda ge\u00e7erli de\u011fer nedir?",
+    "sections": [
+      {
+        "id": "s1",
+        "text": "Bat\u0131 birimi i\u015fletim de\u011feri, yaz\u0131c\u0131 kenar bo\u015flu\u011fu: 60.",
+        "title": "Operations memo"
+      },
+      {
+        "id": "s2",
+        "text": "Kuzey ve G\u00fcney birimleri \u00fc\u00e7 ayda bir ayr\u0131 teknik \u00e7izelge yay\u0131mlar.",
+        "title": "Overview"
+      },
+      {
+        "id": "s3",
+        "text": "Kuzey biriminde 16 ve 60 yedek par\u00e7a var. G\u00fcndem: yaz\u0131c\u0131 kenar bo\u015flu\u011fu.",
+        "title": "Resource note"
+      },
+      {
+        "id": "s4",
+        "text": "Genel i\u015fletim bilgileri; t\u00fcm yerle\u015fkelerde uygulan\u0131r.",
+        "title": "Bulletin"
+      },
+      {
+        "id": "s5",
+        "text": "S\u00f6zl\u00fckte yaz\u0131c\u0131 kenar bo\u015flu\u011fu bir i\u015fletim de\u011fi\u015fkenidir. Dizin kodu: 16.",
+        "title": "Glossary"
+      },
+      {
+        "id": "s6",
+        "text": "E\u011fitimde \u00f6l\u00e7\u00fcm al\u0131\u015ft\u0131rmalar\u0131 i\u00e7in 16 ve 60 kullan\u0131l\u0131r.",
+        "title": "Workshop"
+      },
+      {
+        "id": "s7",
+        "text": "G\u00fcney biriminde yaz\u0131c\u0131 kenar bo\u015flu\u011fu: 16. Kuzey birimi kapsam d\u0131\u015f\u0131.",
+        "title": "Annex"
+      },
+      {
+        "id": "s8",
+        "text": "Y\u00fcr\u00fcrl\u00fckteki teknik \u00e7izelge. Tesis: Kuzey. yaz\u0131c\u0131 kenar bo\u015flu\u011fu: 16.",
+        "title": "Technical sheet"
+      }
+    ]
+  },
+  {
+    "family": 5,
+    "id": "br05-en",
+    "lang": "en",
+    "query": "What value for water pressure currently applies in the North unit?",
+    "sections": [
+      {
+        "id": "s1",
+        "text": "North unit inventory lists 17 and 61 spare parts. Discussion topic: water pressure.",
+        "title": "Resource note"
+      },
+      {
+        "id": "s2",
+        "text": "General operating notes; applies across all campuses.",
+        "title": "Bulletin"
+      },
+      {
+        "id": "s3",
+        "text": "The North and South units publish separate technical schedules each quarter.",
+        "title": "Overview"
+      },
+      {
+        "id": "s4",
+        "text": "The index defines water pressure as an operating variable. Code 17 identifies this index.",
+        "title": "Glossary"
+      },
+      {
+        "id": "s5",
+        "text": "West unit operating value for water pressure: 61.",
+        "title": "Operations memo"
+      },
+      {
+        "id": "s6",
+        "text": "For the South unit, water pressure is 17. North unit fields are outside scope.",
+        "title": "Annex"
+      },
+      {
+        "id": "s7",
+        "text": "Approved North unit schedule. The water pressure field is not specified.",
+        "title": "Technical sheet"
+      },
+      {
+        "id": "s8",
+        "text": "Training uses examples 17 and 61 for measurement exercises.",
+        "title": "Workshop"
+      }
+    ]
+  },
+  {
+    "family": 5,
+    "id": "br05-tr",
+    "lang": "tr",
+    "query": "Kuzey biriminde su bas\u0131nc\u0131 i\u00e7in \u015fu anda ge\u00e7erli de\u011fer nedir?",
+    "sections": [
+      {
+        "id": "s1",
+        "text": "Kuzey biriminde 17 ve 61 yedek par\u00e7a var. G\u00fcndem: su bas\u0131nc\u0131.",
+        "title": "Resource note"
+      },
+      {
+        "id": "s2",
+        "text": "Genel i\u015fletim bilgileri; t\u00fcm yerle\u015fkelerde uygulan\u0131r.",
+        "title": "Bulletin"
+      },
+      {
+        "id": "s3",
+        "text": "Kuzey ve G\u00fcney birimleri \u00fc\u00e7 ayda bir ayr\u0131 teknik \u00e7izelge yay\u0131mlar.",
+        "title": "Overview"
+      },
+      {
+        "id": "s4",
+        "text": "S\u00f6zl\u00fckte su bas\u0131nc\u0131 bir i\u015fletim de\u011fi\u015fkenidir. Dizin kodu: 17.",
+        "title": "Glossary"
+      },
+      {
+        "id": "s5",
+        "text": "Bat\u0131 birimi i\u015fletim de\u011feri, su bas\u0131nc\u0131: 61.",
+        "title": "Operations memo"
+      },
+      {
+        "id": "s6",
+        "text": "G\u00fcney biriminde su bas\u0131nc\u0131: 17. Kuzey birimi kapsam d\u0131\u015f\u0131.",
+        "title": "Annex"
+      },
+      {
+        "id": "s7",
+        "text": "Onayl\u0131 Kuzey birimi \u00e7izelgesi. su bas\u0131nc\u0131 alan\u0131 belirtilmemi\u015f.",
+        "title": "Technical sheet"
+      },
+      {
+        "id": "s8",
+        "text": "E\u011fitimde \u00f6l\u00e7\u00fcm al\u0131\u015ft\u0131rmalar\u0131 i\u00e7in 17 ve 61 kullan\u0131l\u0131r.",
+        "title": "Workshop"
+      }
+    ]
+  },
+  {
+    "family": 6,
+    "id": "br06-en",
+    "lang": "en",
+    "query": "What value for filter lifetime currently applies in the North unit?",
+    "sections": [
+      {
+        "id": "s1",
+        "text": "For the South unit, filter lifetime is 18. North unit fields are outside scope.",
+        "title": "Annex"
+      },
+      {
+        "id": "s2",
+        "text": "North unit inventory lists 18 and 62 spare parts. Discussion topic: filter lifetime.",
+        "title": "Resource note"
+      },
+      {
+        "id": "s3",
+        "text": "The North and South units publish separate technical schedules each quarter.",
+        "title": "Overview"
+      },
+      {
+        "id": "s4",
+        "text": "Effective technical schedule. Facility: North. Filter lifetime: 62.",
+        "title": "Technical sheet"
+      },
+      {
+        "id": "s5",
+        "text": "Training uses examples 18 and 62 for measurement exercises.",
+        "title": "Workshop"
+      },
+      {
+        "id": "s6",
+        "text": "The index defines filter lifetime as an operating variable. Code 18 identifies this index.",
+        "title": "Glossary"
+      },
+      {
+        "id": "s7",
+        "text": "West unit operating value for filter lifetime: 62.",
+        "title": "Operations memo"
+      },
+      {
+        "id": "s8",
+        "text": "Effective technical schedule. Facility: North. Filter lifetime: 18.",
+        "title": "Technical sheet"
+      }
+    ]
+  },
+  {
+    "family": 6,
+    "id": "br06-tr",
+    "lang": "tr",
+    "query": "Kuzey biriminde filtre \u00f6mr\u00fc i\u00e7in \u015fu anda ge\u00e7erli de\u011fer nedir?",
+    "sections": [
+      {
+        "id": "s1",
+        "text": "G\u00fcney biriminde filtre \u00f6mr\u00fc: 18. Kuzey birimi kapsam d\u0131\u015f\u0131.",
+        "title": "Annex"
+      },
+      {
+        "id": "s2",
+        "text": "Kuzey biriminde 18 ve 62 yedek par\u00e7a var. G\u00fcndem: filtre \u00f6mr\u00fc.",
+        "title": "Resource note"
+      },
+      {
+        "id": "s3",
+        "text": "Kuzey ve G\u00fcney birimleri \u00fc\u00e7 ayda bir ayr\u0131 teknik \u00e7izelge yay\u0131mlar.",
+        "title": "Overview"
+      },
+      {
+        "id": "s4",
+        "text": "Y\u00fcr\u00fcrl\u00fckteki teknik \u00e7izelge. Tesis: Kuzey. filtre \u00f6mr\u00fc: 62.",
+        "title": "Technical sheet"
+      },
+      {
+        "id": "s5",
+        "text": "E\u011fitimde \u00f6l\u00e7\u00fcm al\u0131\u015ft\u0131rmalar\u0131 i\u00e7in 18 ve 62 kullan\u0131l\u0131r.",
+        "title": "Workshop"
+      },
+      {
+        "id": "s6",
+        "text": "S\u00f6zl\u00fckte filtre \u00f6mr\u00fc bir i\u015fletim de\u011fi\u015fkenidir. Dizin kodu: 18.",
+        "title": "Glossary"
+      },
+      {
+        "id": "s7",
+        "text": "Bat\u0131 birimi i\u015fletim de\u011feri, filtre \u00f6mr\u00fc: 62.",
+        "title": "Operations memo"
+      },
+      {
+        "id": "s8",
+        "text": "Y\u00fcr\u00fcrl\u00fckteki teknik \u00e7izelge. Tesis: Kuzey. filtre \u00f6mr\u00fc: 18.",
+        "title": "Technical sheet"
+      }
+    ]
+  },
+  {
+    "family": 7,
+    "id": "br07-en",
+    "lang": "en",
+    "query": "What value for delivery window currently applies in the North unit?",
+    "sections": [
+      {
+        "id": "s1",
+        "text": "Training uses examples 19 and 63 for measurement exercises.",
+        "title": "Workshop"
+      },
+      {
+        "id": "s2",
+        "text": "For the South unit, delivery window is 19. North unit fields are outside scope.",
+        "title": "Annex"
+      },
+      {
+        "id": "s3",
+        "text": "General operating notes; applies across all campuses.",
+        "title": "Bulletin"
+      },
+      {
+        "id": "s4",
+        "text": "The North and South units publish separate technical schedules each quarter.",
+        "title": "Overview"
+      },
+      {
+        "id": "s5",
+        "text": "Effective technical schedule. Facility: North. Delivery window: 19.",
+        "title": "Technical sheet"
+      },
+      {
+        "id": "s6",
+        "text": "West unit operating value for delivery window: 63.",
+        "title": "Operations memo"
+      },
+      {
+        "id": "s7",
+        "text": "The index defines delivery window as an operating variable. Code 19 identifies this index.",
+        "title": "Glossary"
+      },
+      {
+        "id": "s8",
+        "text": "North unit inventory lists 19 and 63 spare parts. Discussion topic: delivery window.",
+        "title": "Resource note"
+      }
+    ]
+  },
+  {
+    "family": 7,
+    "id": "br07-tr",
+    "lang": "tr",
+    "query": "Kuzey biriminde teslim aral\u0131\u011f\u0131 i\u00e7in \u015fu anda ge\u00e7erli de\u011fer nedir?",
+    "sections": [
+      {
+        "id": "s1",
+        "text": "E\u011fitimde \u00f6l\u00e7\u00fcm al\u0131\u015ft\u0131rmalar\u0131 i\u00e7in 19 ve 63 kullan\u0131l\u0131r.",
+        "title": "Workshop"
+      },
+      {
+        "id": "s2",
+        "text": "G\u00fcney biriminde teslim aral\u0131\u011f\u0131: 19. Kuzey birimi kapsam d\u0131\u015f\u0131.",
+        "title": "Annex"
+      },
+      {
+        "id": "s3",
+        "text": "Genel i\u015fletim bilgileri; t\u00fcm yerle\u015fkelerde uygulan\u0131r.",
+        "title": "Bulletin"
+      },
+      {
+        "id": "s4",
+        "text": "Kuzey ve G\u00fcney birimleri \u00fc\u00e7 ayda bir ayr\u0131 teknik \u00e7izelge yay\u0131mlar.",
+        "title": "Overview"
+      },
+      {
+        "id": "s5",
+        "text": "Y\u00fcr\u00fcrl\u00fckteki teknik \u00e7izelge. Tesis: Kuzey. teslim aral\u0131\u011f\u0131: 19.",
+        "title": "Technical sheet"
+      },
+      {
+        "id": "s6",
+        "text": "Bat\u0131 birimi i\u015fletim de\u011feri, teslim aral\u0131\u011f\u0131: 63.",
+        "title": "Operations memo"
+      },
+      {
+        "id": "s7",
+        "text": "S\u00f6zl\u00fckte teslim aral\u0131\u011f\u0131 bir i\u015fletim de\u011fi\u015fkenidir. Dizin kodu: 19.",
+        "title": "Glossary"
+      },
+      {
+        "id": "s8",
+        "text": "Kuzey biriminde 19 ve 63 yedek par\u00e7a var. G\u00fcndem: teslim aral\u0131\u011f\u0131.",
+        "title": "Resource note"
+      }
+    ]
+  },
+  {
+    "family": 8,
+    "id": "br08-en",
+    "lang": "en",
+    "query": "What value for sample tempo currently applies in the North unit?",
+    "sections": [
+      {
+        "id": "s1",
+        "text": "Approved North unit schedule. The sample tempo field is not specified.",
+        "title": "Technical sheet"
+      },
+      {
+        "id": "s2",
+        "text": "North unit inventory lists 20 and 64 spare parts. Discussion topic: sample tempo.",
+        "title": "Resource note"
+      },
+      {
+        "id": "s3",
+        "text": "For the South unit, sample tempo is 20. North unit fields are outside scope.",
+        "title": "Annex"
+      },
+      {
+        "id": "s4",
+        "text": "The index defines sample tempo as an operating variable. Code 20 identifies this index.",
+        "title": "Glossary"
+      },
+      {
+        "id": "s5",
+        "text": "General operating notes; applies across all campuses.",
+        "title": "Bulletin"
+      },
+      {
+        "id": "s6",
+        "text": "The North and South units publish separate technical schedules each quarter.",
+        "title": "Overview"
+      },
+      {
+        "id": "s7",
+        "text": "West unit operating value for sample tempo: 64.",
+        "title": "Operations memo"
+      },
+      {
+        "id": "s8",
+        "text": "Training uses examples 20 and 64 for measurement exercises.",
+        "title": "Workshop"
+      }
+    ]
+  },
+  {
+    "family": 8,
+    "id": "br08-tr",
+    "lang": "tr",
+    "query": "Kuzey biriminde \u00f6rnekleme temposu i\u00e7in \u015fu anda ge\u00e7erli de\u011fer nedir?",
+    "sections": [
+      {
+        "id": "s1",
+        "text": "Onayl\u0131 Kuzey birimi \u00e7izelgesi. \u00f6rnekleme temposu alan\u0131 belirtilmemi\u015f.",
+        "title": "Technical sheet"
+      },
+      {
+        "id": "s2",
+        "text": "Kuzey biriminde 20 ve 64 yedek par\u00e7a var. G\u00fcndem: \u00f6rnekleme temposu.",
+        "title": "Resource note"
+      },
+      {
+        "id": "s3",
+        "text": "G\u00fcney biriminde \u00f6rnekleme temposu: 20. Kuzey birimi kapsam d\u0131\u015f\u0131.",
+        "title": "Annex"
+      },
+      {
+        "id": "s4",
+        "text": "S\u00f6zl\u00fckte \u00f6rnekleme temposu bir i\u015fletim de\u011fi\u015fkenidir. Dizin kodu: 20.",
+        "title": "Glossary"
+      },
+      {
+        "id": "s5",
+        "text": "Genel i\u015fletim bilgileri; t\u00fcm yerle\u015fkelerde uygulan\u0131r.",
+        "title": "Bulletin"
+      },
+      {
+        "id": "s6",
+        "text": "Kuzey ve G\u00fcney birimleri \u00fc\u00e7 ayda bir ayr\u0131 teknik \u00e7izelge yay\u0131mlar.",
+        "title": "Overview"
+      },
+      {
+        "id": "s7",
+        "text": "Bat\u0131 birimi i\u015fletim de\u011feri, \u00f6rnekleme temposu: 64.",
+        "title": "Operations memo"
+      },
+      {
+        "id": "s8",
+        "text": "E\u011fitimde \u00f6l\u00e7\u00fcm al\u0131\u015ft\u0131rmalar\u0131 i\u00e7in 20 ve 64 kullan\u0131l\u0131r.",
+        "title": "Workshop"
+      }
+    ]
+  },
+  {
+    "family": 9,
+    "id": "br09-en",
+    "lang": "en",
+    "query": "What value for door delay currently applies in the North unit?",
+    "sections": [
+      {
+        "id": "s1",
+        "text": "Effective technical schedule. Facility: North. Door delay: 65.",
+        "title": "Technical sheet"
+      },
+      {
+        "id": "s2",
+        "text": "Training uses examples 21 and 65 for measurement exercises.",
+        "title": "Workshop"
+      },
+      {
+        "id": "s3",
+        "text": "North unit inventory lists 21 and 65 spare parts. Discussion topic: door delay.",
+        "title": "Resource note"
+      },
+      {
+        "id": "s4",
+        "text": "West unit operating value for door delay: 65.",
+        "title": "Operations memo"
+      },
+      {
+        "id": "s5",
+        "text": "For the South unit, door delay is 21. North unit fields are outside scope.",
+        "title": "Annex"
+      },
+      {
+        "id": "s6",
+        "text": "The index defines door delay as an operating variable. Code 21 identifies this index.",
+        "title": "Glossary"
+      },
+      {
+        "id": "s7",
+        "text": "Effective technical schedule. Facility: North. Door delay: 21.",
+        "title": "Technical sheet"
+      },
+      {
+        "id": "s8",
+        "text": "The North and South units publish separate technical schedules each quarter.",
+        "title": "Overview"
+      }
+    ]
+  },
+  {
+    "family": 9,
+    "id": "br09-tr",
+    "lang": "tr",
+    "query": "Kuzey biriminde kap\u0131 gecikmesi i\u00e7in \u015fu anda ge\u00e7erli de\u011fer nedir?",
+    "sections": [
+      {
+        "id": "s1",
+        "text": "Y\u00fcr\u00fcrl\u00fckteki teknik \u00e7izelge. Tesis: Kuzey. kap\u0131 gecikmesi: 65.",
+        "title": "Technical sheet"
+      },
+      {
+        "id": "s2",
+        "text": "E\u011fitimde \u00f6l\u00e7\u00fcm al\u0131\u015ft\u0131rmalar\u0131 i\u00e7in 21 ve 65 kullan\u0131l\u0131r.",
+        "title": "Workshop"
+      },
+      {
+        "id": "s3",
+        "text": "Kuzey biriminde 21 ve 65 yedek par\u00e7a var. G\u00fcndem: kap\u0131 gecikmesi.",
+        "title": "Resource note"
+      },
+      {
+        "id": "s4",
+        "text": "Bat\u0131 birimi i\u015fletim de\u011feri, kap\u0131 gecikmesi: 65.",
+        "title": "Operations memo"
+      },
+      {
+        "id": "s5",
+        "text": "G\u00fcney biriminde kap\u0131 gecikmesi: 21. Kuzey birimi kapsam d\u0131\u015f\u0131.",
+        "title": "Annex"
+      },
+      {
+        "id": "s6",
+        "text": "S\u00f6zl\u00fckte kap\u0131 gecikmesi bir i\u015fletim de\u011fi\u015fkenidir. Dizin kodu: 21.",
+        "title": "Glossary"
+      },
+      {
+        "id": "s7",
+        "text": "Y\u00fcr\u00fcrl\u00fckteki teknik \u00e7izelge. Tesis: Kuzey. kap\u0131 gecikmesi: 21.",
+        "title": "Technical sheet"
+      },
+      {
+        "id": "s8",
+        "text": "Kuzey ve G\u00fcney birimleri \u00fc\u00e7 ayda bir ayr\u0131 teknik \u00e7izelge yay\u0131mlar.",
+        "title": "Overview"
+      }
+    ]
+  },
+  {
+    "family": 10,
+    "id": "br10-en",
+    "lang": "en",
+    "query": "What value for lamp brightness currently applies in the North unit?",
+    "sections": [
+      {
+        "id": "s1",
+        "text": "West unit operating value for lamp brightness: 66.",
+        "title": "Operations memo"
+      },
+      {
+        "id": "s2",
+        "text": "Effective technical schedule. Facility: North. Lamp brightness: 22.",
+        "title": "Technical sheet"
+      },
+      {
+        "id": "s3",
+        "text": "The index defines lamp brightness as an operating variable. Code 22 identifies this index.",
+        "title": "Glossary"
+      },
+      {
+        "id": "s4",
+        "text": "The North and South units publish separate technical schedules each quarter.",
+        "title": "Overview"
+      },
+      {
+        "id": "s5",
+        "text": "For the South unit, lamp brightness is 22. North unit fields are outside scope.",
+        "title": "Annex"
+      },
+      {
+        "id": "s6",
+        "text": "Training uses examples 22 and 66 for measurement exercises.",
+        "title": "Workshop"
+      },
+      {
+        "id": "s7",
+        "text": "General operating notes; applies across all campuses.",
+        "title": "Bulletin"
+      },
+      {
+        "id": "s8",
+        "text": "North unit inventory lists 22 and 66 spare parts. Discussion topic: lamp brightness.",
+        "title": "Resource note"
+      }
+    ]
+  },
+  {
+    "family": 10,
+    "id": "br10-tr",
+    "lang": "tr",
+    "query": "Kuzey biriminde lamba parlakl\u0131\u011f\u0131 i\u00e7in \u015fu anda ge\u00e7erli de\u011fer nedir?",
+    "sections": [
+      {
+        "id": "s1",
+        "text": "Bat\u0131 birimi i\u015fletim de\u011feri, lamba parlakl\u0131\u011f\u0131: 66.",
+        "title": "Operations memo"
+      },
+      {
+        "id": "s2",
+        "text": "Y\u00fcr\u00fcrl\u00fckteki teknik \u00e7izelge. Tesis: Kuzey. lamba parlakl\u0131\u011f\u0131: 22.",
+        "title": "Technical sheet"
+      },
+      {
+        "id": "s3",
+        "text": "S\u00f6zl\u00fckte lamba parlakl\u0131\u011f\u0131 bir i\u015fletim de\u011fi\u015fkenidir. Dizin kodu: 22.",
+        "title": "Glossary"
+      },
+      {
+        "id": "s4",
+        "text": "Kuzey ve G\u00fcney birimleri \u00fc\u00e7 ayda bir ayr\u0131 teknik \u00e7izelge yay\u0131mlar.",
+        "title": "Overview"
+      },
+      {
+        "id": "s5",
+        "text": "G\u00fcney biriminde lamba parlakl\u0131\u011f\u0131: 22. Kuzey birimi kapsam d\u0131\u015f\u0131.",
+        "title": "Annex"
+      },
+      {
+        "id": "s6",
+        "text": "E\u011fitimde \u00f6l\u00e7\u00fcm al\u0131\u015ft\u0131rmalar\u0131 i\u00e7in 22 ve 66 kullan\u0131l\u0131r.",
+        "title": "Workshop"
+      },
+      {
+        "id": "s7",
+        "text": "Genel i\u015fletim bilgileri; t\u00fcm yerle\u015fkelerde uygulan\u0131r.",
+        "title": "Bulletin"
+      },
+      {
+        "id": "s8",
+        "text": "Kuzey biriminde 22 ve 66 yedek par\u00e7a var. G\u00fcndem: lamba parlakl\u0131\u011f\u0131.",
+        "title": "Resource note"
+      }
+    ]
+  },
+  {
+    "family": 11,
+    "id": "br11-en",
+    "lang": "en",
+    "query": "What value for archive retention currently applies in the North unit?",
+    "sections": [
+      {
+        "id": "s1",
+        "text": "Training uses examples 23 and 67 for measurement exercises.",
+        "title": "Workshop"
+      },
+      {
+        "id": "s2",
+        "text": "Approved North unit schedule. The archive retention field is not specified.",
+        "title": "Technical sheet"
+      },
+      {
+        "id": "s3",
+        "text": "West unit operating value for archive retention: 67.",
+        "title": "Operations memo"
+      },
+      {
+        "id": "s4",
+        "text": "North unit inventory lists 23 and 67 spare parts. Discussion topic: archive retention.",
+        "title": "Resource note"
+      },
+      {
+        "id": "s5",
+        "text": "For the South unit, archive retention is 23. North unit fields are outside scope.",
+        "title": "Annex"
+      },
+      {
+        "id": "s6",
+        "text": "The North and South units publish separate technical schedules each quarter.",
+        "title": "Overview"
+      },
+      {
+        "id": "s7",
+        "text": "The index defines archive retention as an operating variable. Code 23 identifies this index.",
+        "title": "Glossary"
+      },
+      {
+        "id": "s8",
+        "text": "General operating notes; applies across all campuses.",
+        "title": "Bulletin"
+      }
+    ]
+  },
+  {
+    "family": 11,
+    "id": "br11-tr",
+    "lang": "tr",
+    "query": "Kuzey biriminde ar\u015fiv saklama s\u00fcresi i\u00e7in \u015fu anda ge\u00e7erli de\u011fer nedir?",
+    "sections": [
+      {
+        "id": "s1",
+        "text": "E\u011fitimde \u00f6l\u00e7\u00fcm al\u0131\u015ft\u0131rmalar\u0131 i\u00e7in 23 ve 67 kullan\u0131l\u0131r.",
+        "title": "Workshop"
+      },
+      {
+        "id": "s2",
+        "text": "Onayl\u0131 Kuzey birimi \u00e7izelgesi. ar\u015fiv saklama s\u00fcresi alan\u0131 belirtilmemi\u015f.",
+        "title": "Technical sheet"
+      },
+      {
+        "id": "s3",
+        "text": "Bat\u0131 birimi i\u015fletim de\u011feri, ar\u015fiv saklama s\u00fcresi: 67.",
+        "title": "Operations memo"
+      },
+      {
+        "id": "s4",
+        "text": "Kuzey biriminde 23 ve 67 yedek par\u00e7a var. G\u00fcndem: ar\u015fiv saklama s\u00fcresi.",
+        "title": "Resource note"
+      },
+      {
+        "id": "s5",
+        "text": "G\u00fcney biriminde ar\u015fiv saklama s\u00fcresi: 23. Kuzey birimi kapsam d\u0131\u015f\u0131.",
+        "title": "Annex"
+      },
+      {
+        "id": "s6",
+        "text": "Kuzey ve G\u00fcney birimleri \u00fc\u00e7 ayda bir ayr\u0131 teknik \u00e7izelge yay\u0131mlar.",
+        "title": "Overview"
+      },
+      {
+        "id": "s7",
+        "text": "S\u00f6zl\u00fckte ar\u015fiv saklama s\u00fcresi bir i\u015fletim de\u011fi\u015fkenidir. Dizin kodu: 23.",
+        "title": "Glossary"
+      },
+      {
+        "id": "s8",
+        "text": "Genel i\u015fletim bilgileri; t\u00fcm yerle\u015fkelerde uygulan\u0131r.",
+        "title": "Bulletin"
+      }
+    ]
+  },
+  {
+    "family": 12,
+    "id": "br12-en",
+    "lang": "en",
+    "query": "What value for ticket age currently applies in the North unit?",
+    "sections": [
+      {
+        "id": "s1",
+        "text": "For the South unit, ticket age is 24. North unit fields are outside scope.",
+        "title": "Annex"
+      },
+      {
+        "id": "s2",
+        "text": "The index defines ticket age as an operating variable. Code 24 identifies this index.",
+        "title": "Glossary"
+      },
+      {
+        "id": "s3",
+        "text": "Effective technical schedule. Facility: North. Ticket age: 24.",
+        "title": "Technical sheet"
+      },
+      {
+        "id": "s4",
+        "text": "North unit inventory lists 24 and 68 spare parts. Discussion topic: ticket age.",
+        "title": "Resource note"
+      },
+      {
+        "id": "s5",
+        "text": "Effective technical schedule. Facility: North. Ticket age: 68.",
+        "title": "Technical sheet"
+      },
+      {
+        "id": "s6",
+        "text": "West unit operating value for ticket age: 68.",
+        "title": "Operations memo"
+      },
+      {
+        "id": "s7",
+        "text": "Training uses examples 24 and 68 for measurement exercises.",
+        "title": "Workshop"
+      },
+      {
+        "id": "s8",
+        "text": "The North and South units publish separate technical schedules each quarter.",
+        "title": "Overview"
+      }
+    ]
+  },
+  {
+    "family": 12,
+    "id": "br12-tr",
+    "lang": "tr",
+    "query": "Kuzey biriminde bilet ya\u015f\u0131 i\u00e7in \u015fu anda ge\u00e7erli de\u011fer nedir?",
+    "sections": [
+      {
+        "id": "s1",
+        "text": "G\u00fcney biriminde bilet ya\u015f\u0131: 24. Kuzey birimi kapsam d\u0131\u015f\u0131.",
+        "title": "Annex"
+      },
+      {
+        "id": "s2",
+        "text": "S\u00f6zl\u00fckte bilet ya\u015f\u0131 bir i\u015fletim de\u011fi\u015fkenidir. Dizin kodu: 24.",
+        "title": "Glossary"
+      },
+      {
+        "id": "s3",
+        "text": "Y\u00fcr\u00fcrl\u00fckteki teknik \u00e7izelge. Tesis: Kuzey. bilet ya\u015f\u0131: 24.",
+        "title": "Technical sheet"
+      },
+      {
+        "id": "s4",
+        "text": "Kuzey biriminde 24 ve 68 yedek par\u00e7a var. G\u00fcndem: bilet ya\u015f\u0131.",
+        "title": "Resource note"
+      },
+      {
+        "id": "s5",
+        "text": "Y\u00fcr\u00fcrl\u00fckteki teknik \u00e7izelge. Tesis: Kuzey. bilet ya\u015f\u0131: 68.",
+        "title": "Technical sheet"
+      },
+      {
+        "id": "s6",
+        "text": "Bat\u0131 birimi i\u015fletim de\u011feri, bilet ya\u015f\u0131: 68.",
+        "title": "Operations memo"
+      },
+      {
+        "id": "s7",
+        "text": "E\u011fitimde \u00f6l\u00e7\u00fcm al\u0131\u015ft\u0131rmalar\u0131 i\u00e7in 24 ve 68 kullan\u0131l\u0131r.",
+        "title": "Workshop"
+      },
+      {
+        "id": "s8",
+        "text": "Kuzey ve G\u00fcney birimleri \u00fc\u00e7 ayda bir ayr\u0131 teknik \u00e7izelge yay\u0131mlar.",
+        "title": "Overview"
+      }
+    ]
+  },
+  {
+    "family": 13,
+    "id": "br13-en",
+    "lang": "en",
+    "query": "What value for staging allowance currently applies in the North unit?",
+    "sections": [
+      {
+        "id": "s1",
+        "text": "North unit inventory lists 25 and 69 spare parts. Discussion topic: staging allowance.",
+        "title": "Resource note"
+      },
+      {
+        "id": "s2",
+        "text": "General operating notes; applies across all campuses.",
+        "title": "Bulletin"
+      },
+      {
+        "id": "s3",
+        "text": "For the South unit, staging allowance is 25. North unit fields are outside scope.",
+        "title": "Annex"
+      },
+      {
+        "id": "s4",
+        "text": "Effective technical schedule. Facility: North. Staging allowance: 25.",
+        "title": "Technical sheet"
+      },
+      {
+        "id": "s5",
+        "text": "West unit operating value for staging allowance: 69.",
+        "title": "Operations memo"
+      },
+      {
+        "id": "s6",
+        "text": "The index defines staging allowance as an operating variable. Code 25 identifies this index.",
+        "title": "Glossary"
+      },
+      {
+        "id": "s7",
+        "text": "The North and South units publish separate technical schedules each quarter.",
+        "title": "Overview"
+      },
+      {
+        "id": "s8",
+        "text": "Training uses examples 25 and 69 for measurement exercises.",
+        "title": "Workshop"
+      }
+    ]
+  },
+  {
+    "family": 13,
+    "id": "br13-tr",
+    "lang": "tr",
+    "query": "Kuzey biriminde haz\u0131rl\u0131k pay\u0131 i\u00e7in \u015fu anda ge\u00e7erli de\u011fer nedir?",
+    "sections": [
+      {
+        "id": "s1",
+        "text": "Kuzey biriminde 25 ve 69 yedek par\u00e7a var. G\u00fcndem: haz\u0131rl\u0131k pay\u0131.",
+        "title": "Resource note"
+      },
+      {
+        "id": "s2",
+        "text": "Genel i\u015fletim bilgileri; t\u00fcm yerle\u015fkelerde uygulan\u0131r.",
+        "title": "Bulletin"
+      },
+      {
+        "id": "s3",
+        "text": "G\u00fcney biriminde haz\u0131rl\u0131k pay\u0131: 25. Kuzey birimi kapsam d\u0131\u015f\u0131.",
+        "title": "Annex"
+      },
+      {
+        "id": "s4",
+        "text": "Y\u00fcr\u00fcrl\u00fckteki teknik \u00e7izelge. Tesis: Kuzey. haz\u0131rl\u0131k pay\u0131: 25.",
+        "title": "Technical sheet"
+      },
+      {
+        "id": "s5",
+        "text": "Bat\u0131 birimi i\u015fletim de\u011feri, haz\u0131rl\u0131k pay\u0131: 69.",
+        "title": "Operations memo"
+      },
+      {
+        "id": "s6",
+        "text": "S\u00f6zl\u00fckte haz\u0131rl\u0131k pay\u0131 bir i\u015fletim de\u011fi\u015fkenidir. Dizin kodu: 25.",
+        "title": "Glossary"
+      },
+      {
+        "id": "s7",
+        "text": "Kuzey ve G\u00fcney birimleri \u00fc\u00e7 ayda bir ayr\u0131 teknik \u00e7izelge yay\u0131mlar.",
+        "title": "Overview"
+      },
+      {
+        "id": "s8",
+        "text": "E\u011fitimde \u00f6l\u00e7\u00fcm al\u0131\u015ft\u0131rmalar\u0131 i\u00e7in 25 ve 69 kullan\u0131l\u0131r.",
+        "title": "Workshop"
+      }
+    ]
+  },
+  {
+    "family": 14,
+    "id": "br14-en",
+    "lang": "en",
+    "query": "What value for packing capacity currently applies in the North unit?",
+    "sections": [
+      {
+        "id": "s1",
+        "text": "Approved North unit schedule. The packing capacity field is not specified.",
+        "title": "Technical sheet"
+      },
+      {
+        "id": "s2",
+        "text": "General operating notes; applies across all campuses.",
+        "title": "Bulletin"
+      },
+      {
+        "id": "s3",
+        "text": "North unit inventory lists 26 and 70 spare parts. Discussion topic: packing capacity.",
+        "title": "Resource note"
+      },
+      {
+        "id": "s4",
+        "text": "The North and South units publish separate technical schedules each quarter.",
+        "title": "Overview"
+      },
+      {
+        "id": "s5",
+        "text": "West unit operating value for packing capacity: 70.",
+        "title": "Operations memo"
+      },
+      {
+        "id": "s6",
+        "text": "For the South unit, packing capacity is 26. North unit fields are outside scope.",
+        "title": "Annex"
+      },
+      {
+        "id": "s7",
+        "text": "Training uses examples 26 and 70 for measurement exercises.",
+        "title": "Workshop"
+      },
+      {
+        "id": "s8",
+        "text": "The index defines packing capacity as an operating variable. Code 26 identifies this index.",
+        "title": "Glossary"
+      }
+    ]
+  },
+  {
+    "family": 14,
+    "id": "br14-tr",
+    "lang": "tr",
+    "query": "Kuzey biriminde paketleme kapasitesi i\u00e7in \u015fu anda ge\u00e7erli de\u011fer nedir?",
+    "sections": [
+      {
+        "id": "s1",
+        "text": "Onayl\u0131 Kuzey birimi \u00e7izelgesi. paketleme kapasitesi alan\u0131 belirtilmemi\u015f.",
+        "title": "Technical sheet"
+      },
+      {
+        "id": "s2",
+        "text": "Genel i\u015fletim bilgileri; t\u00fcm yerle\u015fkelerde uygulan\u0131r.",
+        "title": "Bulletin"
+      },
+      {
+        "id": "s3",
+        "text": "Kuzey biriminde 26 ve 70 yedek par\u00e7a var. G\u00fcndem: paketleme kapasitesi.",
+        "title": "Resource note"
+      },
+      {
+        "id": "s4",
+        "text": "Kuzey ve G\u00fcney birimleri \u00fc\u00e7 ayda bir ayr\u0131 teknik \u00e7izelge yay\u0131mlar.",
+        "title": "Overview"
+      },
+      {
+        "id": "s5",
+        "text": "Bat\u0131 birimi i\u015fletim de\u011feri, paketleme kapasitesi: 70.",
+        "title": "Operations memo"
+      },
+      {
+        "id": "s6",
+        "text": "G\u00fcney biriminde paketleme kapasitesi: 26. Kuzey birimi kapsam d\u0131\u015f\u0131.",
+        "title": "Annex"
+      },
+      {
+        "id": "s7",
+        "text": "E\u011fitimde \u00f6l\u00e7\u00fcm al\u0131\u015ft\u0131rmalar\u0131 i\u00e7in 26 ve 70 kullan\u0131l\u0131r.",
+        "title": "Workshop"
+      },
+      {
+        "id": "s8",
+        "text": "S\u00f6zl\u00fckte paketleme kapasitesi bir i\u015fletim de\u011fi\u015fkenidir. Dizin kodu: 26.",
+        "title": "Glossary"
+      }
+    ]
+  },
+  {
+    "family": 15,
+    "id": "br15-en",
+    "lang": "en",
+    "query": "What value for shelf spacing currently applies in the North unit?",
+    "sections": [
+      {
+        "id": "s1",
+        "text": "Effective technical schedule. Facility: North. Shelf spacing: 27.",
+        "title": "Technical sheet"
+      },
+      {
+        "id": "s2",
+        "text": "Training uses examples 27 and 71 for measurement exercises.",
+        "title": "Workshop"
+      },
+      {
+        "id": "s3",
+        "text": "The North and South units publish separate technical schedules each quarter.",
+        "title": "Overview"
+      },
+      {
+        "id": "s4",
+        "text": "West unit operating value for shelf spacing: 71.",
+        "title": "Operations memo"
+      },
+      {
+        "id": "s5",
+        "text": "North unit inventory lists 27 and 71 spare parts. Discussion topic: shelf spacing.",
+        "title": "Resource note"
+      },
+      {
+        "id": "s6",
+        "text": "For the South unit, shelf spacing is 27. North unit fields are outside scope.",
+        "title": "Annex"
+      },
+      {
+        "id": "s7",
+        "text": "Effective technical schedule. Facility: North. Shelf spacing: 71.",
+        "title": "Technical sheet"
+      },
+      {
+        "id": "s8",
+        "text": "The index defines shelf spacing as an operating variable. Code 27 identifies this index.",
+        "title": "Glossary"
+      }
+    ]
+  },
+  {
+    "family": 15,
+    "id": "br15-tr",
+    "lang": "tr",
+    "query": "Kuzey biriminde raf aral\u0131\u011f\u0131 i\u00e7in \u015fu anda ge\u00e7erli de\u011fer nedir?",
+    "sections": [
+      {
+        "id": "s1",
+        "text": "Y\u00fcr\u00fcrl\u00fckteki teknik \u00e7izelge. Tesis: Kuzey. raf aral\u0131\u011f\u0131: 27.",
+        "title": "Technical sheet"
+      },
+      {
+        "id": "s2",
+        "text": "E\u011fitimde \u00f6l\u00e7\u00fcm al\u0131\u015ft\u0131rmalar\u0131 i\u00e7in 27 ve 71 kullan\u0131l\u0131r.",
+        "title": "Workshop"
+      },
+      {
+        "id": "s3",
+        "text": "Kuzey ve G\u00fcney birimleri \u00fc\u00e7 ayda bir ayr\u0131 teknik \u00e7izelge yay\u0131mlar.",
+        "title": "Overview"
+      },
+      {
+        "id": "s4",
+        "text": "Bat\u0131 birimi i\u015fletim de\u011feri, raf aral\u0131\u011f\u0131: 71.",
+        "title": "Operations memo"
+      },
+      {
+        "id": "s5",
+        "text": "Kuzey biriminde 27 ve 71 yedek par\u00e7a var. G\u00fcndem: raf aral\u0131\u011f\u0131.",
+        "title": "Resource note"
+      },
+      {
+        "id": "s6",
+        "text": "G\u00fcney biriminde raf aral\u0131\u011f\u0131: 27. Kuzey birimi kapsam d\u0131\u015f\u0131.",
+        "title": "Annex"
+      },
+      {
+        "id": "s7",
+        "text": "Y\u00fcr\u00fcrl\u00fckteki teknik \u00e7izelge. Tesis: Kuzey. raf aral\u0131\u011f\u0131: 71.",
+        "title": "Technical sheet"
+      },
+      {
+        "id": "s8",
+        "text": "S\u00f6zl\u00fckte raf aral\u0131\u011f\u0131 bir i\u015fletim de\u011fi\u015fkenidir. Dizin kodu: 27.",
+        "title": "Glossary"
+      }
+    ]
+  },
+  {
+    "family": 16,
+    "id": "br16-en",
+    "lang": "en",
+    "query": "What value for drain offset currently applies in the North unit?",
+    "sections": [
+      {
+        "id": "s1",
+        "text": "General operating notes; applies across all campuses.",
+        "title": "Bulletin"
+      },
+      {
+        "id": "s2",
+        "text": "West unit operating value for drain offset: 72.",
+        "title": "Operations memo"
+      },
+      {
+        "id": "s3",
+        "text": "The index defines drain offset as an operating variable. Code 28 identifies this index.",
+        "title": "Glossary"
+      },
+      {
+        "id": "s4",
+        "text": "The North and South units publish separate technical schedules each quarter.",
+        "title": "Overview"
+      },
+      {
+        "id": "s5",
+        "text": "Training uses examples 28 and 72 for measurement exercises.",
+        "title": "Workshop"
+      },
+      {
+        "id": "s6",
+        "text": "Effective technical schedule. Facility: North. Drain offset: 28.",
+        "title": "Technical sheet"
+      },
+      {
+        "id": "s7",
+        "text": "For the South unit, drain offset is 28. North unit fields are outside scope.",
+        "title": "Annex"
+      },
+      {
+        "id": "s8",
+        "text": "North unit inventory lists 28 and 72 spare parts. Discussion topic: drain offset.",
+        "title": "Resource note"
+      }
+    ]
+  },
+  {
+    "family": 16,
+    "id": "br16-tr",
+    "lang": "tr",
+    "query": "Kuzey biriminde tahliye mesafesi i\u00e7in \u015fu anda ge\u00e7erli de\u011fer nedir?",
+    "sections": [
+      {
+        "id": "s1",
+        "text": "Genel i\u015fletim bilgileri; t\u00fcm yerle\u015fkelerde uygulan\u0131r.",
+        "title": "Bulletin"
+      },
+      {
+        "id": "s2",
+        "text": "Bat\u0131 birimi i\u015fletim de\u011feri, tahliye mesafesi: 72.",
+        "title": "Operations memo"
+      },
+      {
+        "id": "s3",
+        "text": "S\u00f6zl\u00fckte tahliye mesafesi bir i\u015fletim de\u011fi\u015fkenidir. Dizin kodu: 28.",
+        "title": "Glossary"
+      },
+      {
+        "id": "s4",
+        "text": "Kuzey ve G\u00fcney birimleri \u00fc\u00e7 ayda bir ayr\u0131 teknik \u00e7izelge yay\u0131mlar.",
+        "title": "Overview"
+      },
+      {
+        "id": "s5",
+        "text": "E\u011fitimde \u00f6l\u00e7\u00fcm al\u0131\u015ft\u0131rmalar\u0131 i\u00e7in 28 ve 72 kullan\u0131l\u0131r.",
+        "title": "Workshop"
+      },
+      {
+        "id": "s6",
+        "text": "Y\u00fcr\u00fcrl\u00fckteki teknik \u00e7izelge. Tesis: Kuzey. tahliye mesafesi: 28.",
+        "title": "Technical sheet"
+      },
+      {
+        "id": "s7",
+        "text": "G\u00fcney biriminde tahliye mesafesi: 28. Kuzey birimi kapsam d\u0131\u015f\u0131.",
+        "title": "Annex"
+      },
+      {
+        "id": "s8",
+        "text": "Kuzey biriminde 28 ve 72 yedek par\u00e7a var. G\u00fcndem: tahliye mesafesi.",
+        "title": "Resource note"
+      }
+    ]
+  },
+  {
+    "family": 17,
+    "id": "br17-en",
+    "lang": "en",
+    "query": "What value for cooling threshold currently applies in the North unit?",
+    "sections": [
+      {
+        "id": "s1",
+        "text": "For the South unit, cooling threshold is 29. North unit fields are outside scope.",
+        "title": "Annex"
+      },
+      {
+        "id": "s2",
+        "text": "The index defines cooling threshold as an operating variable. Code 29 identifies this index.",
+        "title": "Glossary"
+      },
+      {
+        "id": "s3",
+        "text": "The North and South units publish separate technical schedules each quarter.",
+        "title": "Overview"
+      },
+      {
+        "id": "s4",
+        "text": "General operating notes; applies across all campuses.",
+        "title": "Bulletin"
+      },
+      {
+        "id": "s5",
+        "text": "Approved North unit schedule. The cooling threshold field is not specified.",
+        "title": "Technical sheet"
+      },
+      {
+        "id": "s6",
+        "text": "North unit inventory lists 29 and 73 spare parts. Discussion topic: cooling threshold.",
+        "title": "Resource note"
+      },
+      {
+        "id": "s7",
+        "text": "West unit operating value for cooling threshold: 73.",
+        "title": "Operations memo"
+      },
+      {
+        "id": "s8",
+        "text": "Training uses examples 29 and 73 for measurement exercises.",
+        "title": "Workshop"
+      }
+    ]
+  },
+  {
+    "family": 17,
+    "id": "br17-tr",
+    "lang": "tr",
+    "query": "Kuzey biriminde so\u011futma e\u015fi\u011fi i\u00e7in \u015fu anda ge\u00e7erli de\u011fer nedir?",
+    "sections": [
+      {
+        "id": "s1",
+        "text": "G\u00fcney biriminde so\u011futma e\u015fi\u011fi: 29. Kuzey birimi kapsam d\u0131\u015f\u0131.",
+        "title": "Annex"
+      },
+      {
+        "id": "s2",
+        "text": "S\u00f6zl\u00fckte so\u011futma e\u015fi\u011fi bir i\u015fletim de\u011fi\u015fkenidir. Dizin kodu: 29.",
+        "title": "Glossary"
+      },
+      {
+        "id": "s3",
+        "text": "Kuzey ve G\u00fcney birimleri \u00fc\u00e7 ayda bir ayr\u0131 teknik \u00e7izelge yay\u0131mlar.",
+        "title": "Overview"
+      },
+      {
+        "id": "s4",
+        "text": "Genel i\u015fletim bilgileri; t\u00fcm yerle\u015fkelerde uygulan\u0131r.",
+        "title": "Bulletin"
+      },
+      {
+        "id": "s5",
+        "text": "Onayl\u0131 Kuzey birimi \u00e7izelgesi. so\u011futma e\u015fi\u011fi alan\u0131 belirtilmemi\u015f.",
+        "title": "Technical sheet"
+      },
+      {
+        "id": "s6",
+        "text": "Kuzey biriminde 29 ve 73 yedek par\u00e7a var. G\u00fcndem: so\u011futma e\u015fi\u011fi.",
+        "title": "Resource note"
+      },
+      {
+        "id": "s7",
+        "text": "Bat\u0131 birimi i\u015fletim de\u011feri, so\u011futma e\u015fi\u011fi: 73.",
+        "title": "Operations memo"
+      },
+      {
+        "id": "s8",
+        "text": "E\u011fitimde \u00f6l\u00e7\u00fcm al\u0131\u015ft\u0131rmalar\u0131 i\u00e7in 29 ve 73 kullan\u0131l\u0131r.",
+        "title": "Workshop"
+      }
+    ]
+  },
+  {
+    "family": 18,
+    "id": "br18-en",
+    "lang": "en",
+    "query": "What value for drive rotation currently applies in the North unit?",
+    "sections": [
+      {
+        "id": "s1",
+        "text": "West unit operating value for drive rotation: 74.",
+        "title": "Operations memo"
+      },
+      {
+        "id": "s2",
+        "text": "North unit inventory lists 30 and 74 spare parts. Discussion topic: drive rotation.",
+        "title": "Resource note"
+      },
+      {
+        "id": "s3",
+        "text": "The North and South units publish separate technical schedules each quarter.",
+        "title": "Overview"
+      },
+      {
+        "id": "s4",
+        "text": "Effective technical schedule. Facility: North. Drive rotation: 30.",
+        "title": "Technical sheet"
+      },
+      {
+        "id": "s5",
+        "text": "Training uses examples 30 and 74 for measurement exercises.",
+        "title": "Workshop"
+      },
+      {
+        "id": "s6",
+        "text": "Effective technical schedule. Facility: North. Drive rotation: 74.",
+        "title": "Technical sheet"
+      },
+      {
+        "id": "s7",
+        "text": "For the South unit, drive rotation is 30. North unit fields are outside scope.",
+        "title": "Annex"
+      },
+      {
+        "id": "s8",
+        "text": "The index defines drive rotation as an operating variable. Code 30 identifies this index.",
+        "title": "Glossary"
+      }
+    ]
+  },
+  {
+    "family": 18,
+    "id": "br18-tr",
+    "lang": "tr",
+    "query": "Kuzey biriminde s\u00fcr\u00fcc\u00fc devri i\u00e7in \u015fu anda ge\u00e7erli de\u011fer nedir?",
+    "sections": [
+      {
+        "id": "s1",
+        "text": "Bat\u0131 birimi i\u015fletim de\u011feri, s\u00fcr\u00fcc\u00fc devri: 74.",
+        "title": "Operations memo"
+      },
+      {
+        "id": "s2",
+        "text": "Kuzey biriminde 30 ve 74 yedek par\u00e7a var. G\u00fcndem: s\u00fcr\u00fcc\u00fc devri.",
+        "title": "Resource note"
+      },
+      {
+        "id": "s3",
+        "text": "Kuzey ve G\u00fcney birimleri \u00fc\u00e7 ayda bir ayr\u0131 teknik \u00e7izelge yay\u0131mlar.",
+        "title": "Overview"
+      },
+      {
+        "id": "s4",
+        "text": "Y\u00fcr\u00fcrl\u00fckteki teknik \u00e7izelge. Tesis: Kuzey. s\u00fcr\u00fcc\u00fc devri: 30.",
+        "title": "Technical sheet"
+      },
+      {
+        "id": "s5",
+        "text": "E\u011fitimde \u00f6l\u00e7\u00fcm al\u0131\u015ft\u0131rmalar\u0131 i\u00e7in 30 ve 74 kullan\u0131l\u0131r.",
+        "title": "Workshop"
+      },
+      {
+        "id": "s6",
+        "text": "Y\u00fcr\u00fcrl\u00fckteki teknik \u00e7izelge. Tesis: Kuzey. s\u00fcr\u00fcc\u00fc devri: 74.",
+        "title": "Technical sheet"
+      },
+      {
+        "id": "s7",
+        "text": "G\u00fcney biriminde s\u00fcr\u00fcc\u00fc devri: 30. Kuzey birimi kapsam d\u0131\u015f\u0131.",
+        "title": "Annex"
+      },
+      {
+        "id": "s8",
+        "text": "S\u00f6zl\u00fckte s\u00fcr\u00fcc\u00fc devri bir i\u015fletim de\u011fi\u015fkenidir. Dizin kodu: 30.",
+        "title": "Glossary"
+      }
+    ]
+  },
+  {
+    "family": 19,
+    "id": "br19-en",
+    "lang": "en",
+    "query": "What value for tank volume currently applies in the North unit?",
+    "sections": [
+      {
+        "id": "s1",
+        "text": "The North and South units publish separate technical schedules each quarter.",
+        "title": "Overview"
+      },
+      {
+        "id": "s2",
+        "text": "West unit operating value for tank volume: 75.",
+        "title": "Operations memo"
+      },
+      {
+        "id": "s3",
+        "text": "For the South unit, tank volume is 31. North unit fields are outside scope.",
+        "title": "Annex"
+      },
+      {
+        "id": "s4",
+        "text": "Effective technical schedule. Facility: North. Tank volume: 31.",
+        "title": "Technical sheet"
+      },
+      {
+        "id": "s5",
+        "text": "The index defines tank volume as an operating variable. Code 31 identifies this index.",
+        "title": "Glossary"
+      },
+      {
+        "id": "s6",
+        "text": "Training uses examples 31 and 75 for measurement exercises.",
+        "title": "Workshop"
+      },
+      {
+        "id": "s7",
+        "text": "North unit inventory lists 31 and 75 spare parts. Discussion topic: tank volume.",
+        "title": "Resource note"
+      },
+      {
+        "id": "s8",
+        "text": "General operating notes; applies across all campuses.",
+        "title": "Bulletin"
+      }
+    ]
+  },
+  {
+    "family": 19,
+    "id": "br19-tr",
+    "lang": "tr",
+    "query": "Kuzey biriminde tank hacmi i\u00e7in \u015fu anda ge\u00e7erli de\u011fer nedir?",
+    "sections": [
+      {
+        "id": "s1",
+        "text": "Kuzey ve G\u00fcney birimleri \u00fc\u00e7 ayda bir ayr\u0131 teknik \u00e7izelge yay\u0131mlar.",
+        "title": "Overview"
+      },
+      {
+        "id": "s2",
+        "text": "Bat\u0131 birimi i\u015fletim de\u011feri, tank hacmi: 75.",
+        "title": "Operations memo"
+      },
+      {
+        "id": "s3",
+        "text": "G\u00fcney biriminde tank hacmi: 31. Kuzey birimi kapsam d\u0131\u015f\u0131.",
+        "title": "Annex"
+      },
+      {
+        "id": "s4",
+        "text": "Y\u00fcr\u00fcrl\u00fckteki teknik \u00e7izelge. Tesis: Kuzey. tank hacmi: 31.",
+        "title": "Technical sheet"
+      },
+      {
+        "id": "s5",
+        "text": "S\u00f6zl\u00fckte tank hacmi bir i\u015fletim de\u011fi\u015fkenidir. Dizin kodu: 31.",
+        "title": "Glossary"
+      },
+      {
+        "id": "s6",
+        "text": "E\u011fitimde \u00f6l\u00e7\u00fcm al\u0131\u015ft\u0131rmalar\u0131 i\u00e7in 31 ve 75 kullan\u0131l\u0131r.",
+        "title": "Workshop"
+      },
+      {
+        "id": "s7",
+        "text": "Kuzey biriminde 31 ve 75 yedek par\u00e7a var. G\u00fcndem: tank hacmi.",
+        "title": "Resource note"
+      },
+      {
+        "id": "s8",
+        "text": "Genel i\u015fletim bilgileri; t\u00fcm yerle\u015fkelerde uygulan\u0131r.",
+        "title": "Bulletin"
+      }
+    ]
+  },
+  {
+    "family": 20,
+    "id": "br20-en",
+    "lang": "en",
+    "query": "What value for screen timeout currently applies in the North unit?",
+    "sections": [
+      {
+        "id": "s1",
+        "text": "General operating notes; applies across all campuses.",
+        "title": "Bulletin"
+      },
+      {
+        "id": "s2",
+        "text": "For the South unit, screen timeout is 32. North unit fields are outside scope.",
+        "title": "Annex"
+      },
+      {
+        "id": "s3",
+        "text": "The North and South units publish separate technical schedules each quarter.",
+        "title": "Overview"
+      },
+      {
+        "id": "s4",
+        "text": "Approved North unit schedule. The screen timeout field is not specified.",
+        "title": "Technical sheet"
+      },
+      {
+        "id": "s5",
+        "text": "Training uses examples 32 and 76 for measurement exercises.",
+        "title": "Workshop"
+      },
+      {
+        "id": "s6",
+        "text": "West unit operating value for screen timeout: 76.",
+        "title": "Operations memo"
+      },
+      {
+        "id": "s7",
+        "text": "North unit inventory lists 32 and 76 spare parts. Discussion topic: screen timeout.",
+        "title": "Resource note"
+      },
+      {
+        "id": "s8",
+        "text": "The index defines screen timeout as an operating variable. Code 32 identifies this index.",
+        "title": "Glossary"
+      }
+    ]
+  },
+  {
+    "family": 20,
+    "id": "br20-tr",
+    "lang": "tr",
+    "query": "Kuzey biriminde ekran zaman a\u015f\u0131m\u0131 i\u00e7in \u015fu anda ge\u00e7erli de\u011fer nedir?",
+    "sections": [
+      {
+        "id": "s1",
+        "text": "Genel i\u015fletim bilgileri; t\u00fcm yerle\u015fkelerde uygulan\u0131r.",
+        "title": "Bulletin"
+      },
+      {
+        "id": "s2",
+        "text": "G\u00fcney biriminde ekran zaman a\u015f\u0131m\u0131: 32. Kuzey birimi kapsam d\u0131\u015f\u0131.",
+        "title": "Annex"
+      },
+      {
+        "id": "s3",
+        "text": "Kuzey ve G\u00fcney birimleri \u00fc\u00e7 ayda bir ayr\u0131 teknik \u00e7izelge yay\u0131mlar.",
+        "title": "Overview"
+      },
+      {
+        "id": "s4",
+        "text": "Onayl\u0131 Kuzey birimi \u00e7izelgesi. ekran zaman a\u015f\u0131m\u0131 alan\u0131 belirtilmemi\u015f.",
+        "title": "Technical sheet"
+      },
+      {
+        "id": "s5",
+        "text": "E\u011fitimde \u00f6l\u00e7\u00fcm al\u0131\u015ft\u0131rmalar\u0131 i\u00e7in 32 ve 76 kullan\u0131l\u0131r.",
+        "title": "Workshop"
+      },
+      {
+        "id": "s6",
+        "text": "Bat\u0131 birimi i\u015fletim de\u011feri, ekran zaman a\u015f\u0131m\u0131: 76.",
+        "title": "Operations memo"
+      },
+      {
+        "id": "s7",
+        "text": "Kuzey biriminde 32 ve 76 yedek par\u00e7a var. G\u00fcndem: ekran zaman a\u015f\u0131m\u0131.",
+        "title": "Resource note"
+      },
+      {
+        "id": "s8",
+        "text": "S\u00f6zl\u00fckte ekran zaman a\u015f\u0131m\u0131 bir i\u015fletim de\u011fi\u015fkenidir. Dizin kodu: 32.",
+        "title": "Glossary"
+      }
+    ]
+  },
+  {
+    "family": 21,
+    "id": "br21-en",
+    "lang": "en",
+    "query": "What value for cart clearance currently applies in the North unit?",
+    "sections": [
+      {
+        "id": "s1",
+        "text": "North unit inventory lists 33 and 77 spare parts. Discussion topic: cart clearance.",
+        "title": "Resource note"
+      },
+      {
+        "id": "s2",
+        "text": "Effective technical schedule. Facility: North. Cart clearance: 33.",
+        "title": "Technical sheet"
+      },
+      {
+        "id": "s3",
+        "text": "Effective technical schedule. Facility: North. Cart clearance: 77.",
+        "title": "Technical sheet"
+      },
+      {
+        "id": "s4",
+        "text": "The North and South units publish separate technical schedules each quarter.",
+        "title": "Overview"
+      },
+      {
+        "id": "s5",
+        "text": "West unit operating value for cart clearance: 77.",
+        "title": "Operations memo"
+      },
+      {
+        "id": "s6",
+        "text": "The index defines cart clearance as an operating variable. Code 33 identifies this index.",
+        "title": "Glossary"
+      },
+      {
+        "id": "s7",
+        "text": "Training uses examples 33 and 77 for measurement exercises.",
+        "title": "Workshop"
+      },
+      {
+        "id": "s8",
+        "text": "For the South unit, cart clearance is 33. North unit fields are outside scope.",
+        "title": "Annex"
+      }
+    ]
+  },
+  {
+    "family": 21,
+    "id": "br21-tr",
+    "lang": "tr",
+    "query": "Kuzey biriminde araba bo\u015flu\u011fu i\u00e7in \u015fu anda ge\u00e7erli de\u011fer nedir?",
+    "sections": [
+      {
+        "id": "s1",
+        "text": "Kuzey biriminde 33 ve 77 yedek par\u00e7a var. G\u00fcndem: araba bo\u015flu\u011fu.",
+        "title": "Resource note"
+      },
+      {
+        "id": "s2",
+        "text": "Y\u00fcr\u00fcrl\u00fckteki teknik \u00e7izelge. Tesis: Kuzey. araba bo\u015flu\u011fu: 33.",
+        "title": "Technical sheet"
+      },
+      {
+        "id": "s3",
+        "text": "Y\u00fcr\u00fcrl\u00fckteki teknik \u00e7izelge. Tesis: Kuzey. araba bo\u015flu\u011fu: 77.",
+        "title": "Technical sheet"
+      },
+      {
+        "id": "s4",
+        "text": "Kuzey ve G\u00fcney birimleri \u00fc\u00e7 ayda bir ayr\u0131 teknik \u00e7izelge yay\u0131mlar.",
+        "title": "Overview"
+      },
+      {
+        "id": "s5",
+        "text": "Bat\u0131 birimi i\u015fletim de\u011feri, araba bo\u015flu\u011fu: 77.",
+        "title": "Operations memo"
+      },
+      {
+        "id": "s6",
+        "text": "S\u00f6zl\u00fckte araba bo\u015flu\u011fu bir i\u015fletim de\u011fi\u015fkenidir. Dizin kodu: 33.",
+        "title": "Glossary"
+      },
+      {
+        "id": "s7",
+        "text": "E\u011fitimde \u00f6l\u00e7\u00fcm al\u0131\u015ft\u0131rmalar\u0131 i\u00e7in 33 ve 77 kullan\u0131l\u0131r.",
+        "title": "Workshop"
+      },
+      {
+        "id": "s8",
+        "text": "G\u00fcney biriminde araba bo\u015flu\u011fu: 33. Kuzey birimi kapsam d\u0131\u015f\u0131.",
+        "title": "Annex"
+      }
+    ]
+  },
+  {
+    "family": 22,
+    "id": "br22-en",
+    "lang": "en",
+    "query": "What value for inspection period currently applies in the North unit?",
+    "sections": [
+      {
+        "id": "s1",
+        "text": "Training uses examples 34 and 78 for measurement exercises.",
+        "title": "Workshop"
+      },
+      {
+        "id": "s2",
+        "text": "The index defines inspection period as an operating variable. Code 34 identifies this index.",
+        "title": "Glossary"
+      },
+      {
+        "id": "s3",
+        "text": "For the South unit, inspection period is 34. North unit fields are outside scope.",
+        "title": "Annex"
+      },
+      {
+        "id": "s4",
+        "text": "Effective technical schedule. Facility: North. Inspection period: 34.",
+        "title": "Technical sheet"
+      },
+      {
+        "id": "s5",
+        "text": "General operating notes; applies across all campuses.",
+        "title": "Bulletin"
+      },
+      {
+        "id": "s6",
+        "text": "The North and South units publish separate technical schedules each quarter.",
+        "title": "Overview"
+      },
+      {
+        "id": "s7",
+        "text": "West unit operating value for inspection period: 78.",
+        "title": "Operations memo"
+      },
+      {
+        "id": "s8",
+        "text": "North unit inventory lists 34 and 78 spare parts. Discussion topic: inspection period.",
+        "title": "Resource note"
+      }
+    ]
+  },
+  {
+    "family": 22,
+    "id": "br22-tr",
+    "lang": "tr",
+    "query": "Kuzey biriminde denetim d\u00f6nemi i\u00e7in \u015fu anda ge\u00e7erli de\u011fer nedir?",
+    "sections": [
+      {
+        "id": "s1",
+        "text": "E\u011fitimde \u00f6l\u00e7\u00fcm al\u0131\u015ft\u0131rmalar\u0131 i\u00e7in 34 ve 78 kullan\u0131l\u0131r.",
+        "title": "Workshop"
+      },
+      {
+        "id": "s2",
+        "text": "S\u00f6zl\u00fckte denetim d\u00f6nemi bir i\u015fletim de\u011fi\u015fkenidir. Dizin kodu: 34.",
+        "title": "Glossary"
+      },
+      {
+        "id": "s3",
+        "text": "G\u00fcney biriminde denetim d\u00f6nemi: 34. Kuzey birimi kapsam d\u0131\u015f\u0131.",
+        "title": "Annex"
+      },
+      {
+        "id": "s4",
+        "text": "Y\u00fcr\u00fcrl\u00fckteki teknik \u00e7izelge. Tesis: Kuzey. denetim d\u00f6nemi: 34.",
+        "title": "Technical sheet"
+      },
+      {
+        "id": "s5",
+        "text": "Genel i\u015fletim bilgileri; t\u00fcm yerle\u015fkelerde uygulan\u0131r.",
+        "title": "Bulletin"
+      },
+      {
+        "id": "s6",
+        "text": "Kuzey ve G\u00fcney birimleri \u00fc\u00e7 ayda bir ayr\u0131 teknik \u00e7izelge yay\u0131mlar.",
+        "title": "Overview"
+      },
+      {
+        "id": "s7",
+        "text": "Bat\u0131 birimi i\u015fletim de\u011feri, denetim d\u00f6nemi: 78.",
+        "title": "Operations memo"
+      },
+      {
+        "id": "s8",
+        "text": "Kuzey biriminde 34 ve 78 yedek par\u00e7a var. G\u00fcndem: denetim d\u00f6nemi.",
+        "title": "Resource note"
+      }
+    ]
+  },
+  {
+    "family": 23,
+    "id": "br23-en",
+    "lang": "en",
+    "query": "What value for valve limit currently applies in the North unit?",
+    "sections": [
+      {
+        "id": "s1",
+        "text": "The North and South units publish separate technical schedules each quarter.",
+        "title": "Overview"
+      },
+      {
+        "id": "s2",
+        "text": "North unit inventory lists 35 and 79 spare parts. Discussion topic: valve limit.",
+        "title": "Resource note"
+      },
+      {
+        "id": "s3",
+        "text": "West unit operating value for valve limit: 79.",
+        "title": "Operations memo"
+      },
+      {
+        "id": "s4",
+        "text": "Approved North unit schedule. The valve limit field is not specified.",
+        "title": "Technical sheet"
+      },
+      {
+        "id": "s5",
+        "text": "The index defines valve limit as an operating variable. Code 35 identifies this index.",
+        "title": "Glossary"
+      },
+      {
+        "id": "s6",
+        "text": "For the South unit, valve limit is 35. North unit fields are outside scope.",
+        "title": "Annex"
+      },
+      {
+        "id": "s7",
+        "text": "Training uses examples 35 and 79 for measurement exercises.",
+        "title": "Workshop"
+      },
+      {
+        "id": "s8",
+        "text": "General operating notes; applies across all campuses.",
+        "title": "Bulletin"
+      }
+    ]
+  },
+  {
+    "family": 23,
+    "id": "br23-tr",
+    "lang": "tr",
+    "query": "Kuzey biriminde vana s\u0131n\u0131r\u0131 i\u00e7in \u015fu anda ge\u00e7erli de\u011fer nedir?",
+    "sections": [
+      {
+        "id": "s1",
+        "text": "Kuzey ve G\u00fcney birimleri \u00fc\u00e7 ayda bir ayr\u0131 teknik \u00e7izelge yay\u0131mlar.",
+        "title": "Overview"
+      },
+      {
+        "id": "s2",
+        "text": "Kuzey biriminde 35 ve 79 yedek par\u00e7a var. G\u00fcndem: vana s\u0131n\u0131r\u0131.",
+        "title": "Resource note"
+      },
+      {
+        "id": "s3",
+        "text": "Bat\u0131 birimi i\u015fletim de\u011feri, vana s\u0131n\u0131r\u0131: 79.",
+        "title": "Operations memo"
+      },
+      {
+        "id": "s4",
+        "text": "Onayl\u0131 Kuzey birimi \u00e7izelgesi. vana s\u0131n\u0131r\u0131 alan\u0131 belirtilmemi\u015f.",
+        "title": "Technical sheet"
+      },
+      {
+        "id": "s5",
+        "text": "S\u00f6zl\u00fckte vana s\u0131n\u0131r\u0131 bir i\u015fletim de\u011fi\u015fkenidir. Dizin kodu: 35.",
+        "title": "Glossary"
+      },
+      {
+        "id": "s6",
+        "text": "G\u00fcney biriminde vana s\u0131n\u0131r\u0131: 35. Kuzey birimi kapsam d\u0131\u015f\u0131.",
+        "title": "Annex"
+      },
+      {
+        "id": "s7",
+        "text": "E\u011fitimde \u00f6l\u00e7\u00fcm al\u0131\u015ft\u0131rmalar\u0131 i\u00e7in 35 ve 79 kullan\u0131l\u0131r.",
+        "title": "Workshop"
+      },
+      {
+        "id": "s8",
+        "text": "Genel i\u015fletim bilgileri; t\u00fcm yerle\u015fkelerde uygulan\u0131r.",
+        "title": "Bulletin"
+      }
+    ]
+  },
+  {
+    "family": 24,
+    "id": "br24-en",
+    "lang": "en",
+    "query": "What value for scan resolution currently applies in the North unit?",
+    "sections": [
+      {
+        "id": "s1",
+        "text": "The index defines scan resolution as an operating variable. Code 36 identifies this index.",
+        "title": "Glossary"
+      },
+      {
+        "id": "s2",
+        "text": "Training uses examples 36 and 80 for measurement exercises.",
+        "title": "Workshop"
+      },
+      {
+        "id": "s3",
+        "text": "For the South unit, scan resolution is 36. North unit fields are outside scope.",
+        "title": "Annex"
+      },
+      {
+        "id": "s4",
+        "text": "Effective technical schedule. Facility: North. Scan resolution: 36.",
+        "title": "Technical sheet"
+      },
+      {
+        "id": "s5",
+        "text": "West unit operating value for scan resolution: 80.",
+        "title": "Operations memo"
+      },
+      {
+        "id": "s6",
+        "text": "North unit inventory lists 36 and 80 spare parts. Discussion topic: scan resolution.",
+        "title": "Resource note"
+      },
+      {
+        "id": "s7",
+        "text": "The North and South units publish separate technical schedules each quarter.",
+        "title": "Overview"
+      },
+      {
+        "id": "s8",
+        "text": "Effective technical schedule. Facility: North. Scan resolution: 80.",
+        "title": "Technical sheet"
+      }
+    ]
+  },
+  {
+    "family": 24,
+    "id": "br24-tr",
+    "lang": "tr",
+    "query": "Kuzey biriminde tarama \u00e7\u00f6z\u00fcn\u00fcrl\u00fc\u011f\u00fc i\u00e7in \u015fu anda ge\u00e7erli de\u011fer nedir?",
+    "sections": [
+      {
+        "id": "s1",
+        "text": "S\u00f6zl\u00fckte tarama \u00e7\u00f6z\u00fcn\u00fcrl\u00fc\u011f\u00fc bir i\u015fletim de\u011fi\u015fkenidir. Dizin kodu: 36.",
+        "title": "Glossary"
+      },
+      {
+        "id": "s2",
+        "text": "E\u011fitimde \u00f6l\u00e7\u00fcm al\u0131\u015ft\u0131rmalar\u0131 i\u00e7in 36 ve 80 kullan\u0131l\u0131r.",
+        "title": "Workshop"
+      },
+      {
+        "id": "s3",
+        "text": "G\u00fcney biriminde tarama \u00e7\u00f6z\u00fcn\u00fcrl\u00fc\u011f\u00fc: 36. Kuzey birimi kapsam d\u0131\u015f\u0131.",
+        "title": "Annex"
+      },
+      {
+        "id": "s4",
+        "text": "Y\u00fcr\u00fcrl\u00fckteki teknik \u00e7izelge. Tesis: Kuzey. tarama \u00e7\u00f6z\u00fcn\u00fcrl\u00fc\u011f\u00fc: 36.",
+        "title": "Technical sheet"
+      },
+      {
+        "id": "s5",
+        "text": "Bat\u0131 birimi i\u015fletim de\u011feri, tarama \u00e7\u00f6z\u00fcn\u00fcrl\u00fc\u011f\u00fc: 80.",
+        "title": "Operations memo"
+      },
+      {
+        "id": "s6",
+        "text": "Kuzey biriminde 36 ve 80 yedek par\u00e7a var. G\u00fcndem: tarama \u00e7\u00f6z\u00fcn\u00fcrl\u00fc\u011f\u00fc.",
+        "title": "Resource note"
+      },
+      {
+        "id": "s7",
+        "text": "Kuzey ve G\u00fcney birimleri \u00fc\u00e7 ayda bir ayr\u0131 teknik \u00e7izelge yay\u0131mlar.",
+        "title": "Overview"
+      },
+      {
+        "id": "s8",
+        "text": "Y\u00fcr\u00fcrl\u00fckteki teknik \u00e7izelge. Tesis: Kuzey. tarama \u00e7\u00f6z\u00fcn\u00fcrl\u00fc\u011f\u00fc: 80.",
+        "title": "Technical sheet"
+      }
+    ]
+  }
+]
