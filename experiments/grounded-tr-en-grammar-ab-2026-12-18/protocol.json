@@ -1,0 +1,25 @@
+{
+  "backend": "llama.cpp Vulkan RX 6700 XT",
+  "context": 3072,
+  "design": "12 fresh families; four each unique, absent and conflict; paired languages and arms; same prompts and generation settings except GBNF.",
+  "grammar": {
+    "en": "root ::= \"DV-\" [0-9] [0-9] [0-9] [0-9] | \"NO INFORMATION\" | \"CONFLICT\"",
+    "tr": "root ::= \"DV-\" [0-9] [0-9] [0-9] [0-9] | \"BİLGİ YOK\" | \"ÇELİŞKİ\""
+  },
+  "hypothesis": "Constrained decoding improves shape but does not verify evidence. Separate format validity, exact answer, narrowly normalized content and valid-shaped wrong answer.",
+  "model": "Qwen3 8B Base Q4_K_M",
+  "parameters": {
+    "cache_prompt": false,
+    "n_predict": 24,
+    "seed": 42,
+    "stop": [
+      "\n"
+    ],
+    "stream": true,
+    "temperature": 0
+  },
+  "plan_sha": "a3682be6d89196d197da416755c67e2eaa1ab54c27752b0958277a6b0b61fc87",
+  "runner_sha": "c8dd10793faa515cd5cb36c49102850765b9f6a41aac47791950256968f6f527",
+  "runtime": "5303dd9",
+  "slots": 1
+}

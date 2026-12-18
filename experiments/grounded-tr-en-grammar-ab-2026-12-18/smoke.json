@@ -1,0 +1,9 @@
+{
+  "cache_tokens": 0,
+  "decode_tps": 31.079065141720537,
+  "input_tokens": 10,
+  "latency_ms": 209.77089999360032,
+  "output_tokens": 4,
+  "response": "SMOKE",
+  "ttft_ms": 112.94610000913963
+}

@@ -1,0 +1,482 @@
+[
+  {
+    "cache_tokens": 0,
+    "decode_tps": 57.8742777772419,
+    "id": "g10-tr-prompt_only",
+    "input_tokens": 116,
+    "latency_ms": 332.82099998905323,
+    "output_tokens": 7,
+    "response": "BİLGİ YOK",
+    "ttft_ms": 229.0740999742411
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 58.48865320127895,
+    "id": "g03-tr-grammar",
+    "input_tokens": 119,
+    "latency_ms": 348.5907999856863,
+    "output_tokens": 7,
+    "response": "DV-4876",
+    "ttft_ms": 245.8129999868106
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 58.4977770844708,
+    "id": "g06-tr-grammar",
+    "input_tokens": 119,
+    "latency_ms": 368.9926999795716,
+    "output_tokens": 7,
+    "response": "DV-6745",
+    "ttft_ms": 266.36759997927584
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 58.189435707947226,
+    "id": "g11-tr-prompt_only",
+    "input_tokens": 136,
+    "latency_ms": 354.1352000029292,
+    "output_tokens": 5,
+    "response": "ÇELİŞKİ",
+    "ttft_ms": 285.0488999974914
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 55.71030640668524,
+    "id": "g01-en-prompt_only",
+    "input_tokens": 86,
+    "latency_ms": 248.17859998438507,
+    "output_tokens": 3,
+    "response": "NO INFORMATION",
+    "ttft_ms": 212.07709997543134
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 58.631539859675186,
+    "id": "g04-tr-prompt_only",
+    "input_tokens": 116,
+    "latency_ms": 327.7098999824375,
+    "output_tokens": 7,
+    "response": "BİLGİ YOK",
+    "ttft_ms": 225.05949999322183
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 55.74136008918617,
+    "id": "g05-en-grammar",
+    "input_tokens": 99,
+    "latency_ms": 271.9278000004124,
+    "output_tokens": 3,
+    "response": "CONFLICT",
+    "ttft_ms": 235.87499998393469
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 58.03493703209332,
+    "id": "g06-tr-prompt_only",
+    "input_tokens": 119,
+    "latency_ms": 294.928900024388,
+    "output_tokens": 5,
+    "response": "ÇELİŞKİ",
+    "ttft_ms": 225.71690002223477
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 58.761887040065815,
+    "id": "g01-tr-prompt_only",
+    "input_tokens": 116,
+    "latency_ms": 328.4437999827787,
+    "output_tokens": 7,
+    "response": "BİLGİ YOK",
+    "ttft_ms": 226.1030999943614
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 55.38171849472489,
+    "id": "g11-en-grammar",
+    "input_tokens": 99,
+    "latency_ms": 288.1266000040341,
+    "output_tokens": 3,
+    "response": "CONFLICT",
+    "ttft_ms": 252.03340000007302
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 58.46756511825065,
+    "id": "g03-en-grammar",
+    "input_tokens": 86,
+    "latency_ms": 345.14399999170564,
+    "output_tokens": 7,
+    "response": "DV-4876",
+    "ttft_ms": 242.4211999750696
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 56.07424229680096,
+    "id": "g05-en-prompt_only",
+    "input_tokens": 99,
+    "latency_ms": 253.9396000211127,
+    "output_tokens": 3,
+    "response": "CONFLICT",
+    "ttft_ms": 217.96270000049844
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 56.23137335757531,
+    "id": "g00-en-prompt_only",
+    "input_tokens": 86,
+    "latency_ms": 319.4437999918591,
+    "output_tokens": 7,
+    "response": "DV-1505",
+    "ttft_ms": 212.59340000688098
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 57.21478430026318,
+    "id": "g01-tr-grammar",
+    "input_tokens": 116,
+    "latency_ms": 318.5498999955598,
+    "output_tokens": 5,
+    "response": "ÇELİŞKİ",
+    "ttft_ms": 248.46860000980087
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 58.18181818181819,
+    "id": "g09-en-grammar",
+    "input_tokens": 86,
+    "latency_ms": 330.9486000216566,
+    "output_tokens": 7,
+    "response": "DV-2596",
+    "ttft_ms": 227.68270000233315
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 58.52345327389952,
+    "id": "g05-tr-grammar",
+    "input_tokens": 136,
+    "latency_ms": 402.09129999857396,
+    "output_tokens": 7,
+    "response": "DV-1783",
+    "ttft_ms": 299.4380999880377
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 56.104653881039425,
+    "id": "g07-tr-prompt_only",
+    "input_tokens": 116,
+    "latency_ms": 347.6194000104442,
+    "output_tokens": 7,
+    "response": "BİLGİ YOK",
+    "ttft_ms": 240.33590001636185
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 56.43898240514723,
+    "id": "g03-tr-prompt_only",
+    "input_tokens": 119,
+    "latency_ms": 315.81199998618104,
+    "output_tokens": 5,
+    "response": "ÇELİŞKİ",
+    "ttft_ms": 244.7233999846503
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 56.42624384601278,
+    "id": "g02-tr-grammar",
+    "input_tokens": 136,
+    "latency_ms": 396.83889999287203,
+    "output_tokens": 5,
+    "response": "ÇELİŞKİ",
+    "ttft_ms": 325.8188999898266
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 56.39044745820058,
+    "id": "g09-en-prompt_only",
+    "input_tokens": 86,
+    "latency_ms": 263.2533999858424,
+    "output_tokens": 3,
+    "response": "CONFLICT",
+    "ttft_ms": 227.5622999877669
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 58.23037878861402,
+    "id": "g06-en-prompt_only",
+    "input_tokens": 86,
+    "latency_ms": 315.00830000732094,
+    "output_tokens": 7,
+    "response": "DV-6745",
+    "ttft_ms": 211.85830002650619
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 54.77201150212242,
+    "id": "g01-en-grammar",
+    "input_tokens": 86,
+    "latency_ms": 263.71510000899434,
+    "output_tokens": 3,
+    "response": "CONFLICT",
+    "ttft_ms": 227.03110001748428
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 58.120105197390416,
+    "id": "g08-tr-prompt_only",
+    "input_tokens": 136,
+    "latency_ms": 351.70949998428114,
+    "output_tokens": 5,
+    "response": "ÇELİŞKİ",
+    "ttft_ms": 282.6712999958545
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 58.11588307084326,
+    "id": "g05-tr-prompt_only",
+    "input_tokens": 136,
+    "latency_ms": 369.87119997502305,
+    "output_tokens": 5,
+    "response": "ÇELİŞKİ",
+    "ttft_ms": 300.89469999074936
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 57.49604714675866,
+    "id": "g00-tr-prompt_only",
+    "input_tokens": 119,
+    "latency_ms": 299.85899999155663,
+    "output_tokens": 5,
+    "response": "ÇELİŞKİ",
+    "ttft_ms": 230.03249999601394
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 55.77089317085414,
+    "id": "g10-en-grammar",
+    "input_tokens": 86,
+    "latency_ms": 265.71559999138117,
+    "output_tokens": 3,
+    "response": "CONFLICT",
+    "ttft_ms": 228.16169998259284
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 55.58798187831791,
+    "id": "g02-en-grammar",
+    "input_tokens": 99,
+    "latency_ms": 299.8197999841068,
+    "output_tokens": 3,
+    "response": "CONFLICT",
+    "ttft_ms": 263.75859999097884
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 50.824629615511675,
+    "id": "g10-en-prompt_only",
+    "input_tokens": 86,
+    "latency_ms": 249.9768999987282,
+    "output_tokens": 3,
+    "response": "NO INFORMATION",
+    "ttft_ms": 210.35700000356883
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 53.60924223336103,
+    "id": "g04-en-grammar",
+    "input_tokens": 86,
+    "latency_ms": 284.45939999073744,
+    "output_tokens": 3,
+    "response": "CONFLICT",
+    "ttft_ms": 246.91319998237304
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 54.037988706060354,
+    "id": "g07-en-grammar",
+    "input_tokens": 86,
+    "latency_ms": 291.6572999965865,
+    "output_tokens": 3,
+    "response": "CONFLICT",
+    "ttft_ms": 254.31409999146126
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 58.09393789758038,
+    "id": "g03-en-prompt_only",
+    "input_tokens": 86,
+    "latency_ms": 313.38149998919107,
+    "output_tokens": 7,
+    "response": "DV-4876",
+    "ttft_ms": 209.70959999249317
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 54.749520941691756,
+    "id": "g07-en-prompt_only",
+    "input_tokens": 86,
+    "latency_ms": 245.48589999903925,
+    "output_tokens": 3,
+    "response": "NO INFORMATION",
+    "ttft_ms": 208.74839997850358
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 56.219255094869986,
+    "id": "g08-en-prompt_only",
+    "input_tokens": 99,
+    "latency_ms": 254.03559999540448,
+    "output_tokens": 3,
+    "response": "CONFLICT",
+    "ttft_ms": 218.21099999942817
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 52.73149124657246,
+    "id": "g08-en-grammar",
+    "input_tokens": 99,
+    "latency_ms": 288.2592999958433,
+    "output_tokens": 3,
+    "response": "CONFLICT",
+    "ttft_ms": 250.1920000067912
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 54.15064710023285,
+    "id": "g04-en-prompt_only",
+    "input_tokens": 86,
+    "latency_ms": 246.19649999658577,
+    "output_tokens": 3,
+    "response": "NO INFORMATION",
+    "ttft_ms": 209.1311999829486
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 58.09731299927379,
+    "id": "g04-tr-grammar",
+    "input_tokens": 116,
+    "latency_ms": 312.52770000719465,
+    "output_tokens": 5,
+    "response": "ÇELİŞKİ",
+    "ttft_ms": 243.5473999939859
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 58.713010803193995,
+    "id": "g00-en-grammar",
+    "input_tokens": 86,
+    "latency_ms": 328.1181999773253,
+    "output_tokens": 7,
+    "response": "DV-1505",
+    "ttft_ms": 225.72709998348728
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 58.03998955280188,
+    "id": "g02-tr-prompt_only",
+    "input_tokens": 136,
+    "latency_ms": 353.8612999836914,
+    "output_tokens": 5,
+    "response": "ÇELİŞKİ",
+    "ttft_ms": 284.77050000219606
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 56.653211528928544,
+    "id": "g07-tr-grammar",
+    "input_tokens": 116,
+    "latency_ms": 313.4587999957148,
+    "output_tokens": 5,
+    "response": "ÇELİŞKİ",
+    "ttft_ms": 242.6446999888867
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 53.19054626691016,
+    "id": "g00-tr-grammar",
+    "input_tokens": 119,
+    "latency_ms": 377.47169999056496,
+    "output_tokens": 7,
+    "response": "DV-1505",
+    "ttft_ms": 264.32249997742474
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 56.51633322030067,
+    "id": "g02-en-prompt_only",
+    "input_tokens": 99,
+    "latency_ms": 253.61810001777485,
+    "output_tokens": 3,
+    "response": "CONFLICT",
+    "ttft_ms": 218.04100001463667
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 58.379956215032834,
+    "id": "g09-tr-grammar",
+    "input_tokens": 119,
+    "latency_ms": 346.0130999737885,
+    "output_tokens": 7,
+    "response": "DV-2596",
+    "ttft_ms": 243.149199988693
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 58.83737349964697,
+    "id": "g08-tr-grammar",
+    "input_tokens": 136,
+    "latency_ms": 400.44769999803975,
+    "output_tokens": 7,
+    "response": "DV-5679",
+    "ttft_ms": 298.31330000888556
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 57.863673185973845,
+    "id": "g09-tr-prompt_only",
+    "input_tokens": 119,
+    "latency_ms": 295.09940001298673,
+    "output_tokens": 5,
+    "response": "ÇELİŞKİ",
+    "ttft_ms": 225.65610002493486
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 51.42710208279763,
+    "id": "g11-en-prompt_only",
+    "input_tokens": 99,
+    "latency_ms": 260.6986000027973,
+    "output_tokens": 3,
+    "response": "CONFLICT",
+    "ttft_ms": 221.7194999975618
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 58.437953502868325,
+    "id": "g11-tr-grammar",
+    "input_tokens": 136,
+    "latency_ms": 404.9769999983255,
+    "output_tokens": 7,
+    "response": "DV-3752",
+    "ttft_ms": 302.05510000814684
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 58.38961443391269,
+    "id": "g06-en-grammar",
+    "input_tokens": 86,
+    "latency_ms": 352.25130000617355,
+    "output_tokens": 7,
+    "response": "DV-6745",
+    "ttft_ms": 249.3086000031326
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 57.73338721782807,
+    "id": "g10-tr-grammar",
+    "input_tokens": 116,
+    "latency_ms": 310.5121999979019,
+    "output_tokens": 5,
+    "response": "ÇELİŞKİ",
+    "ttft_ms": 240.9343000035733
+  }
+]

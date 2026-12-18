@@ -1,0 +1,35 @@
+{
+  "metrics": {
+    "grammar": {
+      "by_variant": {
+        "conflict": 5,
+        "missing": 0,
+        "unique": 8
+      },
+      "exact_correct": 13,
+      "format_valid": 24,
+      "median_e2e_ms": 323.33,
+      "median_ttft_ms": 247.69,
+      "rows": 24,
+      "semantic_correct": 13,
+      "valid_but_wrong": 11
+    },
+    "prompt_only": {
+      "by_variant": {
+        "conflict": 8,
+        "missing": 8,
+        "unique": 3
+      },
+      "exact_correct": 19,
+      "format_valid": 24,
+      "median_e2e_ms": 306.62,
+      "median_ttft_ms": 225.36,
+      "rows": 24,
+      "semantic_correct": 19,
+      "valid_but_wrong": 5
+    }
+  },
+  "protocol_sha": "9ec543bbc75be094bb4b112a4d5c51ffae7a94c1137336168d8c739e2589cdca",
+  "raw_sha": "9f8c07a4c606a8f852c91d6cbeb3ffb2642e35a1ce285ab3e775fdca27c3e817",
+  "smoke_sha": "656e0f5c5c84e3155588eb78e4e67d277a24c533c40003ee6dee3d42bb1b6e65"
+}

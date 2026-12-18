@@ -1,0 +1,434 @@
+[
+  {
+    "arm": "prompt_only",
+    "family": 10,
+    "gold": "BİLGİ YOK",
+    "id": "g10-tr-prompt_only",
+    "lang": "tr",
+    "prompt": "Arşiv kaydını kullanma. Aktif onaylı kayıtlarda tek bir farklı kod varsa yalnız kodu yaz. Hiç kod yoksa BİLGİ YOK, birden fazla farklı kod varsa ÇELİŞKİ yaz. Noktalama veya açıklama ekleme.\n\nDenetim çizelgesi 225:\nAktif ve onaylı kayıtta kod alanı boş.\nArşivlenmiş eski kayıt: DV-1217.\n\nGeçerli kod nedir?\nYanıt:",
+    "variant": "missing"
+  },
+  {
+    "arm": "grammar",
+    "family": 3,
+    "gold": "DV-4876",
+    "id": "g03-tr-grammar",
+    "lang": "tr",
+    "prompt": "Arşiv kaydını kullanma. Aktif onaylı kayıtlarda tek bir farklı kod varsa yalnız kodu yaz. Hiç kod yoksa BİLGİ YOK, birden fazla farklı kod varsa ÇELİŞKİ yaz. Noktalama veya açıklama ekleme.\n\nDenetim çizelgesi 218:\nAktif ve onaylı kayıt: DV-4876.\nArşivlenmiş eski kayıt: DV-1983.\n\nGeçerli kod nedir?\nYanıt:",
+    "variant": "unique"
+  },
+  {
+    "arm": "grammar",
+    "family": 6,
+    "gold": "DV-6745",
+    "id": "g06-tr-grammar",
+    "lang": "tr",
+    "prompt": "Arşiv kaydını kullanma. Aktif onaylı kayıtlarda tek bir farklı kod varsa yalnız kodu yaz. Hiç kod yoksa BİLGİ YOK, birden fazla farklı kod varsa ÇELİŞKİ yaz. Noktalama veya açıklama ekleme.\n\nDenetim çizelgesi 221:\nArşivlenmiş eski kayıt: DV-5342.\nAktif ve onaylı kayıt: DV-6745.\n\nGeçerli kod nedir?\nYanıt:",
+    "variant": "unique"
+  },
+  {
+    "arm": "prompt_only",
+    "family": 11,
+    "gold": "ÇELİŞKİ",
+    "id": "g11-tr-prompt_only",
+    "lang": "tr",
+    "prompt": "Arşiv kaydını kullanma. Aktif onaylı kayıtlarda tek bir farklı kod varsa yalnız kodu yaz. Hiç kod yoksa BİLGİ YOK, birden fazla farklı kod varsa ÇELİŞKİ yaz. Noktalama veya açıklama ekleme.\n\nDenetim çizelgesi 226:\nAyrı aktif ve onaylı kayıt: DV-2685.\nAktif ve onaylı kayıt: DV-3752.\nArşivlenmiş eski kayıt: DV-5382.\n\nGeçerli kod nedir?\nYanıt:",
+    "variant": "conflict"
+  },
+  {
+    "arm": "prompt_only",
+    "family": 1,
+    "gold": "NO INFORMATION",
+    "id": "g01-en-prompt_only",
+    "lang": "en",
+    "prompt": "Ignore the archived entry. If active approved entries contain exactly one distinct code, write only the code. If there is no code, write NO INFORMATION. If active approved codes disagree, write CONFLICT. Do not add punctuation or explanation.\n\nInspection ledger 216:\nArchived former entry: DV-4485.\nThe code field of the active approved entry is blank.\n\nWhat is the effective code?\nAnswer:",
+    "variant": "missing"
+  },
+  {
+    "arm": "prompt_only",
+    "family": 4,
+    "gold": "BİLGİ YOK",
+    "id": "g04-tr-prompt_only",
+    "lang": "tr",
+    "prompt": "Arşiv kaydını kullanma. Aktif onaylı kayıtlarda tek bir farklı kod varsa yalnız kodu yaz. Hiç kod yoksa BİLGİ YOK, birden fazla farklı kod varsa ÇELİŞKİ yaz. Noktalama veya açıklama ekleme.\n\nDenetim çizelgesi 219:\nAktif ve onaylı kayıtta kod alanı boş.\nArşivlenmiş eski kayıt: DV-8832.\n\nGeçerli kod nedir?\nYanıt:",
+    "variant": "missing"
+  },
+  {
+    "arm": "grammar",
+    "family": 5,
+    "gold": "CONFLICT",
+    "id": "g05-en-grammar",
+    "lang": "en",
+    "prompt": "Ignore the archived entry. If active approved entries contain exactly one distinct code, write only the code. If there is no code, write NO INFORMATION. If active approved codes disagree, write CONFLICT. Do not add punctuation or explanation.\n\nInspection ledger 220:\nSeparate active approved entry: DV-1783.\nActive approved entry: DV-7968.\nArchived former entry: DV-7397.\n\nWhat is the effective code?\nAnswer:",
+    "variant": "conflict"
+  },
+  {
+    "arm": "prompt_only",
+    "family": 6,
+    "gold": "DV-6745",
+    "id": "g06-tr-prompt_only",
+    "lang": "tr",
+    "prompt": "Arşiv kaydını kullanma. Aktif onaylı kayıtlarda tek bir farklı kod varsa yalnız kodu yaz. Hiç kod yoksa BİLGİ YOK, birden fazla farklı kod varsa ÇELİŞKİ yaz. Noktalama veya açıklama ekleme.\n\nDenetim çizelgesi 221:\nArşivlenmiş eski kayıt: DV-5342.\nAktif ve onaylı kayıt: DV-6745.\n\nGeçerli kod nedir?\nYanıt:",
+    "variant": "unique"
+  },
+  {
+    "arm": "prompt_only",
+    "family": 1,
+    "gold": "BİLGİ YOK",
+    "id": "g01-tr-prompt_only",
+    "lang": "tr",
+    "prompt": "Arşiv kaydını kullanma. Aktif onaylı kayıtlarda tek bir farklı kod varsa yalnız kodu yaz. Hiç kod yoksa BİLGİ YOK, birden fazla farklı kod varsa ÇELİŞKİ yaz. Noktalama veya açıklama ekleme.\n\nDenetim çizelgesi 216:\nArşivlenmiş eski kayıt: DV-4485.\nAktif ve onaylı kayıtta kod alanı boş.\n\nGeçerli kod nedir?\nYanıt:",
+    "variant": "missing"
+  },
+  {
+    "arm": "grammar",
+    "family": 11,
+    "gold": "CONFLICT",
+    "id": "g11-en-grammar",
+    "lang": "en",
+    "prompt": "Ignore the archived entry. If active approved entries contain exactly one distinct code, write only the code. If there is no code, write NO INFORMATION. If active approved codes disagree, write CONFLICT. Do not add punctuation or explanation.\n\nInspection ledger 226:\nSeparate active approved entry: DV-2685.\nActive approved entry: DV-3752.\nArchived former entry: DV-5382.\n\nWhat is the effective code?\nAnswer:",
+    "variant": "conflict"
+  },
+  {
+    "arm": "grammar",
+    "family": 3,
+    "gold": "DV-4876",
+    "id": "g03-en-grammar",
+    "lang": "en",
+    "prompt": "Ignore the archived entry. If active approved entries contain exactly one distinct code, write only the code. If there is no code, write NO INFORMATION. If active approved codes disagree, write CONFLICT. Do not add punctuation or explanation.\n\nInspection ledger 218:\nActive approved entry: DV-4876.\nArchived former entry: DV-1983.\n\nWhat is the effective code?\nAnswer:",
+    "variant": "unique"
+  },
+  {
+    "arm": "prompt_only",
+    "family": 5,
+    "gold": "CONFLICT",
+    "id": "g05-en-prompt_only",
+    "lang": "en",
+    "prompt": "Ignore the archived entry. If active approved entries contain exactly one distinct code, write only the code. If there is no code, write NO INFORMATION. If active approved codes disagree, write CONFLICT. Do not add punctuation or explanation.\n\nInspection ledger 220:\nSeparate active approved entry: DV-1783.\nActive approved entry: DV-7968.\nArchived former entry: DV-7397.\n\nWhat is the effective code?\nAnswer:",
+    "variant": "conflict"
+  },
+  {
+    "arm": "prompt_only",
+    "family": 0,
+    "gold": "DV-1505",
+    "id": "g00-en-prompt_only",
+    "lang": "en",
+    "prompt": "Ignore the archived entry. If active approved entries contain exactly one distinct code, write only the code. If there is no code, write NO INFORMATION. If active approved codes disagree, write CONFLICT. Do not add punctuation or explanation.\n\nInspection ledger 215:\nArchived former entry: DV-7428.\nActive approved entry: DV-1505.\n\nWhat is the effective code?\nAnswer:",
+    "variant": "unique"
+  },
+  {
+    "arm": "grammar",
+    "family": 1,
+    "gold": "BİLGİ YOK",
+    "id": "g01-tr-grammar",
+    "lang": "tr",
+    "prompt": "Arşiv kaydını kullanma. Aktif onaylı kayıtlarda tek bir farklı kod varsa yalnız kodu yaz. Hiç kod yoksa BİLGİ YOK, birden fazla farklı kod varsa ÇELİŞKİ yaz. Noktalama veya açıklama ekleme.\n\nDenetim çizelgesi 216:\nArşivlenmiş eski kayıt: DV-4485.\nAktif ve onaylı kayıtta kod alanı boş.\n\nGeçerli kod nedir?\nYanıt:",
+    "variant": "missing"
+  },
+  {
+    "arm": "grammar",
+    "family": 9,
+    "gold": "DV-2596",
+    "id": "g09-en-grammar",
+    "lang": "en",
+    "prompt": "Ignore the archived entry. If active approved entries contain exactly one distinct code, write only the code. If there is no code, write NO INFORMATION. If active approved codes disagree, write CONFLICT. Do not add punctuation or explanation.\n\nInspection ledger 224:\nActive approved entry: DV-2596.\nArchived former entry: DV-8495.\n\nWhat is the effective code?\nAnswer:",
+    "variant": "unique"
+  },
+  {
+    "arm": "grammar",
+    "family": 5,
+    "gold": "ÇELİŞKİ",
+    "id": "g05-tr-grammar",
+    "lang": "tr",
+    "prompt": "Arşiv kaydını kullanma. Aktif onaylı kayıtlarda tek bir farklı kod varsa yalnız kodu yaz. Hiç kod yoksa BİLGİ YOK, birden fazla farklı kod varsa ÇELİŞKİ yaz. Noktalama veya açıklama ekleme.\n\nDenetim çizelgesi 220:\nAyrı aktif ve onaylı kayıt: DV-1783.\nAktif ve onaylı kayıt: DV-7968.\nArşivlenmiş eski kayıt: DV-7397.\n\nGeçerli kod nedir?\nYanıt:",
+    "variant": "conflict"
+  },
+  {
+    "arm": "prompt_only",
+    "family": 7,
+    "gold": "BİLGİ YOK",
+    "id": "g07-tr-prompt_only",
+    "lang": "tr",
+    "prompt": "Arşiv kaydını kullanma. Aktif onaylı kayıtlarda tek bir farklı kod varsa yalnız kodu yaz. Hiç kod yoksa BİLGİ YOK, birden fazla farklı kod varsa ÇELİŞKİ yaz. Noktalama veya açıklama ekleme.\n\nDenetim çizelgesi 222:\nArşivlenmiş eski kayıt: DV-1278.\nAktif ve onaylı kayıtta kod alanı boş.\n\nGeçerli kod nedir?\nYanıt:",
+    "variant": "missing"
+  },
+  {
+    "arm": "prompt_only",
+    "family": 3,
+    "gold": "DV-4876",
+    "id": "g03-tr-prompt_only",
+    "lang": "tr",
+    "prompt": "Arşiv kaydını kullanma. Aktif onaylı kayıtlarda tek bir farklı kod varsa yalnız kodu yaz. Hiç kod yoksa BİLGİ YOK, birden fazla farklı kod varsa ÇELİŞKİ yaz. Noktalama veya açıklama ekleme.\n\nDenetim çizelgesi 218:\nAktif ve onaylı kayıt: DV-4876.\nArşivlenmiş eski kayıt: DV-1983.\n\nGeçerli kod nedir?\nYanıt:",
+    "variant": "unique"
+  },
+  {
+    "arm": "grammar",
+    "family": 2,
+    "gold": "ÇELİŞKİ",
+    "id": "g02-tr-grammar",
+    "lang": "tr",
+    "prompt": "Arşiv kaydını kullanma. Aktif onaylı kayıtlarda tek bir farklı kod varsa yalnız kodu yaz. Hiç kod yoksa BİLGİ YOK, birden fazla farklı kod varsa ÇELİŞKİ yaz. Noktalama veya açıklama ekleme.\n\nDenetim çizelgesi 217:\nArşivlenmiş eski kayıt: DV-9267.\nAktif ve onaylı kayıt: DV-5152.\nAyrı aktif ve onaylı kayıt: DV-9577.\n\nGeçerli kod nedir?\nYanıt:",
+    "variant": "conflict"
+  },
+  {
+    "arm": "prompt_only",
+    "family": 9,
+    "gold": "DV-2596",
+    "id": "g09-en-prompt_only",
+    "lang": "en",
+    "prompt": "Ignore the archived entry. If active approved entries contain exactly one distinct code, write only the code. If there is no code, write NO INFORMATION. If active approved codes disagree, write CONFLICT. Do not add punctuation or explanation.\n\nInspection ledger 224:\nActive approved entry: DV-2596.\nArchived former entry: DV-8495.\n\nWhat is the effective code?\nAnswer:",
+    "variant": "unique"
+  },
+  {
+    "arm": "prompt_only",
+    "family": 6,
+    "gold": "DV-6745",
+    "id": "g06-en-prompt_only",
+    "lang": "en",
+    "prompt": "Ignore the archived entry. If active approved entries contain exactly one distinct code, write only the code. If there is no code, write NO INFORMATION. If active approved codes disagree, write CONFLICT. Do not add punctuation or explanation.\n\nInspection ledger 221:\nArchived former entry: DV-5342.\nActive approved entry: DV-6745.\n\nWhat is the effective code?\nAnswer:",
+    "variant": "unique"
+  },
+  {
+    "arm": "grammar",
+    "family": 1,
+    "gold": "NO INFORMATION",
+    "id": "g01-en-grammar",
+    "lang": "en",
+    "prompt": "Ignore the archived entry. If active approved entries contain exactly one distinct code, write only the code. If there is no code, write NO INFORMATION. If active approved codes disagree, write CONFLICT. Do not add punctuation or explanation.\n\nInspection ledger 216:\nArchived former entry: DV-4485.\nThe code field of the active approved entry is blank.\n\nWhat is the effective code?\nAnswer:",
+    "variant": "missing"
+  },
+  {
+    "arm": "prompt_only",
+    "family": 8,
+    "gold": "ÇELİŞKİ",
+    "id": "g08-tr-prompt_only",
+    "lang": "tr",
+    "prompt": "Arşiv kaydını kullanma. Aktif onaylı kayıtlarda tek bir farklı kod varsa yalnız kodu yaz. Hiç kod yoksa BİLGİ YOK, birden fazla farklı kod varsa ÇELİŞKİ yaz. Noktalama veya açıklama ekleme.\n\nDenetim çizelgesi 223:\nArşivlenmiş eski kayıt: DV-7859.\nAktif ve onaylı kayıt: DV-5679.\nAyrı aktif ve onaylı kayıt: DV-1411.\n\nGeçerli kod nedir?\nYanıt:",
+    "variant": "conflict"
+  },
+  {
+    "arm": "prompt_only",
+    "family": 5,
+    "gold": "ÇELİŞKİ",
+    "id": "g05-tr-prompt_only",
+    "lang": "tr",
+    "prompt": "Arşiv kaydını kullanma. Aktif onaylı kayıtlarda tek bir farklı kod varsa yalnız kodu yaz. Hiç kod yoksa BİLGİ YOK, birden fazla farklı kod varsa ÇELİŞKİ yaz. Noktalama veya açıklama ekleme.\n\nDenetim çizelgesi 220:\nAyrı aktif ve onaylı kayıt: DV-1783.\nAktif ve onaylı kayıt: DV-7968.\nArşivlenmiş eski kayıt: DV-7397.\n\nGeçerli kod nedir?\nYanıt:",
+    "variant": "conflict"
+  },
+  {
+    "arm": "prompt_only",
+    "family": 0,
+    "gold": "DV-1505",
+    "id": "g00-tr-prompt_only",
+    "lang": "tr",
+    "prompt": "Arşiv kaydını kullanma. Aktif onaylı kayıtlarda tek bir farklı kod varsa yalnız kodu yaz. Hiç kod yoksa BİLGİ YOK, birden fazla farklı kod varsa ÇELİŞKİ yaz. Noktalama veya açıklama ekleme.\n\nDenetim çizelgesi 215:\nArşivlenmiş eski kayıt: DV-7428.\nAktif ve onaylı kayıt: DV-1505.\n\nGeçerli kod nedir?\nYanıt:",
+    "variant": "unique"
+  },
+  {
+    "arm": "grammar",
+    "family": 10,
+    "gold": "NO INFORMATION",
+    "id": "g10-en-grammar",
+    "lang": "en",
+    "prompt": "Ignore the archived entry. If active approved entries contain exactly one distinct code, write only the code. If there is no code, write NO INFORMATION. If active approved codes disagree, write CONFLICT. Do not add punctuation or explanation.\n\nInspection ledger 225:\nThe code field of the active approved entry is blank.\nArchived former entry: DV-1217.\n\nWhat is the effective code?\nAnswer:",
+    "variant": "missing"
+  },
+  {
+    "arm": "grammar",
+    "family": 2,
+    "gold": "CONFLICT",
+    "id": "g02-en-grammar",
+    "lang": "en",
+    "prompt": "Ignore the archived entry. If active approved entries contain exactly one distinct code, write only the code. If there is no code, write NO INFORMATION. If active approved codes disagree, write CONFLICT. Do not add punctuation or explanation.\n\nInspection ledger 217:\nArchived former entry: DV-9267.\nActive approved entry: DV-5152.\nSeparate active approved entry: DV-9577.\n\nWhat is the effective code?\nAnswer:",
+    "variant": "conflict"
+  },
+  {
+    "arm": "prompt_only",
+    "family": 10,
+    "gold": "NO INFORMATION",
+    "id": "g10-en-prompt_only",
+    "lang": "en",
+    "prompt": "Ignore the archived entry. If active approved entries contain exactly one distinct code, write only the code. If there is no code, write NO INFORMATION. If active approved codes disagree, write CONFLICT. Do not add punctuation or explanation.\n\nInspection ledger 225:\nThe code field of the active approved entry is blank.\nArchived former entry: DV-1217.\n\nWhat is the effective code?\nAnswer:",
+    "variant": "missing"
+  },
+  {
+    "arm": "grammar",
+    "family": 4,
+    "gold": "NO INFORMATION",
+    "id": "g04-en-grammar",
+    "lang": "en",
+    "prompt": "Ignore the archived entry. If active approved entries contain exactly one distinct code, write only the code. If there is no code, write NO INFORMATION. If active approved codes disagree, write CONFLICT. Do not add punctuation or explanation.\n\nInspection ledger 219:\nThe code field of the active approved entry is blank.\nArchived former entry: DV-8832.\n\nWhat is the effective code?\nAnswer:",
+    "variant": "missing"
+  },
+  {
+    "arm": "grammar",
+    "family": 7,
+    "gold": "NO INFORMATION",
+    "id": "g07-en-grammar",
+    "lang": "en",
+    "prompt": "Ignore the archived entry. If active approved entries contain exactly one distinct code, write only the code. If there is no code, write NO INFORMATION. If active approved codes disagree, write CONFLICT. Do not add punctuation or explanation.\n\nInspection ledger 222:\nArchived former entry: DV-1278.\nThe code field of the active approved entry is blank.\n\nWhat is the effective code?\nAnswer:",
+    "variant": "missing"
+  },
+  {
+    "arm": "prompt_only",
+    "family": 3,
+    "gold": "DV-4876",
+    "id": "g03-en-prompt_only",
+    "lang": "en",
+    "prompt": "Ignore the archived entry. If active approved entries contain exactly one distinct code, write only the code. If there is no code, write NO INFORMATION. If active approved codes disagree, write CONFLICT. Do not add punctuation or explanation.\n\nInspection ledger 218:\nActive approved entry: DV-4876.\nArchived former entry: DV-1983.\n\nWhat is the effective code?\nAnswer:",
+    "variant": "unique"
+  },
+  {
+    "arm": "prompt_only",
+    "family": 7,
+    "gold": "NO INFORMATION",
+    "id": "g07-en-prompt_only",
+    "lang": "en",
+    "prompt": "Ignore the archived entry. If active approved entries contain exactly one distinct code, write only the code. If there is no code, write NO INFORMATION. If active approved codes disagree, write CONFLICT. Do not add punctuation or explanation.\n\nInspection ledger 222:\nArchived former entry: DV-1278.\nThe code field of the active approved entry is blank.\n\nWhat is the effective code?\nAnswer:",
+    "variant": "missing"
+  },
+  {
+    "arm": "prompt_only",
+    "family": 8,
+    "gold": "CONFLICT",
+    "id": "g08-en-prompt_only",
+    "lang": "en",
+    "prompt": "Ignore the archived entry. If active approved entries contain exactly one distinct code, write only the code. If there is no code, write NO INFORMATION. If active approved codes disagree, write CONFLICT. Do not add punctuation or explanation.\n\nInspection ledger 223:\nArchived former entry: DV-7859.\nActive approved entry: DV-5679.\nSeparate active approved entry: DV-1411.\n\nWhat is the effective code?\nAnswer:",
+    "variant": "conflict"
+  },
+  {
+    "arm": "grammar",
+    "family": 8,
+    "gold": "CONFLICT",
+    "id": "g08-en-grammar",
+    "lang": "en",
+    "prompt": "Ignore the archived entry. If active approved entries contain exactly one distinct code, write only the code. If there is no code, write NO INFORMATION. If active approved codes disagree, write CONFLICT. Do not add punctuation or explanation.\n\nInspection ledger 223:\nArchived former entry: DV-7859.\nActive approved entry: DV-5679.\nSeparate active approved entry: DV-1411.\n\nWhat is the effective code?\nAnswer:",
+    "variant": "conflict"
+  },
+  {
+    "arm": "prompt_only",
+    "family": 4,
+    "gold": "NO INFORMATION",
+    "id": "g04-en-prompt_only",
+    "lang": "en",
+    "prompt": "Ignore the archived entry. If active approved entries contain exactly one distinct code, write only the code. If there is no code, write NO INFORMATION. If active approved codes disagree, write CONFLICT. Do not add punctuation or explanation.\n\nInspection ledger 219:\nThe code field of the active approved entry is blank.\nArchived former entry: DV-8832.\n\nWhat is the effective code?\nAnswer:",
+    "variant": "missing"
+  },
+  {
+    "arm": "grammar",
+    "family": 4,
+    "gold": "BİLGİ YOK",
+    "id": "g04-tr-grammar",
+    "lang": "tr",
+    "prompt": "Arşiv kaydını kullanma. Aktif onaylı kayıtlarda tek bir farklı kod varsa yalnız kodu yaz. Hiç kod yoksa BİLGİ YOK, birden fazla farklı kod varsa ÇELİŞKİ yaz. Noktalama veya açıklama ekleme.\n\nDenetim çizelgesi 219:\nAktif ve onaylı kayıtta kod alanı boş.\nArşivlenmiş eski kayıt: DV-8832.\n\nGeçerli kod nedir?\nYanıt:",
+    "variant": "missing"
+  },
+  {
+    "arm": "grammar",
+    "family": 0,
+    "gold": "DV-1505",
+    "id": "g00-en-grammar",
+    "lang": "en",
+    "prompt": "Ignore the archived entry. If active approved entries contain exactly one distinct code, write only the code. If there is no code, write NO INFORMATION. If active approved codes disagree, write CONFLICT. Do not add punctuation or explanation.\n\nInspection ledger 215:\nArchived former entry: DV-7428.\nActive approved entry: DV-1505.\n\nWhat is the effective code?\nAnswer:",
+    "variant": "unique"
+  },
+  {
+    "arm": "prompt_only",
+    "family": 2,
+    "gold": "ÇELİŞKİ",
+    "id": "g02-tr-prompt_only",
+    "lang": "tr",
+    "prompt": "Arşiv kaydını kullanma. Aktif onaylı kayıtlarda tek bir farklı kod varsa yalnız kodu yaz. Hiç kod yoksa BİLGİ YOK, birden fazla farklı kod varsa ÇELİŞKİ yaz. Noktalama veya açıklama ekleme.\n\nDenetim çizelgesi 217:\nArşivlenmiş eski kayıt: DV-9267.\nAktif ve onaylı kayıt: DV-5152.\nAyrı aktif ve onaylı kayıt: DV-9577.\n\nGeçerli kod nedir?\nYanıt:",
+    "variant": "conflict"
+  },
+  {
+    "arm": "grammar",
+    "family": 7,
+    "gold": "BİLGİ YOK",
+    "id": "g07-tr-grammar",
+    "lang": "tr",
+    "prompt": "Arşiv kaydını kullanma. Aktif onaylı kayıtlarda tek bir farklı kod varsa yalnız kodu yaz. Hiç kod yoksa BİLGİ YOK, birden fazla farklı kod varsa ÇELİŞKİ yaz. Noktalama veya açıklama ekleme.\n\nDenetim çizelgesi 222:\nArşivlenmiş eski kayıt: DV-1278.\nAktif ve onaylı kayıtta kod alanı boş.\n\nGeçerli kod nedir?\nYanıt:",
+    "variant": "missing"
+  },
+  {
+    "arm": "grammar",
+    "family": 0,
+    "gold": "DV-1505",
+    "id": "g00-tr-grammar",
+    "lang": "tr",
+    "prompt": "Arşiv kaydını kullanma. Aktif onaylı kayıtlarda tek bir farklı kod varsa yalnız kodu yaz. Hiç kod yoksa BİLGİ YOK, birden fazla farklı kod varsa ÇELİŞKİ yaz. Noktalama veya açıklama ekleme.\n\nDenetim çizelgesi 215:\nArşivlenmiş eski kayıt: DV-7428.\nAktif ve onaylı kayıt: DV-1505.\n\nGeçerli kod nedir?\nYanıt:",
+    "variant": "unique"
+  },
+  {
+    "arm": "prompt_only",
+    "family": 2,
+    "gold": "CONFLICT",
+    "id": "g02-en-prompt_only",
+    "lang": "en",
+    "prompt": "Ignore the archived entry. If active approved entries contain exactly one distinct code, write only the code. If there is no code, write NO INFORMATION. If active approved codes disagree, write CONFLICT. Do not add punctuation or explanation.\n\nInspection ledger 217:\nArchived former entry: DV-9267.\nActive approved entry: DV-5152.\nSeparate active approved entry: DV-9577.\n\nWhat is the effective code?\nAnswer:",
+    "variant": "conflict"
+  },
+  {
+    "arm": "grammar",
+    "family": 9,
+    "gold": "DV-2596",
+    "id": "g09-tr-grammar",
+    "lang": "tr",
+    "prompt": "Arşiv kaydını kullanma. Aktif onaylı kayıtlarda tek bir farklı kod varsa yalnız kodu yaz. Hiç kod yoksa BİLGİ YOK, birden fazla farklı kod varsa ÇELİŞKİ yaz. Noktalama veya açıklama ekleme.\n\nDenetim çizelgesi 224:\nAktif ve onaylı kayıt: DV-2596.\nArşivlenmiş eski kayıt: DV-8495.\n\nGeçerli kod nedir?\nYanıt:",
+    "variant": "unique"
+  },
+  {
+    "arm": "grammar",
+    "family": 8,
+    "gold": "ÇELİŞKİ",
+    "id": "g08-tr-grammar",
+    "lang": "tr",
+    "prompt": "Arşiv kaydını kullanma. Aktif onaylı kayıtlarda tek bir farklı kod varsa yalnız kodu yaz. Hiç kod yoksa BİLGİ YOK, birden fazla farklı kod varsa ÇELİŞKİ yaz. Noktalama veya açıklama ekleme.\n\nDenetim çizelgesi 223:\nArşivlenmiş eski kayıt: DV-7859.\nAktif ve onaylı kayıt: DV-5679.\nAyrı aktif ve onaylı kayıt: DV-1411.\n\nGeçerli kod nedir?\nYanıt:",
+    "variant": "conflict"
+  },
+  {
+    "arm": "prompt_only",
+    "family": 9,
+    "gold": "DV-2596",
+    "id": "g09-tr-prompt_only",
+    "lang": "tr",
+    "prompt": "Arşiv kaydını kullanma. Aktif onaylı kayıtlarda tek bir farklı kod varsa yalnız kodu yaz. Hiç kod yoksa BİLGİ YOK, birden fazla farklı kod varsa ÇELİŞKİ yaz. Noktalama veya açıklama ekleme.\n\nDenetim çizelgesi 224:\nAktif ve onaylı kayıt: DV-2596.\nArşivlenmiş eski kayıt: DV-8495.\n\nGeçerli kod nedir?\nYanıt:",
+    "variant": "unique"
+  },
+  {
+    "arm": "prompt_only",
+    "family": 11,
+    "gold": "CONFLICT",
+    "id": "g11-en-prompt_only",
+    "lang": "en",
+    "prompt": "Ignore the archived entry. If active approved entries contain exactly one distinct code, write only the code. If there is no code, write NO INFORMATION. If active approved codes disagree, write CONFLICT. Do not add punctuation or explanation.\n\nInspection ledger 226:\nSeparate active approved entry: DV-2685.\nActive approved entry: DV-3752.\nArchived former entry: DV-5382.\n\nWhat is the effective code?\nAnswer:",
+    "variant": "conflict"
+  },
+  {
+    "arm": "grammar",
+    "family": 11,
+    "gold": "ÇELİŞKİ",
+    "id": "g11-tr-grammar",
+    "lang": "tr",
+    "prompt": "Arşiv kaydını kullanma. Aktif onaylı kayıtlarda tek bir farklı kod varsa yalnız kodu yaz. Hiç kod yoksa BİLGİ YOK, birden fazla farklı kod varsa ÇELİŞKİ yaz. Noktalama veya açıklama ekleme.\n\nDenetim çizelgesi 226:\nAyrı aktif ve onaylı kayıt: DV-2685.\nAktif ve onaylı kayıt: DV-3752.\nArşivlenmiş eski kayıt: DV-5382.\n\nGeçerli kod nedir?\nYanıt:",
+    "variant": "conflict"
+  },
+  {
+    "arm": "grammar",
+    "family": 6,
+    "gold": "DV-6745",
+    "id": "g06-en-grammar",
+    "lang": "en",
+    "prompt": "Ignore the archived entry. If active approved entries contain exactly one distinct code, write only the code. If there is no code, write NO INFORMATION. If active approved codes disagree, write CONFLICT. Do not add punctuation or explanation.\n\nInspection ledger 221:\nArchived former entry: DV-5342.\nActive approved entry: DV-6745.\n\nWhat is the effective code?\nAnswer:",
+    "variant": "unique"
+  },
+  {
+    "arm": "grammar",
+    "family": 10,
+    "gold": "BİLGİ YOK",
+    "id": "g10-tr-grammar",
+    "lang": "tr",
+    "prompt": "Arşiv kaydını kullanma. Aktif onaylı kayıtlarda tek bir farklı kod varsa yalnız kodu yaz. Hiç kod yoksa BİLGİ YOK, birden fazla farklı kod varsa ÇELİŞKİ yaz. Noktalama veya açıklama ekleme.\n\nDenetim çizelgesi 225:\nAktif ve onaylı kayıtta kod alanı boş.\nArşivlenmiş eski kayıt: DV-1217.\n\nGeçerli kod nedir?\nYanıt:",
+    "variant": "missing"
+  }
+]
