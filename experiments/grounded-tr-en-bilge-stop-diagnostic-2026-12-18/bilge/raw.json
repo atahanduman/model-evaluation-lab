@@ -1,0 +1,450 @@
+[
+  {
+    "cache_tokens": 0,
+    "decode_tps": 52.30563227048288,
+    "id": "bdiag1-en-no_stop",
+    "input_tokens": 19,
+    "latency_ms": 389.80490001267754,
+    "output_tokens": 16,
+    "response": "1.0\n\nThe following is a list of all possible values for this",
+    "stop_metadata": {
+      "stop_type": "limit",
+      "stopping_word": ""
+    },
+    "ttft_ms": 124.63210002169944
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 50.50249987374375,
+    "id": "bdiag3-tr-no_stop",
+    "input_tokens": 22,
+    "latency_ms": 170.8165000018198,
+    "output_tokens": 3,
+    "response": "1",
+    "stop_metadata": {
+      "stop_type": "eos",
+      "stopping_word": ""
+    },
+    "ttft_ms": 151.9321000087075
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 51.406833681757426,
+    "id": "bdiag0-tr-newline",
+    "input_tokens": 23,
+    "latency_ms": 162.67449999577366,
+    "output_tokens": 4,
+    "response": "0000",
+    "stop_metadata": {
+      "stop_type": "eos",
+      "stopping_word": ""
+    },
+    "ttft_ms": 125.30620000325143
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 49.508626878233535,
+    "id": "bdiag3-tr-newline",
+    "input_tokens": 22,
+    "latency_ms": 166.2101999972947,
+    "output_tokens": 3,
+    "response": "1",
+    "stop_metadata": {
+      "stop_type": "eos",
+      "stopping_word": ""
+    },
+    "ttft_ms": 147.06119999755174
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 46.630916297505244,
+    "id": "bdiag6-tr-no_stop",
+    "input_tokens": 24,
+    "latency_ms": 139.8979999939911,
+    "output_tokens": 2,
+    "response": "Etkin",
+    "stop_metadata": {
+      "stop_type": "eos",
+      "stopping_word": ""
+    },
+    "ttft_ms": 118.12830000417307
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 52.91229258381307,
+    "id": "bdiag3-en-no_stop",
+    "input_tokens": 19,
+    "latency_ms": 382.60349998017773,
+    "output_tokens": 16,
+    "response": "1.0\n\nThe following is a list of all values that are used",
+    "stop_metadata": {
+      "stop_type": "limit",
+      "stopping_word": ""
+    },
+    "ttft_ms": 120.78189998283051
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 52.63632808975245,
+    "id": "bdiag6-en-newline",
+    "input_tokens": 23,
+    "latency_ms": 235.77349999686703,
+    "output_tokens": 8,
+    "response": "record, reservetypes=2",
+    "stop_metadata": {
+      "stop_type": "word",
+      "stopping_word": "\n"
+    },
+    "ttft_ms": 102.29930002242327
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 50.43881771411278,
+    "id": "bdiag1-tr-newline",
+    "input_tokens": 22,
+    "latency_ms": 147.26769999833778,
+    "output_tokens": 3,
+    "response": "1",
+    "stop_metadata": {
+      "stop_type": "eos",
+      "stopping_word": ""
+    },
+    "ttft_ms": 128.54990002233535
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 52.884683185491255,
+    "id": "bdiag7-en-no_stop",
+    "input_tokens": 23,
+    "latency_ms": 391.6758999985177,
+    "output_tokens": 16,
+    "response": "record, reservetypes=reserveunits(active_units), unittype=\"",
+    "stop_metadata": {
+      "stop_type": "limit",
+      "stopping_word": ""
+    },
+    "ttft_ms": 107.63250000309199
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 52.44315162363998,
+    "id": "bdiag7-en-newline",
+    "input_tokens": 23,
+    "latency_ms": 391.2170999974478,
+    "output_tokens": 16,
+    "response": "record, reservetypes=reserveunits(active_units), unittype=\"",
+    "stop_metadata": {
+      "stop_type": "limit",
+      "stopping_word": ""
+    },
+    "ttft_ms": 104.80979998828843
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 45.00450045004501,
+    "id": "bdiag7-tr-no_stop",
+    "input_tokens": 24,
+    "latency_ms": 126.54349999502301,
+    "output_tokens": 2,
+    "response": "Etkin",
+    "stop_metadata": {
+      "stop_type": "eos",
+      "stopping_word": ""
+    },
+    "ttft_ms": 104.05289998743683
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 49.83864737911013,
+    "id": "bdiag3-en-newline",
+    "input_tokens": 19,
+    "latency_ms": 181.09920001006685,
+    "output_tokens": 5,
+    "response": "1.0",
+    "stop_metadata": {
+      "stop_type": "word",
+      "stopping_word": "\n"
+    },
+    "ttft_ms": 122.50640001730062
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 45.854732208363906,
+    "id": "bdiag5-tr-no_stop",
+    "input_tokens": 24,
+    "latency_ms": 127.78700000490062,
+    "output_tokens": 2,
+    "response": "Etkin",
+    "stop_metadata": {
+      "stop_type": "eos",
+      "stopping_word": ""
+    },
+    "ttft_ms": 105.63160001765937
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 48.3570685945018,
+    "id": "bdiag1-tr-no_stop",
+    "input_tokens": 22,
+    "latency_ms": 150.6842999951914,
+    "output_tokens": 3,
+    "response": "1",
+    "stop_metadata": {
+      "stop_type": "eos",
+      "stopping_word": ""
+    },
+    "ttft_ms": 131.753599998774
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 51.51541169399846,
+    "id": "bdiag0-tr-no_stop",
+    "input_tokens": 23,
+    "latency_ms": 161.40410001389682,
+    "output_tokens": 4,
+    "response": "0000",
+    "stop_metadata": {
+      "stop_type": "eos",
+      "stopping_word": ""
+    },
+    "ttft_ms": 123.77340000239201
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 44.38526409232135,
+    "id": "bdiag5-tr-newline",
+    "input_tokens": 24,
+    "latency_ms": 148.46169998054393,
+    "output_tokens": 2,
+    "response": "Etkin",
+    "stop_metadata": {
+      "stop_type": "eos",
+      "stopping_word": ""
+    },
+    "ttft_ms": 125.62779997824691
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 50.43881771411278,
+    "id": "bdiag6-en-no_stop",
+    "input_tokens": 23,
+    "latency_ms": 405.5000999942422,
+    "output_tokens": 16,
+    "response": "record, reservetypes=2\n\nThe United States Air Force (USAF",
+    "stop_metadata": {
+      "stop_type": "limit",
+      "stopping_word": ""
+    },
+    "ttft_ms": 107.84069998771884
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 48.69402621686372,
+    "id": "bdiag0-en-no_stop",
+    "input_tokens": 20,
+    "latency_ms": 407.32630001730286,
+    "output_tokens": 16,
+    "response": "1.0\n\nThe following is a list of all possible values for this",
+    "stop_metadata": {
+      "stop_type": "limit",
+      "stopping_word": ""
+    },
+    "ttft_ms": 122.36930002109148
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 42.78440936122877,
+    "id": "bdiag7-tr-newline",
+    "input_tokens": 24,
+    "latency_ms": 130.15589999849908,
+    "output_tokens": 2,
+    "response": "Etkin",
+    "stop_metadata": {
+      "stop_type": "eos",
+      "stopping_word": ""
+    },
+    "ttft_ms": 106.49069998180494
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 46.487843428943336,
+    "id": "bdiag2-tr-newline",
+    "input_tokens": 22,
+    "latency_ms": 154.08020000904799,
+    "output_tokens": 3,
+    "response": "1",
+    "stop_metadata": {
+      "stop_type": "eos",
+      "stopping_word": ""
+    },
+    "ttft_ms": 134.33200001600198
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 50.19929118600845,
+    "id": "bdiag2-en-no_stop",
+    "input_tokens": 19,
+    "latency_ms": 400.9481999964919,
+    "output_tokens": 16,
+    "response": "1.0\n\nThe following is a list of all possible values for this",
+    "stop_metadata": {
+      "stop_type": "limit",
+      "stopping_word": ""
+    },
+    "ttft_ms": 126.14069998380728
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 49.18536735321242,
+    "id": "bdiag1-en-newline",
+    "input_tokens": 19,
+    "latency_ms": 182.7142999973148,
+    "output_tokens": 5,
+    "response": "1.0",
+    "stop_metadata": {
+      "stop_type": "word",
+      "stopping_word": "\n"
+    },
+    "ttft_ms": 124.64100000215694
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 41.478286117217635,
+    "id": "bdiag4-tr-newline",
+    "input_tokens": 24,
+    "latency_ms": 129.69269999302924,
+    "output_tokens": 2,
+    "response": "Etkin",
+    "stop_metadata": {
+      "stop_type": "eos",
+      "stopping_word": ""
+    },
+    "ttft_ms": 105.24710000026971
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 50.17813236991319,
+    "id": "bdiag2-en-newline",
+    "input_tokens": 19,
+    "latency_ms": 179.56609997781925,
+    "output_tokens": 5,
+    "response": "1.0",
+    "stop_metadata": {
+      "stop_type": "word",
+      "stopping_word": "\n"
+    },
+    "ttft_ms": 121.5121999848634
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 51.241233478972305,
+    "id": "bdiag4-en-no_stop",
+    "input_tokens": 23,
+    "latency_ms": 400.8861999900546,
+    "output_tokens": 16,
+    "response": "\"give\" is not a valid word\n[Q]: Record:\nreserve",
+    "stop_metadata": {
+      "stop_type": "limit",
+      "stopping_word": ""
+    },
+    "ttft_ms": 107.96309998841025
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 50.87052180437741,
+    "id": "bdiag4-en-newline",
+    "input_tokens": 23,
+    "latency_ms": 284.90729999612086,
+    "output_tokens": 9,
+    "response": "\"give\" is not a valid word",
+    "stop_metadata": {
+      "stop_type": "word",
+      "stopping_word": "\n"
+    },
+    "ttft_ms": 127.3073999909684
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 48.58850395996308,
+    "id": "bdiag5-en-no_stop",
+    "input_tokens": 23,
+    "latency_ms": 189.68280000262894,
+    "output_tokens": 5,
+    "response": "record, reservist",
+    "stop_metadata": {
+      "stop_type": "eos",
+      "stopping_word": ""
+    },
+    "ttft_ms": 106.95699998177588
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 40.84800457497651,
+    "id": "bdiag4-tr-no_stop",
+    "input_tokens": 24,
+    "latency_ms": 131.80329999886453,
+    "output_tokens": 2,
+    "response": "Etkin",
+    "stop_metadata": {
+      "stop_type": "eos",
+      "stopping_word": ""
+    },
+    "ttft_ms": 106.98189999675378
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 46.73497762562946,
+    "id": "bdiag5-en-newline",
+    "input_tokens": 23,
+    "latency_ms": 191.20239999028854,
+    "output_tokens": 5,
+    "response": "record, reservist",
+    "stop_metadata": {
+      "stop_type": "eos",
+      "stopping_word": ""
+    },
+    "ttft_ms": 105.26139999274164
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 47.319918136541624,
+    "id": "bdiag0-en-newline",
+    "input_tokens": 20,
+    "latency_ms": 188.10599998687394,
+    "output_tokens": 5,
+    "response": "1.0",
+    "stop_metadata": {
+      "stop_type": "word",
+      "stopping_word": "\n"
+    },
+    "ttft_ms": 127.05969999660738
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 44.68375075403829,
+    "id": "bdiag2-tr-no_stop",
+    "input_tokens": 22,
+    "latency_ms": 160.15000001061708,
+    "output_tokens": 3,
+    "response": "1",
+    "stop_metadata": {
+      "stop_type": "eos",
+      "stopping_word": ""
+    },
+    "ttft_ms": 139.410300005693
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 42.36570072869005,
+    "id": "bdiag6-tr-newline",
+    "input_tokens": 24,
+    "latency_ms": 129.6925999922678,
+    "output_tokens": 2,
+    "response": "Etkin",
+    "stop_metadata": {
+      "stop_type": "eos",
+      "stopping_word": ""
+    },
+    "ttft_ms": 105.13529999298044
+  }
+]

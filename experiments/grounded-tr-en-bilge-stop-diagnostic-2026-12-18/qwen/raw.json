@@ -1,0 +1,450 @@
+[
+  {
+    "cache_tokens": 0,
+    "decode_tps": 58.54960908377669,
+    "id": "bdiag1-en-no_stop",
+    "input_tokens": 20,
+    "latency_ms": 352.7373999822885,
+    "output_tokens": 16,
+    "response": "WF-2635\nThe value of the expression is 26",
+    "stop_metadata": {
+      "stop_type": "limit",
+      "stopping_word": ""
+    },
+    "ttft_ms": 96.24309997889213
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 58.11588307084326,
+    "id": "bdiag3-tr-no_stop",
+    "input_tokens": 32,
+    "latency_ms": 366.8209999741521,
+    "output_tokens": 16,
+    "response": "VM-5418\nAçıklama: VM-54",
+    "stop_metadata": {
+      "stop_type": "limit",
+      "stopping_word": ""
+    },
+    "ttft_ms": 108.43879997264594
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 57.450982001428066,
+    "id": "bdiag0-tr-newline",
+    "input_tokens": 33,
+    "latency_ms": 250.69909999729134,
+    "output_tokens": 8,
+    "response": "ZY-8549",
+    "stop_metadata": {
+      "stop_type": "word",
+      "stopping_word": "\n"
+    },
+    "ttft_ms": 128.57289999374188
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 57.115659209900045,
+    "id": "bdiag3-tr-newline",
+    "input_tokens": 32,
+    "latency_ms": 222.74069997365586,
+    "output_tokens": 7,
+    "response": "VM-5418",
+    "stop_metadata": {
+      "stop_type": "word",
+      "stopping_word": "\n"
+    },
+    "ttft_ms": 117.29799999739043
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 54.68863934665306,
+    "id": "bdiag6-tr-no_stop",
+    "input_tokens": 39,
+    "latency_ms": 195.03000000258908,
+    "output_tokens": 4,
+    "response": "39",
+    "stop_metadata": {
+      "stop_type": "eos",
+      "stopping_word": ""
+    },
+    "ttft_ms": 160.2261000080034
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 57.58599508599508,
+    "id": "bdiag3-en-no_stop",
+    "input_tokens": 20,
+    "latency_ms": 354.51479998300783,
+    "output_tokens": 16,
+    "response": "VM-5418\nThe value of the expression is 12",
+    "stop_metadata": {
+      "stop_type": "limit",
+      "stopping_word": ""
+    },
+    "ttft_ms": 93.71549999923445
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 55.666889334224,
+    "id": "bdiag6-en-newline",
+    "input_tokens": 24,
+    "latency_ms": 152.0635999913793,
+    "output_tokens": 4,
+    "response": "39",
+    "stop_metadata": {
+      "stop_type": "eos",
+      "stopping_word": ""
+    },
+    "ttft_ms": 117.586799984565
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 56.81333977217851,
+    "id": "bdiag1-tr-newline",
+    "input_tokens": 32,
+    "latency_ms": 212.67579999403097,
+    "output_tokens": 7,
+    "response": "WF-2635",
+    "stop_metadata": {
+      "stop_type": "word",
+      "stopping_word": "\n"
+    },
+    "ttft_ms": 106.71300001558848
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 56.07581450120563,
+    "id": "bdiag7-en-no_stop",
+    "input_tokens": 24,
+    "latency_ms": 154.73770000971854,
+    "output_tokens": 4,
+    "response": "63",
+    "stop_metadata": {
+      "stop_type": "eos",
+      "stopping_word": ""
+    },
+    "ttft_ms": 120.5109000147786
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 56.526982212842924,
+    "id": "bdiag7-en-newline",
+    "input_tokens": 24,
+    "latency_ms": 164.28609998547472,
+    "output_tokens": 4,
+    "response": "63",
+    "stop_metadata": {
+      "stop_type": "eos",
+      "stopping_word": ""
+    },
+    "ttft_ms": 130.21089998073876
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 56.43765520355181,
+    "id": "bdiag7-tr-no_stop",
+    "input_tokens": 39,
+    "latency_ms": 183.35980002302676,
+    "output_tokens": 4,
+    "response": "63",
+    "stop_metadata": {
+      "stop_type": "eos",
+      "stopping_word": ""
+    },
+    "ttft_ms": 149.2306000145618
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 57.24753835585069,
+    "id": "bdiag3-en-newline",
+    "input_tokens": 20,
+    "latency_ms": 196.94560000789352,
+    "output_tokens": 7,
+    "response": "VM-5418",
+    "stop_metadata": {
+      "stop_type": "word",
+      "stopping_word": "\n"
+    },
+    "ttft_ms": 91.78970000357367
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 55.99940267303815,
+    "id": "bdiag5-tr-no_stop",
+    "input_tokens": 39,
+    "latency_ms": 194.6044000214897,
+    "output_tokens": 4,
+    "response": "84",
+    "stop_metadata": {
+      "stop_type": "eos",
+      "stopping_word": ""
+    },
+    "ttft_ms": 160.52650002529845
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 57.60302300664738,
+    "id": "bdiag1-tr-no_stop",
+    "input_tokens": 32,
+    "latency_ms": 379.23309998586774,
+    "output_tokens": 16,
+    "response": "WF-2635\nAçıklama: 263",
+    "stop_metadata": {
+      "stop_type": "limit",
+      "stopping_word": ""
+    },
+    "ttft_ms": 118.43899998348206
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 57.60811122206007,
+    "id": "bdiag0-tr-no_stop",
+    "input_tokens": 33,
+    "latency_ms": 387.67850000294857,
+    "output_tokens": 16,
+    "response": "ZY-8549\nAçıklama: ZY-",
+    "stop_metadata": {
+      "stop_type": "limit",
+      "stopping_word": ""
+    },
+    "ttft_ms": 126.98649999219924
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 52.24387440572592,
+    "id": "bdiag5-tr-newline",
+    "input_tokens": 39,
+    "latency_ms": 187.7358999918215,
+    "output_tokens": 4,
+    "response": "84",
+    "stop_metadata": {
+      "stop_type": "eos",
+      "stopping_word": ""
+    },
+    "ttft_ms": 152.2386999859009
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 54.74852178991167,
+    "id": "bdiag6-en-no_stop",
+    "input_tokens": 24,
+    "latency_ms": 155.97610000986606,
+    "output_tokens": 4,
+    "response": "39",
+    "stop_metadata": {
+      "stop_type": "eos",
+      "stopping_word": ""
+    },
+    "ttft_ms": 121.22309999540448
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 57.21085633209758,
+    "id": "bdiag0-en-no_stop",
+    "input_tokens": 21,
+    "latency_ms": 364.48289998224936,
+    "output_tokens": 16,
+    "response": "ZY-8549\nThe value ZY-854",
+    "stop_metadata": {
+      "stop_type": "limit",
+      "stopping_word": ""
+    },
+    "ttft_ms": 102.03619999811053
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 56.158742044178204,
+    "id": "bdiag7-tr-newline",
+    "input_tokens": 39,
+    "latency_ms": 182.00880000949837,
+    "output_tokens": 4,
+    "response": "63",
+    "stop_metadata": {
+      "stop_type": "eos",
+      "stopping_word": ""
+    },
+    "ttft_ms": 147.5491999881342
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 56.769261337294566,
+    "id": "bdiag2-tr-newline",
+    "input_tokens": 32,
+    "latency_ms": 215.37510000052862,
+    "output_tokens": 7,
+    "response": "HK-7352",
+    "stop_metadata": {
+      "stop_type": "word",
+      "stopping_word": "\n"
+    },
+    "ttft_ms": 109.4456999853719
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 56.42873802770274,
+    "id": "bdiag2-en-no_stop",
+    "input_tokens": 20,
+    "latency_ms": 359.78920001070946,
+    "output_tokens": 16,
+    "response": "HK-7352\nThe value HK-7352 is",
+    "stop_metadata": {
+      "stop_type": "limit",
+      "stopping_word": ""
+    },
+    "ttft_ms": 93.53630000259727
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 55.612713066206936,
+    "id": "bdiag1-en-newline",
+    "input_tokens": 20,
+    "latency_ms": 201.91669999621809,
+    "output_tokens": 7,
+    "response": "WF-2635",
+    "stop_metadata": {
+      "stop_type": "word",
+      "stopping_word": "\n"
+    },
+    "ttft_ms": 93.60089999972843
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 53.36084381281016,
+    "id": "bdiag4-tr-newline",
+    "input_tokens": 39,
+    "latency_ms": 185.74340001214296,
+    "output_tokens": 4,
+    "response": "71",
+    "stop_metadata": {
+      "stop_type": "eos",
+      "stopping_word": ""
+    },
+    "ttft_ms": 150.42310001445003
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 54.6881408766509,
+    "id": "bdiag2-en-newline",
+    "input_tokens": 20,
+    "latency_ms": 203.91949999611825,
+    "output_tokens": 7,
+    "response": "HK-7352",
+    "stop_metadata": {
+      "stop_type": "word",
+      "stopping_word": "\n"
+    },
+    "ttft_ms": 93.81680001388304
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 56.861258529188774,
+    "id": "bdiag4-en-no_stop",
+    "input_tokens": 24,
+    "latency_ms": 153.4891999908723,
+    "output_tokens": 4,
+    "response": "71",
+    "stop_metadata": {
+      "stop_type": "eos",
+      "stopping_word": ""
+    },
+    "ttft_ms": 119.49700000695884
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 57.22133211261158,
+    "id": "bdiag4-en-newline",
+    "input_tokens": 24,
+    "latency_ms": 170.8368999825325,
+    "output_tokens": 4,
+    "response": "71",
+    "stop_metadata": {
+      "stop_type": "eos",
+      "stopping_word": ""
+    },
+    "ttft_ms": 137.26009998936206
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 54.89679402722881,
+    "id": "bdiag5-en-no_stop",
+    "input_tokens": 24,
+    "latency_ms": 150.9860999940429,
+    "output_tokens": 4,
+    "response": "84",
+    "stop_metadata": {
+      "stop_type": "eos",
+      "stopping_word": ""
+    },
+    "ttft_ms": 116.9676999852527
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 56.94868923100286,
+    "id": "bdiag4-tr-no_stop",
+    "input_tokens": 39,
+    "latency_ms": 180.37919999915175,
+    "output_tokens": 4,
+    "response": "71",
+    "stop_metadata": {
+      "stop_type": "eos",
+      "stopping_word": ""
+    },
+    "ttft_ms": 146.65350000723265
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 56.78806693420156,
+    "id": "bdiag5-en-newline",
+    "input_tokens": 24,
+    "latency_ms": 150.4043000168167,
+    "output_tokens": 4,
+    "response": "84",
+    "stop_metadata": {
+      "stop_type": "eos",
+      "stopping_word": ""
+    },
+    "ttft_ms": 116.52790001244284
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 58.37419527002235,
+    "id": "bdiag0-en-newline",
+    "input_tokens": 21,
+    "latency_ms": 220.32100000069477,
+    "output_tokens": 8,
+    "response": "ZY-8549",
+    "stop_metadata": {
+      "stop_type": "word",
+      "stopping_word": "\n"
+    },
+    "ttft_ms": 100.11189998476766
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 58.93886468029595,
+    "id": "bdiag2-tr-no_stop",
+    "input_tokens": 32,
+    "latency_ms": 359.9351999873761,
+    "output_tokens": 16,
+    "response": "HK-7352\nAçıklama: HK-73",
+    "stop_metadata": {
+      "stop_type": "limit",
+      "stopping_word": ""
+    },
+    "ttft_ms": 105.24360000272281
+  },
+  {
+    "cache_tokens": 0,
+    "decode_tps": 51.658229155904536,
+    "id": "bdiag6-tr-newline",
+    "input_tokens": 39,
+    "latency_ms": 185.66290001035668,
+    "output_tokens": 4,
+    "response": "39",
+    "stop_metadata": {
+      "stop_type": "eos",
+      "stopping_word": ""
+    },
+    "ttft_ms": 151.54000002075918
+  }
+]

@@ -1,0 +1,308 @@
+{
+  "bilge": {
+    "counts": {
+      "all": {
+        "n": 32,
+        "content": 0,
+        "strict": 0,
+        "blank": 0,
+        "literal_zero": 0,
+        "stop_limit": 8,
+        "stop_eos": 18,
+        "stop_word": 6
+      },
+      "copy": {
+        "n": 16,
+        "content": 0,
+        "strict": 0,
+        "blank": 0,
+        "literal_zero": 0,
+        "stop_limit": 4,
+        "stop_eos": 8,
+        "stop_word": 4
+      },
+      "no_stop": {
+        "n": 16,
+        "content": 0,
+        "strict": 0,
+        "blank": 0,
+        "literal_zero": 0,
+        "stop_limit": 7,
+        "stop_eos": 9
+      },
+      "copy/no_stop": {
+        "n": 8,
+        "content": 0,
+        "strict": 0,
+        "blank": 0,
+        "literal_zero": 0,
+        "stop_limit": 4,
+        "stop_eos": 4
+      },
+      "copy/en/no_stop": {
+        "n": 4,
+        "content": 0,
+        "strict": 0,
+        "blank": 0,
+        "literal_zero": 0,
+        "stop_limit": 4
+      },
+      "copy/tr/no_stop": {
+        "n": 4,
+        "content": 0,
+        "strict": 0,
+        "blank": 0,
+        "literal_zero": 0,
+        "stop_eos": 4
+      },
+      "newline": {
+        "n": 16,
+        "content": 0,
+        "strict": 0,
+        "blank": 0,
+        "literal_zero": 0,
+        "stop_eos": 9,
+        "stop_word": 6,
+        "stop_limit": 1
+      },
+      "copy/newline": {
+        "n": 8,
+        "content": 0,
+        "strict": 0,
+        "blank": 0,
+        "literal_zero": 0,
+        "stop_eos": 4,
+        "stop_word": 4
+      },
+      "copy/tr/newline": {
+        "n": 4,
+        "content": 0,
+        "strict": 0,
+        "blank": 0,
+        "literal_zero": 0,
+        "stop_eos": 4
+      },
+      "number": {
+        "n": 16,
+        "content": 0,
+        "strict": 0,
+        "blank": 0,
+        "literal_zero": 0,
+        "stop_eos": 10,
+        "stop_word": 2,
+        "stop_limit": 4
+      },
+      "number/no_stop": {
+        "n": 8,
+        "content": 0,
+        "strict": 0,
+        "blank": 0,
+        "literal_zero": 0,
+        "stop_eos": 5,
+        "stop_limit": 3
+      },
+      "number/tr/no_stop": {
+        "n": 4,
+        "content": 0,
+        "strict": 0,
+        "blank": 0,
+        "literal_zero": 0,
+        "stop_eos": 4
+      },
+      "number/newline": {
+        "n": 8,
+        "content": 0,
+        "strict": 0,
+        "blank": 0,
+        "literal_zero": 0,
+        "stop_word": 2,
+        "stop_limit": 1,
+        "stop_eos": 5
+      },
+      "number/en/newline": {
+        "n": 4,
+        "content": 0,
+        "strict": 0,
+        "blank": 0,
+        "literal_zero": 0,
+        "stop_word": 2,
+        "stop_limit": 1,
+        "stop_eos": 1
+      },
+      "number/en/no_stop": {
+        "n": 4,
+        "content": 0,
+        "strict": 0,
+        "blank": 0,
+        "literal_zero": 0,
+        "stop_limit": 3,
+        "stop_eos": 1
+      },
+      "copy/en/newline": {
+        "n": 4,
+        "content": 0,
+        "strict": 0,
+        "blank": 0,
+        "literal_zero": 0,
+        "stop_word": 4
+      },
+      "number/tr/newline": {
+        "n": 4,
+        "content": 0,
+        "strict": 0,
+        "blank": 0,
+        "literal_zero": 0,
+        "stop_eos": 4
+      }
+    },
+    "raw_sha256": "ebbadff949fab539fbe6b27643a8a5534f4576a692571bfe4b938c1ddf494ed1",
+    "model_sha256": "ca9771410848de87f306ef1482080458133b933534a69e79d61e693dcec92dff"
+  },
+  "qwen": {
+    "counts": {
+      "all": {
+        "n": 32,
+        "content": 32,
+        "strict": 24,
+        "blank": 0,
+        "literal_zero": 0,
+        "stop_limit": 8,
+        "stop_word": 8,
+        "stop_eos": 16
+      },
+      "copy": {
+        "n": 16,
+        "content": 16,
+        "strict": 8,
+        "blank": 0,
+        "literal_zero": 0,
+        "stop_limit": 8,
+        "stop_word": 8
+      },
+      "no_stop": {
+        "n": 16,
+        "content": 16,
+        "strict": 8,
+        "blank": 0,
+        "literal_zero": 0,
+        "stop_limit": 8,
+        "stop_eos": 8
+      },
+      "copy/no_stop": {
+        "n": 8,
+        "content": 8,
+        "strict": 0,
+        "blank": 0,
+        "literal_zero": 0,
+        "stop_limit": 8
+      },
+      "copy/en/no_stop": {
+        "n": 4,
+        "content": 4,
+        "strict": 0,
+        "blank": 0,
+        "literal_zero": 0,
+        "stop_limit": 4
+      },
+      "copy/tr/no_stop": {
+        "n": 4,
+        "content": 4,
+        "strict": 0,
+        "blank": 0,
+        "literal_zero": 0,
+        "stop_limit": 4
+      },
+      "newline": {
+        "n": 16,
+        "content": 16,
+        "strict": 16,
+        "blank": 0,
+        "literal_zero": 0,
+        "stop_word": 8,
+        "stop_eos": 8
+      },
+      "copy/newline": {
+        "n": 8,
+        "content": 8,
+        "strict": 8,
+        "blank": 0,
+        "literal_zero": 0,
+        "stop_word": 8
+      },
+      "copy/tr/newline": {
+        "n": 4,
+        "content": 4,
+        "strict": 4,
+        "blank": 0,
+        "literal_zero": 0,
+        "stop_word": 4
+      },
+      "number": {
+        "n": 16,
+        "content": 16,
+        "strict": 16,
+        "blank": 0,
+        "literal_zero": 0,
+        "stop_eos": 16
+      },
+      "number/no_stop": {
+        "n": 8,
+        "content": 8,
+        "strict": 8,
+        "blank": 0,
+        "literal_zero": 0,
+        "stop_eos": 8
+      },
+      "number/tr/no_stop": {
+        "n": 4,
+        "content": 4,
+        "strict": 4,
+        "blank": 0,
+        "literal_zero": 0,
+        "stop_eos": 4
+      },
+      "number/newline": {
+        "n": 8,
+        "content": 8,
+        "strict": 8,
+        "blank": 0,
+        "literal_zero": 0,
+        "stop_eos": 8
+      },
+      "number/en/newline": {
+        "n": 4,
+        "content": 4,
+        "strict": 4,
+        "blank": 0,
+        "literal_zero": 0,
+        "stop_eos": 4
+      },
+      "number/en/no_stop": {
+        "n": 4,
+        "content": 4,
+        "strict": 4,
+        "blank": 0,
+        "literal_zero": 0,
+        "stop_eos": 4
+      },
+      "copy/en/newline": {
+        "n": 4,
+        "content": 4,
+        "strict": 4,
+        "blank": 0,
+        "literal_zero": 0,
+        "stop_word": 4
+      },
+      "number/tr/newline": {
+        "n": 4,
+        "content": 4,
+        "strict": 4,
+        "blank": 0,
+        "literal_zero": 0,
+        "stop_eos": 4
+      }
+    },
+    "raw_sha256": "75fe68155719554bf7b4851dea334126f75ebc75f4e65e64482c390939c60554",
+    "model_sha256": "b73a309ec4905cb438ebe2346464146c0ee15899a796a17d80e4aabe8442d883"
+  }
+}

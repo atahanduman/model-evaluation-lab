@@ -1,0 +1,194 @@
+{
+  "bdiag0-en-newline": {
+    "kind": "copy",
+    "lang": "en",
+    "stop": "newline",
+    "value": "ZY-8549"
+  },
+  "bdiag0-en-no_stop": {
+    "kind": "copy",
+    "lang": "en",
+    "stop": "no_stop",
+    "value": "ZY-8549"
+  },
+  "bdiag0-tr-newline": {
+    "kind": "copy",
+    "lang": "tr",
+    "stop": "newline",
+    "value": "ZY-8549"
+  },
+  "bdiag0-tr-no_stop": {
+    "kind": "copy",
+    "lang": "tr",
+    "stop": "no_stop",
+    "value": "ZY-8549"
+  },
+  "bdiag1-en-newline": {
+    "kind": "copy",
+    "lang": "en",
+    "stop": "newline",
+    "value": "WF-2635"
+  },
+  "bdiag1-en-no_stop": {
+    "kind": "copy",
+    "lang": "en",
+    "stop": "no_stop",
+    "value": "WF-2635"
+  },
+  "bdiag1-tr-newline": {
+    "kind": "copy",
+    "lang": "tr",
+    "stop": "newline",
+    "value": "WF-2635"
+  },
+  "bdiag1-tr-no_stop": {
+    "kind": "copy",
+    "lang": "tr",
+    "stop": "no_stop",
+    "value": "WF-2635"
+  },
+  "bdiag2-en-newline": {
+    "kind": "copy",
+    "lang": "en",
+    "stop": "newline",
+    "value": "HK-7352"
+  },
+  "bdiag2-en-no_stop": {
+    "kind": "copy",
+    "lang": "en",
+    "stop": "no_stop",
+    "value": "HK-7352"
+  },
+  "bdiag2-tr-newline": {
+    "kind": "copy",
+    "lang": "tr",
+    "stop": "newline",
+    "value": "HK-7352"
+  },
+  "bdiag2-tr-no_stop": {
+    "kind": "copy",
+    "lang": "tr",
+    "stop": "no_stop",
+    "value": "HK-7352"
+  },
+  "bdiag3-en-newline": {
+    "kind": "copy",
+    "lang": "en",
+    "stop": "newline",
+    "value": "VM-5418"
+  },
+  "bdiag3-en-no_stop": {
+    "kind": "copy",
+    "lang": "en",
+    "stop": "no_stop",
+    "value": "VM-5418"
+  },
+  "bdiag3-tr-newline": {
+    "kind": "copy",
+    "lang": "tr",
+    "stop": "newline",
+    "value": "VM-5418"
+  },
+  "bdiag3-tr-no_stop": {
+    "kind": "copy",
+    "lang": "tr",
+    "stop": "no_stop",
+    "value": "VM-5418"
+  },
+  "bdiag4-en-newline": {
+    "kind": "number",
+    "lang": "en",
+    "stop": "newline",
+    "value": "71"
+  },
+  "bdiag4-en-no_stop": {
+    "kind": "number",
+    "lang": "en",
+    "stop": "no_stop",
+    "value": "71"
+  },
+  "bdiag4-tr-newline": {
+    "kind": "number",
+    "lang": "tr",
+    "stop": "newline",
+    "value": "71"
+  },
+  "bdiag4-tr-no_stop": {
+    "kind": "number",
+    "lang": "tr",
+    "stop": "no_stop",
+    "value": "71"
+  },
+  "bdiag5-en-newline": {
+    "kind": "number",
+    "lang": "en",
+    "stop": "newline",
+    "value": "84"
+  },
+  "bdiag5-en-no_stop": {
+    "kind": "number",
+    "lang": "en",
+    "stop": "no_stop",
+    "value": "84"
+  },
+  "bdiag5-tr-newline": {
+    "kind": "number",
+    "lang": "tr",
+    "stop": "newline",
+    "value": "84"
+  },
+  "bdiag5-tr-no_stop": {
+    "kind": "number",
+    "lang": "tr",
+    "stop": "no_stop",
+    "value": "84"
+  },
+  "bdiag6-en-newline": {
+    "kind": "number",
+    "lang": "en",
+    "stop": "newline",
+    "value": "39"
+  },
+  "bdiag6-en-no_stop": {
+    "kind": "number",
+    "lang": "en",
+    "stop": "no_stop",
+    "value": "39"
+  },
+  "bdiag6-tr-newline": {
+    "kind": "number",
+    "lang": "tr",
+    "stop": "newline",
+    "value": "39"
+  },
+  "bdiag6-tr-no_stop": {
+    "kind": "number",
+    "lang": "tr",
+    "stop": "no_stop",
+    "value": "39"
+  },
+  "bdiag7-en-newline": {
+    "kind": "number",
+    "lang": "en",
+    "stop": "newline",
+    "value": "63"
+  },
+  "bdiag7-en-no_stop": {
+    "kind": "number",
+    "lang": "en",
+    "stop": "no_stop",
+    "value": "63"
+  },
+  "bdiag7-tr-newline": {
+    "kind": "number",
+    "lang": "tr",
+    "stop": "newline",
+    "value": "63"
+  },
+  "bdiag7-tr-no_stop": {
+    "kind": "number",
+    "lang": "tr",
+    "stop": "no_stop",
+    "value": "63"
+  }
+}

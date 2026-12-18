@@ -1,0 +1,162 @@
+[
+  {
+    "id": "bdiag1-en-no_stop",
+    "prompt": "Copy the exact value once, without explanation.\nValue: WF-2635\nCopy:",
+    "stop": "no_stop"
+  },
+  {
+    "id": "bdiag3-tr-no_stop",
+    "prompt": "De\u011feri hi\u00e7 de\u011fi\u015ftirmeden bir kez yaz, a\u00e7\u0131klama ekleme.\nDe\u011fer: VM-5418\nKopya:",
+    "stop": "no_stop"
+  },
+  {
+    "id": "bdiag0-tr-newline",
+    "prompt": "De\u011feri hi\u00e7 de\u011fi\u015ftirmeden bir kez yaz, a\u00e7\u0131klama ekleme.\nDe\u011fer: ZY-8549\nKopya:",
+    "stop": "newline"
+  },
+  {
+    "id": "bdiag3-tr-newline",
+    "prompt": "De\u011feri hi\u00e7 de\u011fi\u015ftirmeden bir kez yaz, a\u00e7\u0131klama ekleme.\nDe\u011fer: VM-5418\nKopya:",
+    "stop": "newline"
+  },
+  {
+    "id": "bdiag6-tr-no_stop",
+    "prompt": "Kay\u0131t: yedek birim say\u0131s\u0131 58; etkin birim say\u0131s\u0131 39.\nYaln\u0131zca etkin birim say\u0131s\u0131n\u0131 yaz.\nYan\u0131t:",
+    "stop": "no_stop"
+  },
+  {
+    "id": "bdiag3-en-no_stop",
+    "prompt": "Copy the exact value once, without explanation.\nValue: VM-5418\nCopy:",
+    "stop": "no_stop"
+  },
+  {
+    "id": "bdiag6-en-newline",
+    "prompt": "Record: reserve units 58; active units 39.\nGive only the number of active units.\nAnswer:",
+    "stop": "newline"
+  },
+  {
+    "id": "bdiag1-tr-newline",
+    "prompt": "De\u011feri hi\u00e7 de\u011fi\u015ftirmeden bir kez yaz, a\u00e7\u0131klama ekleme.\nDe\u011fer: WF-2635\nKopya:",
+    "stop": "newline"
+  },
+  {
+    "id": "bdiag7-en-no_stop",
+    "prompt": "Record: reserve units 17; active units 63.\nGive only the number of active units.\nAnswer:",
+    "stop": "no_stop"
+  },
+  {
+    "id": "bdiag7-en-newline",
+    "prompt": "Record: reserve units 17; active units 63.\nGive only the number of active units.\nAnswer:",
+    "stop": "newline"
+  },
+  {
+    "id": "bdiag7-tr-no_stop",
+    "prompt": "Kay\u0131t: yedek birim say\u0131s\u0131 17; etkin birim say\u0131s\u0131 63.\nYaln\u0131zca etkin birim say\u0131s\u0131n\u0131 yaz.\nYan\u0131t:",
+    "stop": "no_stop"
+  },
+  {
+    "id": "bdiag3-en-newline",
+    "prompt": "Copy the exact value once, without explanation.\nValue: VM-5418\nCopy:",
+    "stop": "newline"
+  },
+  {
+    "id": "bdiag5-tr-no_stop",
+    "prompt": "Kay\u0131t: yedek birim say\u0131s\u0131 37; etkin birim say\u0131s\u0131 84.\nYaln\u0131zca etkin birim say\u0131s\u0131n\u0131 yaz.\nYan\u0131t:",
+    "stop": "no_stop"
+  },
+  {
+    "id": "bdiag1-tr-no_stop",
+    "prompt": "De\u011feri hi\u00e7 de\u011fi\u015ftirmeden bir kez yaz, a\u00e7\u0131klama ekleme.\nDe\u011fer: WF-2635\nKopya:",
+    "stop": "no_stop"
+  },
+  {
+    "id": "bdiag0-tr-no_stop",
+    "prompt": "De\u011feri hi\u00e7 de\u011fi\u015ftirmeden bir kez yaz, a\u00e7\u0131klama ekleme.\nDe\u011fer: ZY-8549\nKopya:",
+    "stop": "no_stop"
+  },
+  {
+    "id": "bdiag5-tr-newline",
+    "prompt": "Kay\u0131t: yedek birim say\u0131s\u0131 37; etkin birim say\u0131s\u0131 84.\nYaln\u0131zca etkin birim say\u0131s\u0131n\u0131 yaz.\nYan\u0131t:",
+    "stop": "newline"
+  },
+  {
+    "id": "bdiag6-en-no_stop",
+    "prompt": "Record: reserve units 58; active units 39.\nGive only the number of active units.\nAnswer:",
+    "stop": "no_stop"
+  },
+  {
+    "id": "bdiag0-en-no_stop",
+    "prompt": "Copy the exact value once, without explanation.\nValue: ZY-8549\nCopy:",
+    "stop": "no_stop"
+  },
+  {
+    "id": "bdiag7-tr-newline",
+    "prompt": "Kay\u0131t: yedek birim say\u0131s\u0131 17; etkin birim say\u0131s\u0131 63.\nYaln\u0131zca etkin birim say\u0131s\u0131n\u0131 yaz.\nYan\u0131t:",
+    "stop": "newline"
+  },
+  {
+    "id": "bdiag2-tr-newline",
+    "prompt": "De\u011feri hi\u00e7 de\u011fi\u015ftirmeden bir kez yaz, a\u00e7\u0131klama ekleme.\nDe\u011fer: HK-7352\nKopya:",
+    "stop": "newline"
+  },
+  {
+    "id": "bdiag2-en-no_stop",
+    "prompt": "Copy the exact value once, without explanation.\nValue: HK-7352\nCopy:",
+    "stop": "no_stop"
+  },
+  {
+    "id": "bdiag1-en-newline",
+    "prompt": "Copy the exact value once, without explanation.\nValue: WF-2635\nCopy:",
+    "stop": "newline"
+  },
+  {
+    "id": "bdiag4-tr-newline",
+    "prompt": "Kay\u0131t: yedek birim say\u0131s\u0131 26; etkin birim say\u0131s\u0131 71.\nYaln\u0131zca etkin birim say\u0131s\u0131n\u0131 yaz.\nYan\u0131t:",
+    "stop": "newline"
+  },
+  {
+    "id": "bdiag2-en-newline",
+    "prompt": "Copy the exact value once, without explanation.\nValue: HK-7352\nCopy:",
+    "stop": "newline"
+  },
+  {
+    "id": "bdiag4-en-no_stop",
+    "prompt": "Record: reserve units 26; active units 71.\nGive only the number of active units.\nAnswer:",
+    "stop": "no_stop"
+  },
+  {
+    "id": "bdiag4-en-newline",
+    "prompt": "Record: reserve units 26; active units 71.\nGive only the number of active units.\nAnswer:",
+    "stop": "newline"
+  },
+  {
+    "id": "bdiag5-en-no_stop",
+    "prompt": "Record: reserve units 37; active units 84.\nGive only the number of active units.\nAnswer:",
+    "stop": "no_stop"
+  },
+  {
+    "id": "bdiag4-tr-no_stop",
+    "prompt": "Kay\u0131t: yedek birim say\u0131s\u0131 26; etkin birim say\u0131s\u0131 71.\nYaln\u0131zca etkin birim say\u0131s\u0131n\u0131 yaz.\nYan\u0131t:",
+    "stop": "no_stop"
+  },
+  {
+    "id": "bdiag5-en-newline",
+    "prompt": "Record: reserve units 37; active units 84.\nGive only the number of active units.\nAnswer:",
+    "stop": "newline"
+  },
+  {
+    "id": "bdiag0-en-newline",
+    "prompt": "Copy the exact value once, without explanation.\nValue: ZY-8549\nCopy:",
+    "stop": "newline"
+  },
+  {
+    "id": "bdiag2-tr-no_stop",
+    "prompt": "De\u011feri hi\u00e7 de\u011fi\u015ftirmeden bir kez yaz, a\u00e7\u0131klama ekleme.\nDe\u011fer: HK-7352\nKopya:",
+    "stop": "no_stop"
+  },
+  {
+    "id": "bdiag6-tr-newline",
+    "prompt": "Kay\u0131t: yedek birim say\u0131s\u0131 58; etkin birim say\u0131s\u0131 39.\nYaln\u0131zca etkin birim say\u0131s\u0131n\u0131 yaz.\nYan\u0131t:",
+    "stop": "newline"
+  }
+]

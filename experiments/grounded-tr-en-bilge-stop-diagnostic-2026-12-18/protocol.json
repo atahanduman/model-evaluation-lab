@@ -1,0 +1,10 @@
+{
+  "plan_sha256": "9ea4d0141eb20fc2ad86ea07e9a5aaf4fe8d036e3ef676bdbcee6e657c78a34a",
+  "gold_sha256": "e5816c5134f299b44b29072d11db5fbf07fdeb41a800bd0269950c73c780ec1e",
+  "runner_sha256": "92ed4484f8e6e5080feb22a66615cb9061c1fa6a584dcf6097c655d786e71e7c",
+  "scorer_sha256": "5c08c982c76708fd6cb738610079fb39b2edbc3b6944960baaf3b460384b6c3f",
+  "stop_capture_sha256": "045cda204d7128ef2b577ed7c0a99a0f74bfe6d2fcf2e3b57b961bad938c098a",
+  "n": 32,
+  "windows": 16,
+  "design": "Same prompt and model settings except newline stop on/off within case. 8 synthetic families x 2 languages x 2 stop settings, per model. No examples/answer suffix; value occurs in source by necessity. Single distinct target or distractor-shaped atom for content, strict trim exact, blank/default zero separately. Server-provided stop type only."
+}
