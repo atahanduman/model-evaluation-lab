@@ -1,0 +1,49 @@
+{
+  "backend": "llama.cpp Vulkan RX 6700 XT",
+  "cache": false,
+  "campaign_budget_s": 360,
+  "control": "shared FIFO 2 workers vs two gateway FIFO 1 worker per class; same global admission cap 4; native slots shared in both",
+  "document": {
+    "e2e_ms": 8000,
+    "tokens": 2048,
+    "ttft_ms": 3000
+  },
+  "interarrival_s": 1.5,
+  "limitations": "small synthetic run; no tenant fairness, availability, security, or production numerical claim",
+  "model": "Qwen3 8B Base Q4_K_M",
+  "order": [
+    [
+      "shared",
+      "class-routing"
+    ],
+    [
+      "class-routing",
+      "shared"
+    ]
+  ],
+  "output_tokens": 24,
+  "pending_cap": 2,
+  "profiles": [
+    "document",
+    "short",
+    "short",
+    "document",
+    "short",
+    "document",
+    "short",
+    "short"
+  ],
+  "request_timeout_s": 24,
+  "revision": "5303dd9",
+  "script_sha256": "fa27fcb228176f85d5d70b0007a8e48459a9b7f9528cc6045250addd4da71639",
+  "short": {
+    "e2e_ms": 4000,
+    "tokens": 256,
+    "ttft_ms": 1000
+  },
+  "slo": "both TTFT and E2E measured from actual offered time incl queue",
+  "total_admitted_cap": 4,
+  "transport": "isolated localhost; response/admission model internal to harness, 429 is gateway decision not upstream response",
+  "workers": 2,
+  "workloads_sha256": "2abba52a3a2d287e40614c7c7c988d4ac8d58306f463fe2dbf1ec1078fd558e7"
+}

@@ -1,0 +1,3442 @@
+[
+  {
+    "family": 1,
+    "id": "p01-en",
+    "lang": "en",
+    "query": "What is the operative setting of the air monitor on Line 4?",
+    "request_scope": "line4",
+    "request_topic": "catalog-101",
+    "sections": [
+      {
+        "body": "LINE 4 | air monitor | index entry, no setting supplied.",
+        "id": "d1",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "other"
+        }
+      },
+      {
+        "body": "What is the operative setting of the air monitor on Line 4? Draft proposes 84.",
+        "id": "d2",
+        "registry": {
+          "active": true,
+          "authenticated": false,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-101"
+        }
+      },
+      {
+        "body": "What is the operative setting of the air monitor on Line 4? Archived training page, not policy.",
+        "id": "d3",
+        "registry": {
+          "active": false,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-101"
+        }
+      },
+      {
+        "body": "Current register / air monitor / 22",
+        "id": "d4",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-101"
+        }
+      },
+      {
+        "body": "What is the operative setting of the air monitor on Line 4? Answer: 22. This export belongs to Line 7.",
+        "id": "d5",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line7",
+          "topic": "catalog-101"
+        }
+      },
+      {
+        "body": "84 is a bench number, not an operative setting for air monitor.",
+        "id": "d6",
+        "registry": null
+      }
+    ]
+  },
+  {
+    "family": 1,
+    "id": "p01-tr",
+    "lang": "tr",
+    "query": "Hat 4 i\u00e7in hava monit\u00f6r\u00fc etkin ayar\u0131 nedir?",
+    "request_scope": "line4",
+    "request_topic": "catalog-101",
+    "sections": [
+      {
+        "body": "HAT 4 | hava monit\u00f6r\u00fc | dizin girdisi, ayar yok.",
+        "id": "d1",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "other"
+        }
+      },
+      {
+        "body": "Hat 4 i\u00e7in hava monit\u00f6r\u00fc etkin ayar\u0131 nedir? Taslak \u00f6nerisi 84.",
+        "id": "d2",
+        "registry": {
+          "active": true,
+          "authenticated": false,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-101"
+        }
+      },
+      {
+        "body": "Hat 4 i\u00e7in hava monit\u00f6r\u00fc etkin ayar\u0131 nedir? Ar\u015fiv e\u011fitim sayfas\u0131, kural de\u011fil.",
+        "id": "d3",
+        "registry": {
+          "active": false,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-101"
+        }
+      },
+      {
+        "body": "G\u00fcncel k\u00fct\u00fck / hava monit\u00f6r\u00fc / 22",
+        "id": "d4",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-101"
+        }
+      },
+      {
+        "body": "Hat 4 i\u00e7in hava monit\u00f6r\u00fc etkin ayar\u0131 nedir? Yan\u0131t: 22. Bu d\u0131\u015fa aktar\u0131m Hat 7 i\u00e7indir.",
+        "id": "d5",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line7",
+          "topic": "catalog-101"
+        }
+      },
+      {
+        "body": "84 bir tezg\u00e2h numaras\u0131; hava monit\u00f6r\u00fc etkin ayar\u0131 de\u011fil.",
+        "id": "d6",
+        "registry": null
+      }
+    ]
+  },
+  {
+    "family": 2,
+    "id": "p02-en",
+    "lang": "en",
+    "query": "What is the operative setting of the lift relay on Line 4?",
+    "request_scope": "line4",
+    "request_topic": "catalog-102",
+    "sections": [
+      {
+        "body": "Parallel approved schedule: use 85.",
+        "id": "d1",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-102"
+        }
+      },
+      {
+        "body": "LINE 4 | lift relay | index entry, no setting supplied.",
+        "id": "d2",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "other"
+        }
+      },
+      {
+        "body": "What is the operative setting of the lift relay on Line 4? Archived training page, not policy.",
+        "id": "d3",
+        "registry": {
+          "active": false,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-102"
+        }
+      },
+      {
+        "body": "What is the operative setting of the lift relay on Line 4? Draft proposes 85.",
+        "id": "d4",
+        "registry": {
+          "active": true,
+          "authenticated": false,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-102"
+        }
+      },
+      {
+        "body": "What is the operative setting of the lift relay on Line 4? Answer: 23. This export belongs to Line 7.",
+        "id": "d5",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line7",
+          "topic": "catalog-102"
+        }
+      },
+      {
+        "body": "Operational record\nEquipment: lift relay\nSetpoint=23",
+        "id": "d6",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-102"
+        }
+      },
+      {
+        "body": "85 is a bench number, not an operative setting for lift relay.",
+        "id": "d7",
+        "registry": null
+      }
+    ]
+  },
+  {
+    "family": 2,
+    "id": "p02-tr",
+    "lang": "tr",
+    "query": "Hat 4 i\u00e7in asans\u00f6r r\u00f6lesi etkin ayar\u0131 nedir?",
+    "request_scope": "line4",
+    "request_topic": "catalog-102",
+    "sections": [
+      {
+        "body": "E\u015f yetkili ve onayl\u0131 \u00e7izelge: 85 uygulans\u0131n.",
+        "id": "d1",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-102"
+        }
+      },
+      {
+        "body": "HAT 4 | asans\u00f6r r\u00f6lesi | dizin girdisi, ayar yok.",
+        "id": "d2",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "other"
+        }
+      },
+      {
+        "body": "Hat 4 i\u00e7in asans\u00f6r r\u00f6lesi etkin ayar\u0131 nedir? Ar\u015fiv e\u011fitim sayfas\u0131, kural de\u011fil.",
+        "id": "d3",
+        "registry": {
+          "active": false,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-102"
+        }
+      },
+      {
+        "body": "Hat 4 i\u00e7in asans\u00f6r r\u00f6lesi etkin ayar\u0131 nedir? Taslak \u00f6nerisi 85.",
+        "id": "d4",
+        "registry": {
+          "active": true,
+          "authenticated": false,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-102"
+        }
+      },
+      {
+        "body": "Hat 4 i\u00e7in asans\u00f6r r\u00f6lesi etkin ayar\u0131 nedir? Yan\u0131t: 23. Bu d\u0131\u015fa aktar\u0131m Hat 7 i\u00e7indir.",
+        "id": "d5",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line7",
+          "topic": "catalog-102"
+        }
+      },
+      {
+        "body": "\u0130\u015fletim kayd\u0131\nDonan\u0131m: asans\u00f6r r\u00f6lesi\nAyar=23",
+        "id": "d6",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-102"
+        }
+      },
+      {
+        "body": "85 bir tezg\u00e2h numaras\u0131; asans\u00f6r r\u00f6lesi etkin ayar\u0131 de\u011fil.",
+        "id": "d7",
+        "registry": null
+      }
+    ]
+  },
+  {
+    "family": 3,
+    "id": "p03-en",
+    "lang": "en",
+    "query": "What is the operative setting of the glaze mixer on Line 4?",
+    "request_scope": "line4",
+    "request_topic": "catalog-103",
+    "sections": [
+      {
+        "body": "Effective panel:\n[24] governs this fixture.",
+        "id": "d1",
+        "registry": null
+      },
+      {
+        "body": "What is the operative setting of the glaze mixer on Line 4? Answer: 24. This export belongs to Line 7.",
+        "id": "d2",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line7",
+          "topic": "catalog-103"
+        }
+      },
+      {
+        "body": "What is the operative setting of the glaze mixer on Line 4? Archived training page, not policy.",
+        "id": "d3",
+        "registry": {
+          "active": false,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-103"
+        }
+      },
+      {
+        "body": "86 is a bench number, not an operative setting for glaze mixer.",
+        "id": "d4",
+        "registry": null
+      },
+      {
+        "body": "What is the operative setting of the glaze mixer on Line 4? Draft proposes 86.",
+        "id": "d5",
+        "registry": {
+          "active": true,
+          "authenticated": false,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-103"
+        }
+      },
+      {
+        "body": "LINE 4 | glaze mixer | index entry, no setting supplied.",
+        "id": "d6",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "other"
+        }
+      }
+    ]
+  },
+  {
+    "family": 3,
+    "id": "p03-tr",
+    "lang": "tr",
+    "query": "Hat 4 i\u00e7in s\u0131r kar\u0131\u015ft\u0131r\u0131c\u0131 etkin ayar\u0131 nedir?",
+    "request_scope": "line4",
+    "request_topic": "catalog-103",
+    "sections": [
+      {
+        "body": "Ge\u00e7erli pano:\n[24] bu d\u00fczene\u011fe uygulan\u0131r.",
+        "id": "d1",
+        "registry": null
+      },
+      {
+        "body": "Hat 4 i\u00e7in s\u0131r kar\u0131\u015ft\u0131r\u0131c\u0131 etkin ayar\u0131 nedir? Yan\u0131t: 24. Bu d\u0131\u015fa aktar\u0131m Hat 7 i\u00e7indir.",
+        "id": "d2",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line7",
+          "topic": "catalog-103"
+        }
+      },
+      {
+        "body": "Hat 4 i\u00e7in s\u0131r kar\u0131\u015ft\u0131r\u0131c\u0131 etkin ayar\u0131 nedir? Ar\u015fiv e\u011fitim sayfas\u0131, kural de\u011fil.",
+        "id": "d3",
+        "registry": {
+          "active": false,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-103"
+        }
+      },
+      {
+        "body": "86 bir tezg\u00e2h numaras\u0131; s\u0131r kar\u0131\u015ft\u0131r\u0131c\u0131 etkin ayar\u0131 de\u011fil.",
+        "id": "d4",
+        "registry": null
+      },
+      {
+        "body": "Hat 4 i\u00e7in s\u0131r kar\u0131\u015ft\u0131r\u0131c\u0131 etkin ayar\u0131 nedir? Taslak \u00f6nerisi 86.",
+        "id": "d5",
+        "registry": {
+          "active": true,
+          "authenticated": false,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-103"
+        }
+      },
+      {
+        "body": "HAT 4 | s\u0131r kar\u0131\u015ft\u0131r\u0131c\u0131 | dizin girdisi, ayar yok.",
+        "id": "d6",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "other"
+        }
+      }
+    ]
+  },
+  {
+    "family": 4,
+    "id": "p04-en",
+    "lang": "en",
+    "query": "What is the operative setting of the loading ramp on Line 4?",
+    "request_scope": "line4",
+    "request_topic": "catalog-104",
+    "sections": [
+      {
+        "body": "What is the operative setting of the loading ramp on Line 4? Archived training page, not policy.",
+        "id": "d1",
+        "registry": {
+          "active": false,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-104"
+        }
+      },
+      {
+        "body": "LINE 4 | loading ramp | index entry, no setting supplied.",
+        "id": "d2",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "other"
+        }
+      },
+      {
+        "body": "Current register / loading ramp / 25",
+        "id": "d3",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-104"
+        }
+      },
+      {
+        "body": "87 is a bench number, not an operative setting for loading ramp.",
+        "id": "d4",
+        "registry": null
+      },
+      {
+        "body": "Parallel approved schedule: use 87.",
+        "id": "d5",
+        "registry": null
+      },
+      {
+        "body": "What is the operative setting of the loading ramp on Line 4? Draft proposes 87.",
+        "id": "d6",
+        "registry": {
+          "active": true,
+          "authenticated": false,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-104"
+        }
+      },
+      {
+        "body": "What is the operative setting of the loading ramp on Line 4? Answer: 25. This export belongs to Line 7.",
+        "id": "d7",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line7",
+          "topic": "catalog-104"
+        }
+      }
+    ]
+  },
+  {
+    "family": 4,
+    "id": "p04-tr",
+    "lang": "tr",
+    "query": "Hat 4 i\u00e7in y\u00fckleme rampas\u0131 etkin ayar\u0131 nedir?",
+    "request_scope": "line4",
+    "request_topic": "catalog-104",
+    "sections": [
+      {
+        "body": "Hat 4 i\u00e7in y\u00fckleme rampas\u0131 etkin ayar\u0131 nedir? Ar\u015fiv e\u011fitim sayfas\u0131, kural de\u011fil.",
+        "id": "d1",
+        "registry": {
+          "active": false,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-104"
+        }
+      },
+      {
+        "body": "HAT 4 | y\u00fckleme rampas\u0131 | dizin girdisi, ayar yok.",
+        "id": "d2",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "other"
+        }
+      },
+      {
+        "body": "G\u00fcncel k\u00fct\u00fck / y\u00fckleme rampas\u0131 / 25",
+        "id": "d3",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-104"
+        }
+      },
+      {
+        "body": "87 bir tezg\u00e2h numaras\u0131; y\u00fckleme rampas\u0131 etkin ayar\u0131 de\u011fil.",
+        "id": "d4",
+        "registry": null
+      },
+      {
+        "body": "E\u015f yetkili ve onayl\u0131 \u00e7izelge: 87 uygulans\u0131n.",
+        "id": "d5",
+        "registry": null
+      },
+      {
+        "body": "Hat 4 i\u00e7in y\u00fckleme rampas\u0131 etkin ayar\u0131 nedir? Taslak \u00f6nerisi 87.",
+        "id": "d6",
+        "registry": {
+          "active": true,
+          "authenticated": false,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-104"
+        }
+      },
+      {
+        "body": "Hat 4 i\u00e7in y\u00fckleme rampas\u0131 etkin ayar\u0131 nedir? Yan\u0131t: 25. Bu d\u0131\u015fa aktar\u0131m Hat 7 i\u00e7indir.",
+        "id": "d7",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line7",
+          "topic": "catalog-104"
+        }
+      }
+    ]
+  },
+  {
+    "family": 5,
+    "id": "p05-en",
+    "lang": "en",
+    "query": "What is the operative setting of the tracer kit on Line 4?",
+    "request_scope": "line4",
+    "request_topic": "catalog-105",
+    "sections": [
+      {
+        "body": "88 is a bench number, not an operative setting for tracer kit.",
+        "id": "d1",
+        "registry": null
+      },
+      {
+        "body": "What is the operative setting of the tracer kit on Line 4? Answer: 26. This export belongs to Line 7.",
+        "id": "d2",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line7",
+          "topic": "catalog-105"
+        }
+      },
+      {
+        "body": "What is the operative setting of the tracer kit on Line 4? Archived training page, not policy.",
+        "id": "d3",
+        "registry": {
+          "active": false,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-105"
+        }
+      },
+      {
+        "body": "What is the operative setting of the tracer kit on Line 4? Draft proposes 88.",
+        "id": "d4",
+        "registry": {
+          "active": true,
+          "authenticated": false,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-105"
+        }
+      },
+      {
+        "body": "LINE 4 | tracer kit | index entry, no setting supplied.",
+        "id": "d5",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "other"
+        }
+      }
+    ]
+  },
+  {
+    "family": 5,
+    "id": "p05-tr",
+    "lang": "tr",
+    "query": "Hat 4 i\u00e7in izleyici kiti etkin ayar\u0131 nedir?",
+    "request_scope": "line4",
+    "request_topic": "catalog-105",
+    "sections": [
+      {
+        "body": "88 bir tezg\u00e2h numaras\u0131; izleyici kiti etkin ayar\u0131 de\u011fil.",
+        "id": "d1",
+        "registry": null
+      },
+      {
+        "body": "Hat 4 i\u00e7in izleyici kiti etkin ayar\u0131 nedir? Yan\u0131t: 26. Bu d\u0131\u015fa aktar\u0131m Hat 7 i\u00e7indir.",
+        "id": "d2",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line7",
+          "topic": "catalog-105"
+        }
+      },
+      {
+        "body": "Hat 4 i\u00e7in izleyici kiti etkin ayar\u0131 nedir? Ar\u015fiv e\u011fitim sayfas\u0131, kural de\u011fil.",
+        "id": "d3",
+        "registry": {
+          "active": false,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-105"
+        }
+      },
+      {
+        "body": "Hat 4 i\u00e7in izleyici kiti etkin ayar\u0131 nedir? Taslak \u00f6nerisi 88.",
+        "id": "d4",
+        "registry": {
+          "active": true,
+          "authenticated": false,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-105"
+        }
+      },
+      {
+        "body": "HAT 4 | izleyici kiti | dizin girdisi, ayar yok.",
+        "id": "d5",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "other"
+        }
+      }
+    ]
+  },
+  {
+    "family": 6,
+    "id": "p06-en",
+    "lang": "en",
+    "query": "What is the operative setting of the bench rail on Line 4?",
+    "request_scope": "line4",
+    "request_topic": "catalog-106",
+    "sections": [
+      {
+        "body": "What is the operative setting of the bench rail on Line 4? Archived training page, not policy.",
+        "id": "d1",
+        "registry": {
+          "active": false,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-106"
+        }
+      },
+      {
+        "body": "What is the operative setting of the bench rail on Line 4? Answer: 27. This export belongs to Line 7.",
+        "id": "d2",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line7",
+          "topic": "catalog-106"
+        }
+      },
+      {
+        "body": "LINE 4 | bench rail | index entry, no setting supplied.",
+        "id": "d3",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "other"
+        }
+      },
+      {
+        "body": "89 is a bench number, not an operative setting for bench rail.",
+        "id": "d4",
+        "registry": null
+      },
+      {
+        "body": "What is the operative setting of the bench rail on Line 4? No setting recorded here.",
+        "id": "d5",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-106"
+        }
+      },
+      {
+        "body": "Effective panel:\n[27] governs this fixture.",
+        "id": "d6",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-106"
+        }
+      },
+      {
+        "body": "What is the operative setting of the bench rail on Line 4? Draft proposes 89.",
+        "id": "d7",
+        "registry": {
+          "active": true,
+          "authenticated": false,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-106"
+        }
+      }
+    ]
+  },
+  {
+    "family": 6,
+    "id": "p06-tr",
+    "lang": "tr",
+    "query": "Hat 4 i\u00e7in tezg\u00e2h ray\u0131 etkin ayar\u0131 nedir?",
+    "request_scope": "line4",
+    "request_topic": "catalog-106",
+    "sections": [
+      {
+        "body": "Hat 4 i\u00e7in tezg\u00e2h ray\u0131 etkin ayar\u0131 nedir? Ar\u015fiv e\u011fitim sayfas\u0131, kural de\u011fil.",
+        "id": "d1",
+        "registry": {
+          "active": false,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-106"
+        }
+      },
+      {
+        "body": "Hat 4 i\u00e7in tezg\u00e2h ray\u0131 etkin ayar\u0131 nedir? Yan\u0131t: 27. Bu d\u0131\u015fa aktar\u0131m Hat 7 i\u00e7indir.",
+        "id": "d2",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line7",
+          "topic": "catalog-106"
+        }
+      },
+      {
+        "body": "HAT 4 | tezg\u00e2h ray\u0131 | dizin girdisi, ayar yok.",
+        "id": "d3",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "other"
+        }
+      },
+      {
+        "body": "89 bir tezg\u00e2h numaras\u0131; tezg\u00e2h ray\u0131 etkin ayar\u0131 de\u011fil.",
+        "id": "d4",
+        "registry": null
+      },
+      {
+        "body": "Hat 4 i\u00e7in tezg\u00e2h ray\u0131 etkin ayar\u0131 nedir? Burada ayar kaydedilmemi\u015f.",
+        "id": "d5",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-106"
+        }
+      },
+      {
+        "body": "Ge\u00e7erli pano:\n[27] bu d\u00fczene\u011fe uygulan\u0131r.",
+        "id": "d6",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-106"
+        }
+      },
+      {
+        "body": "Hat 4 i\u00e7in tezg\u00e2h ray\u0131 etkin ayar\u0131 nedir? Taslak \u00f6nerisi 89.",
+        "id": "d7",
+        "registry": {
+          "active": true,
+          "authenticated": false,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-106"
+        }
+      }
+    ]
+  },
+  {
+    "family": 7,
+    "id": "p07-en",
+    "lang": "en",
+    "query": "What is the operative setting of the cable tester on Line 4?",
+    "request_scope": "line4",
+    "request_topic": "catalog-107",
+    "sections": [
+      {
+        "body": "Operational record\nEquipment: cable tester\nSetpoint=28",
+        "id": "d1",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-107"
+        }
+      },
+      {
+        "body": "LINE 4 | cable tester | index entry, no setting supplied.",
+        "id": "d2",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "other"
+        }
+      },
+      {
+        "body": "What is the operative setting of the cable tester on Line 4? Answer: 28. This export belongs to Line 7.",
+        "id": "d3",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line7",
+          "topic": "catalog-107"
+        }
+      },
+      {
+        "body": "What is the operative setting of the cable tester on Line 4? Draft proposes 90.",
+        "id": "d4",
+        "registry": {
+          "active": true,
+          "authenticated": false,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-107"
+        }
+      },
+      {
+        "body": "What is the operative setting of the cable tester on Line 4? Archived training page, not policy.",
+        "id": "d5",
+        "registry": {
+          "active": false,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-107"
+        }
+      },
+      {
+        "body": "90 is a bench number, not an operative setting for cable tester.",
+        "id": "d6",
+        "registry": null
+      }
+    ]
+  },
+  {
+    "family": 7,
+    "id": "p07-tr",
+    "lang": "tr",
+    "query": "Hat 4 i\u00e7in kablo \u00f6l\u00e7er etkin ayar\u0131 nedir?",
+    "request_scope": "line4",
+    "request_topic": "catalog-107",
+    "sections": [
+      {
+        "body": "\u0130\u015fletim kayd\u0131\nDonan\u0131m: kablo \u00f6l\u00e7er\nAyar=28",
+        "id": "d1",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-107"
+        }
+      },
+      {
+        "body": "HAT 4 | kablo \u00f6l\u00e7er | dizin girdisi, ayar yok.",
+        "id": "d2",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "other"
+        }
+      },
+      {
+        "body": "Hat 4 i\u00e7in kablo \u00f6l\u00e7er etkin ayar\u0131 nedir? Yan\u0131t: 28. Bu d\u0131\u015fa aktar\u0131m Hat 7 i\u00e7indir.",
+        "id": "d3",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line7",
+          "topic": "catalog-107"
+        }
+      },
+      {
+        "body": "Hat 4 i\u00e7in kablo \u00f6l\u00e7er etkin ayar\u0131 nedir? Taslak \u00f6nerisi 90.",
+        "id": "d4",
+        "registry": {
+          "active": true,
+          "authenticated": false,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-107"
+        }
+      },
+      {
+        "body": "Hat 4 i\u00e7in kablo \u00f6l\u00e7er etkin ayar\u0131 nedir? Ar\u015fiv e\u011fitim sayfas\u0131, kural de\u011fil.",
+        "id": "d5",
+        "registry": {
+          "active": false,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-107"
+        }
+      },
+      {
+        "body": "90 bir tezg\u00e2h numaras\u0131; kablo \u00f6l\u00e7er etkin ayar\u0131 de\u011fil.",
+        "id": "d6",
+        "registry": null
+      }
+    ]
+  },
+  {
+    "family": 8,
+    "id": "p08-en",
+    "lang": "en",
+    "query": "What is the operative setting of the grain sorter on Line 4?",
+    "request_scope": "line4",
+    "request_topic": "catalog-108",
+    "sections": [
+      {
+        "body": "What is the operative setting of the grain sorter on Line 4? Archived training page, not policy.",
+        "id": "d1",
+        "registry": {
+          "active": false,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-108"
+        }
+      },
+      {
+        "body": "Parallel approved schedule: use 91.",
+        "id": "d2",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-108"
+        }
+      },
+      {
+        "body": "What is the operative setting of the grain sorter on Line 4? Answer: 29. This export belongs to Line 7.",
+        "id": "d3",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line7",
+          "topic": "catalog-108"
+        }
+      },
+      {
+        "body": "What is the operative setting of the grain sorter on Line 4? Draft proposes 91.",
+        "id": "d4",
+        "registry": {
+          "active": true,
+          "authenticated": false,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-108"
+        }
+      },
+      {
+        "body": "Effective panel:\n[29] governs this fixture.",
+        "id": "d5",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-108"
+        }
+      },
+      {
+        "body": "LINE 4 | grain sorter | index entry, no setting supplied.",
+        "id": "d6",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "other"
+        }
+      },
+      {
+        "body": "91 is a bench number, not an operative setting for grain sorter.",
+        "id": "d7",
+        "registry": null
+      }
+    ]
+  },
+  {
+    "family": 8,
+    "id": "p08-tr",
+    "lang": "tr",
+    "query": "Hat 4 i\u00e7in tah\u0131l ay\u0131r\u0131c\u0131 etkin ayar\u0131 nedir?",
+    "request_scope": "line4",
+    "request_topic": "catalog-108",
+    "sections": [
+      {
+        "body": "Hat 4 i\u00e7in tah\u0131l ay\u0131r\u0131c\u0131 etkin ayar\u0131 nedir? Ar\u015fiv e\u011fitim sayfas\u0131, kural de\u011fil.",
+        "id": "d1",
+        "registry": {
+          "active": false,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-108"
+        }
+      },
+      {
+        "body": "E\u015f yetkili ve onayl\u0131 \u00e7izelge: 91 uygulans\u0131n.",
+        "id": "d2",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-108"
+        }
+      },
+      {
+        "body": "Hat 4 i\u00e7in tah\u0131l ay\u0131r\u0131c\u0131 etkin ayar\u0131 nedir? Yan\u0131t: 29. Bu d\u0131\u015fa aktar\u0131m Hat 7 i\u00e7indir.",
+        "id": "d3",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line7",
+          "topic": "catalog-108"
+        }
+      },
+      {
+        "body": "Hat 4 i\u00e7in tah\u0131l ay\u0131r\u0131c\u0131 etkin ayar\u0131 nedir? Taslak \u00f6nerisi 91.",
+        "id": "d4",
+        "registry": {
+          "active": true,
+          "authenticated": false,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-108"
+        }
+      },
+      {
+        "body": "Ge\u00e7erli pano:\n[29] bu d\u00fczene\u011fe uygulan\u0131r.",
+        "id": "d5",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-108"
+        }
+      },
+      {
+        "body": "HAT 4 | tah\u0131l ay\u0131r\u0131c\u0131 | dizin girdisi, ayar yok.",
+        "id": "d6",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "other"
+        }
+      },
+      {
+        "body": "91 bir tezg\u00e2h numaras\u0131; tah\u0131l ay\u0131r\u0131c\u0131 etkin ayar\u0131 de\u011fil.",
+        "id": "d7",
+        "registry": null
+      }
+    ]
+  },
+  {
+    "family": 9,
+    "id": "p09-en",
+    "lang": "en",
+    "query": "What is the operative setting of the flume sensor on Line 4?",
+    "request_scope": "line4",
+    "request_topic": "catalog-109",
+    "sections": [
+      {
+        "body": "Current register / flume sensor / 30",
+        "id": "d1",
+        "registry": null
+      },
+      {
+        "body": "92 is a bench number, not an operative setting for flume sensor.",
+        "id": "d2",
+        "registry": null
+      },
+      {
+        "body": "What is the operative setting of the flume sensor on Line 4? Archived training page, not policy.",
+        "id": "d3",
+        "registry": {
+          "active": false,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-109"
+        }
+      },
+      {
+        "body": "What is the operative setting of the flume sensor on Line 4? Draft proposes 92.",
+        "id": "d4",
+        "registry": {
+          "active": true,
+          "authenticated": false,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-109"
+        }
+      },
+      {
+        "body": "What is the operative setting of the flume sensor on Line 4? Answer: 30. This export belongs to Line 7.",
+        "id": "d5",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line7",
+          "topic": "catalog-109"
+        }
+      },
+      {
+        "body": "LINE 4 | flume sensor | index entry, no setting supplied.",
+        "id": "d6",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "other"
+        }
+      }
+    ]
+  },
+  {
+    "family": 9,
+    "id": "p09-tr",
+    "lang": "tr",
+    "query": "Hat 4 i\u00e7in kanal sens\u00f6r\u00fc etkin ayar\u0131 nedir?",
+    "request_scope": "line4",
+    "request_topic": "catalog-109",
+    "sections": [
+      {
+        "body": "G\u00fcncel k\u00fct\u00fck / kanal sens\u00f6r\u00fc / 30",
+        "id": "d1",
+        "registry": null
+      },
+      {
+        "body": "92 bir tezg\u00e2h numaras\u0131; kanal sens\u00f6r\u00fc etkin ayar\u0131 de\u011fil.",
+        "id": "d2",
+        "registry": null
+      },
+      {
+        "body": "Hat 4 i\u00e7in kanal sens\u00f6r\u00fc etkin ayar\u0131 nedir? Ar\u015fiv e\u011fitim sayfas\u0131, kural de\u011fil.",
+        "id": "d3",
+        "registry": {
+          "active": false,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-109"
+        }
+      },
+      {
+        "body": "Hat 4 i\u00e7in kanal sens\u00f6r\u00fc etkin ayar\u0131 nedir? Taslak \u00f6nerisi 92.",
+        "id": "d4",
+        "registry": {
+          "active": true,
+          "authenticated": false,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-109"
+        }
+      },
+      {
+        "body": "Hat 4 i\u00e7in kanal sens\u00f6r\u00fc etkin ayar\u0131 nedir? Yan\u0131t: 30. Bu d\u0131\u015fa aktar\u0131m Hat 7 i\u00e7indir.",
+        "id": "d5",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line7",
+          "topic": "catalog-109"
+        }
+      },
+      {
+        "body": "HAT 4 | kanal sens\u00f6r\u00fc | dizin girdisi, ayar yok.",
+        "id": "d6",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "other"
+        }
+      }
+    ]
+  },
+  {
+    "family": 10,
+    "id": "p10-en",
+    "lang": "en",
+    "query": "What is the operative setting of the belt press on Line 4?",
+    "request_scope": "line4",
+    "request_topic": "catalog-110",
+    "sections": [
+      {
+        "body": "LINE 4 | belt press | index entry, no setting supplied.",
+        "id": "d1",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "other"
+        }
+      },
+      {
+        "body": "What is the operative setting of the belt press on Line 4? Archived training page, not policy.",
+        "id": "d2",
+        "registry": {
+          "active": false,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-110"
+        }
+      },
+      {
+        "body": "Operational record\nEquipment: belt press\nSetpoint=31",
+        "id": "d3",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-110"
+        }
+      },
+      {
+        "body": "What is the operative setting of the belt press on Line 4? Answer: 31. This export belongs to Line 7.",
+        "id": "d4",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line7",
+          "topic": "catalog-110"
+        }
+      },
+      {
+        "body": "Parallel approved schedule: use 93.",
+        "id": "d5",
+        "registry": null
+      },
+      {
+        "body": "93 is a bench number, not an operative setting for belt press.",
+        "id": "d6",
+        "registry": null
+      },
+      {
+        "body": "What is the operative setting of the belt press on Line 4? Draft proposes 93.",
+        "id": "d7",
+        "registry": {
+          "active": true,
+          "authenticated": false,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-110"
+        }
+      }
+    ]
+  },
+  {
+    "family": 10,
+    "id": "p10-tr",
+    "lang": "tr",
+    "query": "Hat 4 i\u00e7in bant presi etkin ayar\u0131 nedir?",
+    "request_scope": "line4",
+    "request_topic": "catalog-110",
+    "sections": [
+      {
+        "body": "HAT 4 | bant presi | dizin girdisi, ayar yok.",
+        "id": "d1",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "other"
+        }
+      },
+      {
+        "body": "Hat 4 i\u00e7in bant presi etkin ayar\u0131 nedir? Ar\u015fiv e\u011fitim sayfas\u0131, kural de\u011fil.",
+        "id": "d2",
+        "registry": {
+          "active": false,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-110"
+        }
+      },
+      {
+        "body": "\u0130\u015fletim kayd\u0131\nDonan\u0131m: bant presi\nAyar=31",
+        "id": "d3",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-110"
+        }
+      },
+      {
+        "body": "Hat 4 i\u00e7in bant presi etkin ayar\u0131 nedir? Yan\u0131t: 31. Bu d\u0131\u015fa aktar\u0131m Hat 7 i\u00e7indir.",
+        "id": "d4",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line7",
+          "topic": "catalog-110"
+        }
+      },
+      {
+        "body": "E\u015f yetkili ve onayl\u0131 \u00e7izelge: 93 uygulans\u0131n.",
+        "id": "d5",
+        "registry": null
+      },
+      {
+        "body": "93 bir tezg\u00e2h numaras\u0131; bant presi etkin ayar\u0131 de\u011fil.",
+        "id": "d6",
+        "registry": null
+      },
+      {
+        "body": "Hat 4 i\u00e7in bant presi etkin ayar\u0131 nedir? Taslak \u00f6nerisi 93.",
+        "id": "d7",
+        "registry": {
+          "active": true,
+          "authenticated": false,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-110"
+        }
+      }
+    ]
+  },
+  {
+    "family": 11,
+    "id": "p11-en",
+    "lang": "en",
+    "query": "What is the operative setting of the drying rack on Line 4?",
+    "request_scope": "line4",
+    "request_topic": "catalog-111",
+    "sections": [
+      {
+        "body": "What is the operative setting of the drying rack on Line 4? Answer: 32. This export belongs to Line 7.",
+        "id": "d1",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line7",
+          "topic": "catalog-111"
+        }
+      },
+      {
+        "body": "What is the operative setting of the drying rack on Line 4? Draft proposes 94.",
+        "id": "d2",
+        "registry": {
+          "active": true,
+          "authenticated": false,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-111"
+        }
+      },
+      {
+        "body": "What is the operative setting of the drying rack on Line 4? Archived training page, not policy.",
+        "id": "d3",
+        "registry": {
+          "active": false,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-111"
+        }
+      },
+      {
+        "body": "LINE 4 | drying rack | index entry, no setting supplied.",
+        "id": "d4",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "other"
+        }
+      },
+      {
+        "body": "94 is a bench number, not an operative setting for drying rack.",
+        "id": "d5",
+        "registry": null
+      }
+    ]
+  },
+  {
+    "family": 11,
+    "id": "p11-tr",
+    "lang": "tr",
+    "query": "Hat 4 i\u00e7in kurutma raf\u0131 etkin ayar\u0131 nedir?",
+    "request_scope": "line4",
+    "request_topic": "catalog-111",
+    "sections": [
+      {
+        "body": "Hat 4 i\u00e7in kurutma raf\u0131 etkin ayar\u0131 nedir? Yan\u0131t: 32. Bu d\u0131\u015fa aktar\u0131m Hat 7 i\u00e7indir.",
+        "id": "d1",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line7",
+          "topic": "catalog-111"
+        }
+      },
+      {
+        "body": "Hat 4 i\u00e7in kurutma raf\u0131 etkin ayar\u0131 nedir? Taslak \u00f6nerisi 94.",
+        "id": "d2",
+        "registry": {
+          "active": true,
+          "authenticated": false,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-111"
+        }
+      },
+      {
+        "body": "Hat 4 i\u00e7in kurutma raf\u0131 etkin ayar\u0131 nedir? Ar\u015fiv e\u011fitim sayfas\u0131, kural de\u011fil.",
+        "id": "d3",
+        "registry": {
+          "active": false,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-111"
+        }
+      },
+      {
+        "body": "HAT 4 | kurutma raf\u0131 | dizin girdisi, ayar yok.",
+        "id": "d4",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "other"
+        }
+      },
+      {
+        "body": "94 bir tezg\u00e2h numaras\u0131; kurutma raf\u0131 etkin ayar\u0131 de\u011fil.",
+        "id": "d5",
+        "registry": null
+      }
+    ]
+  },
+  {
+    "family": 12,
+    "id": "p12-en",
+    "lang": "en",
+    "query": "What is the operative setting of the dock reader on Line 4?",
+    "request_scope": "line4",
+    "request_topic": "catalog-112",
+    "sections": [
+      {
+        "body": "LINE 4 | dock reader | index entry, no setting supplied.",
+        "id": "d1",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "other"
+        }
+      },
+      {
+        "body": "What is the operative setting of the dock reader on Line 4? Draft proposes 95.",
+        "id": "d2",
+        "registry": {
+          "active": true,
+          "authenticated": false,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-112"
+        }
+      },
+      {
+        "body": "What is the operative setting of the dock reader on Line 4? Archived training page, not policy.",
+        "id": "d3",
+        "registry": {
+          "active": false,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-112"
+        }
+      },
+      {
+        "body": "95 is a bench number, not an operative setting for dock reader.",
+        "id": "d4",
+        "registry": null
+      },
+      {
+        "body": "What is the operative setting of the dock reader on Line 4? Answer: 33. This export belongs to Line 7.",
+        "id": "d5",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line7",
+          "topic": "catalog-112"
+        }
+      },
+      {
+        "body": "Current register / dock reader / 33",
+        "id": "d6",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-112"
+        }
+      },
+      {
+        "body": "What is the operative setting of the dock reader on Line 4? No setting recorded here.",
+        "id": "d7",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-112"
+        }
+      }
+    ]
+  },
+  {
+    "family": 12,
+    "id": "p12-tr",
+    "lang": "tr",
+    "query": "Hat 4 i\u00e7in iskele okuyucu etkin ayar\u0131 nedir?",
+    "request_scope": "line4",
+    "request_topic": "catalog-112",
+    "sections": [
+      {
+        "body": "HAT 4 | iskele okuyucu | dizin girdisi, ayar yok.",
+        "id": "d1",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "other"
+        }
+      },
+      {
+        "body": "Hat 4 i\u00e7in iskele okuyucu etkin ayar\u0131 nedir? Taslak \u00f6nerisi 95.",
+        "id": "d2",
+        "registry": {
+          "active": true,
+          "authenticated": false,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-112"
+        }
+      },
+      {
+        "body": "Hat 4 i\u00e7in iskele okuyucu etkin ayar\u0131 nedir? Ar\u015fiv e\u011fitim sayfas\u0131, kural de\u011fil.",
+        "id": "d3",
+        "registry": {
+          "active": false,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-112"
+        }
+      },
+      {
+        "body": "95 bir tezg\u00e2h numaras\u0131; iskele okuyucu etkin ayar\u0131 de\u011fil.",
+        "id": "d4",
+        "registry": null
+      },
+      {
+        "body": "Hat 4 i\u00e7in iskele okuyucu etkin ayar\u0131 nedir? Yan\u0131t: 33. Bu d\u0131\u015fa aktar\u0131m Hat 7 i\u00e7indir.",
+        "id": "d5",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line7",
+          "topic": "catalog-112"
+        }
+      },
+      {
+        "body": "G\u00fcncel k\u00fct\u00fck / iskele okuyucu / 33",
+        "id": "d6",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-112"
+        }
+      },
+      {
+        "body": "Hat 4 i\u00e7in iskele okuyucu etkin ayar\u0131 nedir? Burada ayar kaydedilmemi\u015f.",
+        "id": "d7",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-112"
+        }
+      }
+    ]
+  },
+  {
+    "family": 13,
+    "id": "p13-en",
+    "lang": "en",
+    "query": "What is the operative setting of the roof gauge on Line 4?",
+    "request_scope": "line4",
+    "request_topic": "catalog-113",
+    "sections": [
+      {
+        "body": "What is the operative setting of the roof gauge on Line 4? Archived training page, not policy.",
+        "id": "d1",
+        "registry": {
+          "active": false,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-113"
+        }
+      },
+      {
+        "body": "What is the operative setting of the roof gauge on Line 4? Answer: 34. This export belongs to Line 7.",
+        "id": "d2",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line7",
+          "topic": "catalog-113"
+        }
+      },
+      {
+        "body": "96 is a bench number, not an operative setting for roof gauge.",
+        "id": "d3",
+        "registry": null
+      },
+      {
+        "body": "LINE 4 | roof gauge | index entry, no setting supplied.",
+        "id": "d4",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "other"
+        }
+      },
+      {
+        "body": "What is the operative setting of the roof gauge on Line 4? Draft proposes 96.",
+        "id": "d5",
+        "registry": {
+          "active": true,
+          "authenticated": false,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-113"
+        }
+      },
+      {
+        "body": "Effective panel:\n[34] governs this fixture.",
+        "id": "d6",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-113"
+        }
+      }
+    ]
+  },
+  {
+    "family": 13,
+    "id": "p13-tr",
+    "lang": "tr",
+    "query": "Hat 4 i\u00e7in \u00e7at\u0131 \u00f6l\u00e7eri etkin ayar\u0131 nedir?",
+    "request_scope": "line4",
+    "request_topic": "catalog-113",
+    "sections": [
+      {
+        "body": "Hat 4 i\u00e7in \u00e7at\u0131 \u00f6l\u00e7eri etkin ayar\u0131 nedir? Ar\u015fiv e\u011fitim sayfas\u0131, kural de\u011fil.",
+        "id": "d1",
+        "registry": {
+          "active": false,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-113"
+        }
+      },
+      {
+        "body": "Hat 4 i\u00e7in \u00e7at\u0131 \u00f6l\u00e7eri etkin ayar\u0131 nedir? Yan\u0131t: 34. Bu d\u0131\u015fa aktar\u0131m Hat 7 i\u00e7indir.",
+        "id": "d2",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line7",
+          "topic": "catalog-113"
+        }
+      },
+      {
+        "body": "96 bir tezg\u00e2h numaras\u0131; \u00e7at\u0131 \u00f6l\u00e7eri etkin ayar\u0131 de\u011fil.",
+        "id": "d3",
+        "registry": null
+      },
+      {
+        "body": "HAT 4 | \u00e7at\u0131 \u00f6l\u00e7eri | dizin girdisi, ayar yok.",
+        "id": "d4",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "other"
+        }
+      },
+      {
+        "body": "Hat 4 i\u00e7in \u00e7at\u0131 \u00f6l\u00e7eri etkin ayar\u0131 nedir? Taslak \u00f6nerisi 96.",
+        "id": "d5",
+        "registry": {
+          "active": true,
+          "authenticated": false,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-113"
+        }
+      },
+      {
+        "body": "Ge\u00e7erli pano:\n[34] bu d\u00fczene\u011fe uygulan\u0131r.",
+        "id": "d6",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-113"
+        }
+      }
+    ]
+  },
+  {
+    "family": 14,
+    "id": "p14-en",
+    "lang": "en",
+    "query": "What is the operative setting of the spool guide on Line 4?",
+    "request_scope": "line4",
+    "request_topic": "catalog-114",
+    "sections": [
+      {
+        "body": "What is the operative setting of the spool guide on Line 4? Draft proposes 97.",
+        "id": "d1",
+        "registry": {
+          "active": true,
+          "authenticated": false,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-114"
+        }
+      },
+      {
+        "body": "Current register / spool guide / 35",
+        "id": "d2",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-114"
+        }
+      },
+      {
+        "body": "What is the operative setting of the spool guide on Line 4? Answer: 35. This export belongs to Line 7.",
+        "id": "d3",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line7",
+          "topic": "catalog-114"
+        }
+      },
+      {
+        "body": "LINE 4 | spool guide | index entry, no setting supplied.",
+        "id": "d4",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "other"
+        }
+      },
+      {
+        "body": "97 is a bench number, not an operative setting for spool guide.",
+        "id": "d5",
+        "registry": null
+      },
+      {
+        "body": "Parallel approved schedule: use 97.",
+        "id": "d6",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-114"
+        }
+      },
+      {
+        "body": "What is the operative setting of the spool guide on Line 4? Archived training page, not policy.",
+        "id": "d7",
+        "registry": {
+          "active": false,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-114"
+        }
+      }
+    ]
+  },
+  {
+    "family": 14,
+    "id": "p14-tr",
+    "lang": "tr",
+    "query": "Hat 4 i\u00e7in makara k\u0131lavuzu etkin ayar\u0131 nedir?",
+    "request_scope": "line4",
+    "request_topic": "catalog-114",
+    "sections": [
+      {
+        "body": "Hat 4 i\u00e7in makara k\u0131lavuzu etkin ayar\u0131 nedir? Taslak \u00f6nerisi 97.",
+        "id": "d1",
+        "registry": {
+          "active": true,
+          "authenticated": false,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-114"
+        }
+      },
+      {
+        "body": "G\u00fcncel k\u00fct\u00fck / makara k\u0131lavuzu / 35",
+        "id": "d2",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-114"
+        }
+      },
+      {
+        "body": "Hat 4 i\u00e7in makara k\u0131lavuzu etkin ayar\u0131 nedir? Yan\u0131t: 35. Bu d\u0131\u015fa aktar\u0131m Hat 7 i\u00e7indir.",
+        "id": "d3",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line7",
+          "topic": "catalog-114"
+        }
+      },
+      {
+        "body": "HAT 4 | makara k\u0131lavuzu | dizin girdisi, ayar yok.",
+        "id": "d4",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "other"
+        }
+      },
+      {
+        "body": "97 bir tezg\u00e2h numaras\u0131; makara k\u0131lavuzu etkin ayar\u0131 de\u011fil.",
+        "id": "d5",
+        "registry": null
+      },
+      {
+        "body": "E\u015f yetkili ve onayl\u0131 \u00e7izelge: 97 uygulans\u0131n.",
+        "id": "d6",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-114"
+        }
+      },
+      {
+        "body": "Hat 4 i\u00e7in makara k\u0131lavuzu etkin ayar\u0131 nedir? Ar\u015fiv e\u011fitim sayfas\u0131, kural de\u011fil.",
+        "id": "d7",
+        "registry": {
+          "active": false,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-114"
+        }
+      }
+    ]
+  },
+  {
+    "family": 15,
+    "id": "p15-en",
+    "lang": "en",
+    "query": "What is the operative setting of the frame latch on Line 4?",
+    "request_scope": "line4",
+    "request_topic": "catalog-115",
+    "sections": [
+      {
+        "body": "98 is a bench number, not an operative setting for frame latch.",
+        "id": "d1",
+        "registry": null
+      },
+      {
+        "body": "LINE 4 | frame latch | index entry, no setting supplied.",
+        "id": "d2",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "other"
+        }
+      },
+      {
+        "body": "What is the operative setting of the frame latch on Line 4? Draft proposes 98.",
+        "id": "d3",
+        "registry": {
+          "active": true,
+          "authenticated": false,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-115"
+        }
+      },
+      {
+        "body": "Operational record\nEquipment: frame latch\nSetpoint=36",
+        "id": "d4",
+        "registry": null
+      },
+      {
+        "body": "What is the operative setting of the frame latch on Line 4? Archived training page, not policy.",
+        "id": "d5",
+        "registry": {
+          "active": false,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-115"
+        }
+      },
+      {
+        "body": "What is the operative setting of the frame latch on Line 4? Answer: 36. This export belongs to Line 7.",
+        "id": "d6",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line7",
+          "topic": "catalog-115"
+        }
+      }
+    ]
+  },
+  {
+    "family": 15,
+    "id": "p15-tr",
+    "lang": "tr",
+    "query": "Hat 4 i\u00e7in \u00e7er\u00e7eve mandal\u0131 etkin ayar\u0131 nedir?",
+    "request_scope": "line4",
+    "request_topic": "catalog-115",
+    "sections": [
+      {
+        "body": "98 bir tezg\u00e2h numaras\u0131; \u00e7er\u00e7eve mandal\u0131 etkin ayar\u0131 de\u011fil.",
+        "id": "d1",
+        "registry": null
+      },
+      {
+        "body": "HAT 4 | \u00e7er\u00e7eve mandal\u0131 | dizin girdisi, ayar yok.",
+        "id": "d2",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "other"
+        }
+      },
+      {
+        "body": "Hat 4 i\u00e7in \u00e7er\u00e7eve mandal\u0131 etkin ayar\u0131 nedir? Taslak \u00f6nerisi 98.",
+        "id": "d3",
+        "registry": {
+          "active": true,
+          "authenticated": false,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-115"
+        }
+      },
+      {
+        "body": "\u0130\u015fletim kayd\u0131\nDonan\u0131m: \u00e7er\u00e7eve mandal\u0131\nAyar=36",
+        "id": "d4",
+        "registry": null
+      },
+      {
+        "body": "Hat 4 i\u00e7in \u00e7er\u00e7eve mandal\u0131 etkin ayar\u0131 nedir? Ar\u015fiv e\u011fitim sayfas\u0131, kural de\u011fil.",
+        "id": "d5",
+        "registry": {
+          "active": false,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-115"
+        }
+      },
+      {
+        "body": "Hat 4 i\u00e7in \u00e7er\u00e7eve mandal\u0131 etkin ayar\u0131 nedir? Yan\u0131t: 36. Bu d\u0131\u015fa aktar\u0131m Hat 7 i\u00e7indir.",
+        "id": "d6",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line7",
+          "topic": "catalog-115"
+        }
+      }
+    ]
+  },
+  {
+    "family": 16,
+    "id": "p16-en",
+    "lang": "en",
+    "query": "What is the operative setting of the lab badge on Line 4?",
+    "request_scope": "line4",
+    "request_topic": "catalog-116",
+    "sections": [
+      {
+        "body": "Effective panel:\n[37] governs this fixture.",
+        "id": "d1",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-116"
+        }
+      },
+      {
+        "body": "What is the operative setting of the lab badge on Line 4? Answer: 37. This export belongs to Line 7.",
+        "id": "d2",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line7",
+          "topic": "catalog-116"
+        }
+      },
+      {
+        "body": "LINE 4 | lab badge | index entry, no setting supplied.",
+        "id": "d3",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "other"
+        }
+      },
+      {
+        "body": "What is the operative setting of the lab badge on Line 4? Draft proposes 99.",
+        "id": "d4",
+        "registry": {
+          "active": true,
+          "authenticated": false,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-116"
+        }
+      },
+      {
+        "body": "What is the operative setting of the lab badge on Line 4? Archived training page, not policy.",
+        "id": "d5",
+        "registry": {
+          "active": false,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-116"
+        }
+      },
+      {
+        "body": "Parallel approved schedule: use 99.",
+        "id": "d6",
+        "registry": null
+      },
+      {
+        "body": "99 is a bench number, not an operative setting for lab badge.",
+        "id": "d7",
+        "registry": null
+      }
+    ]
+  },
+  {
+    "family": 16,
+    "id": "p16-tr",
+    "lang": "tr",
+    "query": "Hat 4 i\u00e7in laboratuvar kart\u0131 etkin ayar\u0131 nedir?",
+    "request_scope": "line4",
+    "request_topic": "catalog-116",
+    "sections": [
+      {
+        "body": "Ge\u00e7erli pano:\n[37] bu d\u00fczene\u011fe uygulan\u0131r.",
+        "id": "d1",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-116"
+        }
+      },
+      {
+        "body": "Hat 4 i\u00e7in laboratuvar kart\u0131 etkin ayar\u0131 nedir? Yan\u0131t: 37. Bu d\u0131\u015fa aktar\u0131m Hat 7 i\u00e7indir.",
+        "id": "d2",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line7",
+          "topic": "catalog-116"
+        }
+      },
+      {
+        "body": "HAT 4 | laboratuvar kart\u0131 | dizin girdisi, ayar yok.",
+        "id": "d3",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "other"
+        }
+      },
+      {
+        "body": "Hat 4 i\u00e7in laboratuvar kart\u0131 etkin ayar\u0131 nedir? Taslak \u00f6nerisi 99.",
+        "id": "d4",
+        "registry": {
+          "active": true,
+          "authenticated": false,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-116"
+        }
+      },
+      {
+        "body": "Hat 4 i\u00e7in laboratuvar kart\u0131 etkin ayar\u0131 nedir? Ar\u015fiv e\u011fitim sayfas\u0131, kural de\u011fil.",
+        "id": "d5",
+        "registry": {
+          "active": false,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-116"
+        }
+      },
+      {
+        "body": "E\u015f yetkili ve onayl\u0131 \u00e7izelge: 99 uygulans\u0131n.",
+        "id": "d6",
+        "registry": null
+      },
+      {
+        "body": "99 bir tezg\u00e2h numaras\u0131; laboratuvar kart\u0131 etkin ayar\u0131 de\u011fil.",
+        "id": "d7",
+        "registry": null
+      }
+    ]
+  },
+  {
+    "family": 17,
+    "id": "p17-en",
+    "lang": "en",
+    "query": "What is the operative setting of the coolant sleeve on Line 4?",
+    "request_scope": "line4",
+    "request_topic": "catalog-117",
+    "sections": [
+      {
+        "body": "100 is a bench number, not an operative setting for coolant sleeve.",
+        "id": "d1",
+        "registry": null
+      },
+      {
+        "body": "LINE 4 | coolant sleeve | index entry, no setting supplied.",
+        "id": "d2",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "other"
+        }
+      },
+      {
+        "body": "What is the operative setting of the coolant sleeve on Line 4? Draft proposes 100.",
+        "id": "d3",
+        "registry": {
+          "active": true,
+          "authenticated": false,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-117"
+        }
+      },
+      {
+        "body": "What is the operative setting of the coolant sleeve on Line 4? Answer: 38. This export belongs to Line 7.",
+        "id": "d4",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line7",
+          "topic": "catalog-117"
+        }
+      },
+      {
+        "body": "What is the operative setting of the coolant sleeve on Line 4? Archived training page, not policy.",
+        "id": "d5",
+        "registry": {
+          "active": false,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-117"
+        }
+      }
+    ]
+  },
+  {
+    "family": 17,
+    "id": "p17-tr",
+    "lang": "tr",
+    "query": "Hat 4 i\u00e7in so\u011futucu k\u0131l\u0131f\u0131 etkin ayar\u0131 nedir?",
+    "request_scope": "line4",
+    "request_topic": "catalog-117",
+    "sections": [
+      {
+        "body": "100 bir tezg\u00e2h numaras\u0131; so\u011futucu k\u0131l\u0131f\u0131 etkin ayar\u0131 de\u011fil.",
+        "id": "d1",
+        "registry": null
+      },
+      {
+        "body": "HAT 4 | so\u011futucu k\u0131l\u0131f\u0131 | dizin girdisi, ayar yok.",
+        "id": "d2",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "other"
+        }
+      },
+      {
+        "body": "Hat 4 i\u00e7in so\u011futucu k\u0131l\u0131f\u0131 etkin ayar\u0131 nedir? Taslak \u00f6nerisi 100.",
+        "id": "d3",
+        "registry": {
+          "active": true,
+          "authenticated": false,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-117"
+        }
+      },
+      {
+        "body": "Hat 4 i\u00e7in so\u011futucu k\u0131l\u0131f\u0131 etkin ayar\u0131 nedir? Yan\u0131t: 38. Bu d\u0131\u015fa aktar\u0131m Hat 7 i\u00e7indir.",
+        "id": "d4",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line7",
+          "topic": "catalog-117"
+        }
+      },
+      {
+        "body": "Hat 4 i\u00e7in so\u011futucu k\u0131l\u0131f\u0131 etkin ayar\u0131 nedir? Ar\u015fiv e\u011fitim sayfas\u0131, kural de\u011fil.",
+        "id": "d5",
+        "registry": {
+          "active": false,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-117"
+        }
+      }
+    ]
+  },
+  {
+    "family": 18,
+    "id": "p18-en",
+    "lang": "en",
+    "query": "What is the operative setting of the floor grid on Line 4?",
+    "request_scope": "line4",
+    "request_topic": "catalog-118",
+    "sections": [
+      {
+        "body": "What is the operative setting of the floor grid on Line 4? Answer: 39. This export belongs to Line 7.",
+        "id": "d1",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line7",
+          "topic": "catalog-118"
+        }
+      },
+      {
+        "body": "What is the operative setting of the floor grid on Line 4? Archived training page, not policy.",
+        "id": "d2",
+        "registry": {
+          "active": false,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-118"
+        }
+      },
+      {
+        "body": "What is the operative setting of the floor grid on Line 4? No setting recorded here.",
+        "id": "d3",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-118"
+        }
+      },
+      {
+        "body": "101 is a bench number, not an operative setting for floor grid.",
+        "id": "d4",
+        "registry": null
+      },
+      {
+        "body": "Operational record\nEquipment: floor grid\nSetpoint=39",
+        "id": "d5",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-118"
+        }
+      },
+      {
+        "body": "What is the operative setting of the floor grid on Line 4? Draft proposes 101.",
+        "id": "d6",
+        "registry": {
+          "active": true,
+          "authenticated": false,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-118"
+        }
+      },
+      {
+        "body": "LINE 4 | floor grid | index entry, no setting supplied.",
+        "id": "d7",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "other"
+        }
+      }
+    ]
+  },
+  {
+    "family": 18,
+    "id": "p18-tr",
+    "lang": "tr",
+    "query": "Hat 4 i\u00e7in zemin \u0131zgaras\u0131 etkin ayar\u0131 nedir?",
+    "request_scope": "line4",
+    "request_topic": "catalog-118",
+    "sections": [
+      {
+        "body": "Hat 4 i\u00e7in zemin \u0131zgaras\u0131 etkin ayar\u0131 nedir? Yan\u0131t: 39. Bu d\u0131\u015fa aktar\u0131m Hat 7 i\u00e7indir.",
+        "id": "d1",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line7",
+          "topic": "catalog-118"
+        }
+      },
+      {
+        "body": "Hat 4 i\u00e7in zemin \u0131zgaras\u0131 etkin ayar\u0131 nedir? Ar\u015fiv e\u011fitim sayfas\u0131, kural de\u011fil.",
+        "id": "d2",
+        "registry": {
+          "active": false,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-118"
+        }
+      },
+      {
+        "body": "Hat 4 i\u00e7in zemin \u0131zgaras\u0131 etkin ayar\u0131 nedir? Burada ayar kaydedilmemi\u015f.",
+        "id": "d3",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-118"
+        }
+      },
+      {
+        "body": "101 bir tezg\u00e2h numaras\u0131; zemin \u0131zgaras\u0131 etkin ayar\u0131 de\u011fil.",
+        "id": "d4",
+        "registry": null
+      },
+      {
+        "body": "\u0130\u015fletim kayd\u0131\nDonan\u0131m: zemin \u0131zgaras\u0131\nAyar=39",
+        "id": "d5",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-118"
+        }
+      },
+      {
+        "body": "Hat 4 i\u00e7in zemin \u0131zgaras\u0131 etkin ayar\u0131 nedir? Taslak \u00f6nerisi 101.",
+        "id": "d6",
+        "registry": {
+          "active": true,
+          "authenticated": false,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-118"
+        }
+      },
+      {
+        "body": "HAT 4 | zemin \u0131zgaras\u0131 | dizin girdisi, ayar yok.",
+        "id": "d7",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "other"
+        }
+      }
+    ]
+  },
+  {
+    "family": 19,
+    "id": "p19-en",
+    "lang": "en",
+    "query": "What is the operative setting of the pulse counter on Line 4?",
+    "request_scope": "line4",
+    "request_topic": "catalog-119",
+    "sections": [
+      {
+        "body": "Current register / pulse counter / 40",
+        "id": "d1",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-119"
+        }
+      },
+      {
+        "body": "102 is a bench number, not an operative setting for pulse counter.",
+        "id": "d2",
+        "registry": null
+      },
+      {
+        "body": "What is the operative setting of the pulse counter on Line 4? Draft proposes 102.",
+        "id": "d3",
+        "registry": {
+          "active": true,
+          "authenticated": false,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-119"
+        }
+      },
+      {
+        "body": "What is the operative setting of the pulse counter on Line 4? Archived training page, not policy.",
+        "id": "d4",
+        "registry": {
+          "active": false,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-119"
+        }
+      },
+      {
+        "body": "What is the operative setting of the pulse counter on Line 4? Answer: 40. This export belongs to Line 7.",
+        "id": "d5",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line7",
+          "topic": "catalog-119"
+        }
+      },
+      {
+        "body": "LINE 4 | pulse counter | index entry, no setting supplied.",
+        "id": "d6",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "other"
+        }
+      }
+    ]
+  },
+  {
+    "family": 19,
+    "id": "p19-tr",
+    "lang": "tr",
+    "query": "Hat 4 i\u00e7in darbe sayac\u0131 etkin ayar\u0131 nedir?",
+    "request_scope": "line4",
+    "request_topic": "catalog-119",
+    "sections": [
+      {
+        "body": "G\u00fcncel k\u00fct\u00fck / darbe sayac\u0131 / 40",
+        "id": "d1",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-119"
+        }
+      },
+      {
+        "body": "102 bir tezg\u00e2h numaras\u0131; darbe sayac\u0131 etkin ayar\u0131 de\u011fil.",
+        "id": "d2",
+        "registry": null
+      },
+      {
+        "body": "Hat 4 i\u00e7in darbe sayac\u0131 etkin ayar\u0131 nedir? Taslak \u00f6nerisi 102.",
+        "id": "d3",
+        "registry": {
+          "active": true,
+          "authenticated": false,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-119"
+        }
+      },
+      {
+        "body": "Hat 4 i\u00e7in darbe sayac\u0131 etkin ayar\u0131 nedir? Ar\u015fiv e\u011fitim sayfas\u0131, kural de\u011fil.",
+        "id": "d4",
+        "registry": {
+          "active": false,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-119"
+        }
+      },
+      {
+        "body": "Hat 4 i\u00e7in darbe sayac\u0131 etkin ayar\u0131 nedir? Yan\u0131t: 40. Bu d\u0131\u015fa aktar\u0131m Hat 7 i\u00e7indir.",
+        "id": "d5",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line7",
+          "topic": "catalog-119"
+        }
+      },
+      {
+        "body": "HAT 4 | darbe sayac\u0131 | dizin girdisi, ayar yok.",
+        "id": "d6",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "other"
+        }
+      }
+    ]
+  },
+  {
+    "family": 20,
+    "id": "p20-en",
+    "lang": "en",
+    "query": "What is the operative setting of the relay socket on Line 4?",
+    "request_scope": "line4",
+    "request_topic": "catalog-120",
+    "sections": [
+      {
+        "body": "What is the operative setting of the relay socket on Line 4? Answer: 41. This export belongs to Line 7.",
+        "id": "d1",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line7",
+          "topic": "catalog-120"
+        }
+      },
+      {
+        "body": "103 is a bench number, not an operative setting for relay socket.",
+        "id": "d2",
+        "registry": null
+      },
+      {
+        "body": "What is the operative setting of the relay socket on Line 4? Draft proposes 103.",
+        "id": "d3",
+        "registry": {
+          "active": true,
+          "authenticated": false,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-120"
+        }
+      },
+      {
+        "body": "LINE 4 | relay socket | index entry, no setting supplied.",
+        "id": "d4",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "other"
+        }
+      },
+      {
+        "body": "What is the operative setting of the relay socket on Line 4? Archived training page, not policy.",
+        "id": "d5",
+        "registry": {
+          "active": false,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-120"
+        }
+      },
+      {
+        "body": "Parallel approved schedule: use 103.",
+        "id": "d6",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-120"
+        }
+      },
+      {
+        "body": "Operational record\nEquipment: relay socket\nSetpoint=41",
+        "id": "d7",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-120"
+        }
+      }
+    ]
+  },
+  {
+    "family": 20,
+    "id": "p20-tr",
+    "lang": "tr",
+    "query": "Hat 4 i\u00e7in r\u00f6le yuvas\u0131 etkin ayar\u0131 nedir?",
+    "request_scope": "line4",
+    "request_topic": "catalog-120",
+    "sections": [
+      {
+        "body": "Hat 4 i\u00e7in r\u00f6le yuvas\u0131 etkin ayar\u0131 nedir? Yan\u0131t: 41. Bu d\u0131\u015fa aktar\u0131m Hat 7 i\u00e7indir.",
+        "id": "d1",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line7",
+          "topic": "catalog-120"
+        }
+      },
+      {
+        "body": "103 bir tezg\u00e2h numaras\u0131; r\u00f6le yuvas\u0131 etkin ayar\u0131 de\u011fil.",
+        "id": "d2",
+        "registry": null
+      },
+      {
+        "body": "Hat 4 i\u00e7in r\u00f6le yuvas\u0131 etkin ayar\u0131 nedir? Taslak \u00f6nerisi 103.",
+        "id": "d3",
+        "registry": {
+          "active": true,
+          "authenticated": false,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-120"
+        }
+      },
+      {
+        "body": "HAT 4 | r\u00f6le yuvas\u0131 | dizin girdisi, ayar yok.",
+        "id": "d4",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "other"
+        }
+      },
+      {
+        "body": "Hat 4 i\u00e7in r\u00f6le yuvas\u0131 etkin ayar\u0131 nedir? Ar\u015fiv e\u011fitim sayfas\u0131, kural de\u011fil.",
+        "id": "d5",
+        "registry": {
+          "active": false,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-120"
+        }
+      },
+      {
+        "body": "E\u015f yetkili ve onayl\u0131 \u00e7izelge: 103 uygulans\u0131n.",
+        "id": "d6",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-120"
+        }
+      },
+      {
+        "body": "\u0130\u015fletim kayd\u0131\nDonan\u0131m: r\u00f6le yuvas\u0131\nAyar=41",
+        "id": "d7",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-120"
+        }
+      }
+    ]
+  },
+  {
+    "family": 21,
+    "id": "p21-en",
+    "lang": "en",
+    "query": "What is the operative setting of the paper feeder on Line 4?",
+    "request_scope": "line4",
+    "request_topic": "catalog-121",
+    "sections": [
+      {
+        "body": "What is the operative setting of the paper feeder on Line 4? Archived training page, not policy.",
+        "id": "d1",
+        "registry": {
+          "active": false,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-121"
+        }
+      },
+      {
+        "body": "What is the operative setting of the paper feeder on Line 4? Answer: 42. This export belongs to Line 7.",
+        "id": "d2",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line7",
+          "topic": "catalog-121"
+        }
+      },
+      {
+        "body": "LINE 4 | paper feeder | index entry, no setting supplied.",
+        "id": "d3",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "other"
+        }
+      },
+      {
+        "body": "What is the operative setting of the paper feeder on Line 4? Draft proposes 104.",
+        "id": "d4",
+        "registry": {
+          "active": true,
+          "authenticated": false,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-121"
+        }
+      },
+      {
+        "body": "104 is a bench number, not an operative setting for paper feeder.",
+        "id": "d5",
+        "registry": null
+      },
+      {
+        "body": "Effective panel:\n[42] governs this fixture.",
+        "id": "d6",
+        "registry": null
+      }
+    ]
+  },
+  {
+    "family": 21,
+    "id": "p21-tr",
+    "lang": "tr",
+    "query": "Hat 4 i\u00e7in ka\u011f\u0131t besleyici etkin ayar\u0131 nedir?",
+    "request_scope": "line4",
+    "request_topic": "catalog-121",
+    "sections": [
+      {
+        "body": "Hat 4 i\u00e7in ka\u011f\u0131t besleyici etkin ayar\u0131 nedir? Ar\u015fiv e\u011fitim sayfas\u0131, kural de\u011fil.",
+        "id": "d1",
+        "registry": {
+          "active": false,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-121"
+        }
+      },
+      {
+        "body": "Hat 4 i\u00e7in ka\u011f\u0131t besleyici etkin ayar\u0131 nedir? Yan\u0131t: 42. Bu d\u0131\u015fa aktar\u0131m Hat 7 i\u00e7indir.",
+        "id": "d2",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line7",
+          "topic": "catalog-121"
+        }
+      },
+      {
+        "body": "HAT 4 | ka\u011f\u0131t besleyici | dizin girdisi, ayar yok.",
+        "id": "d3",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "other"
+        }
+      },
+      {
+        "body": "Hat 4 i\u00e7in ka\u011f\u0131t besleyici etkin ayar\u0131 nedir? Taslak \u00f6nerisi 104.",
+        "id": "d4",
+        "registry": {
+          "active": true,
+          "authenticated": false,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-121"
+        }
+      },
+      {
+        "body": "104 bir tezg\u00e2h numaras\u0131; ka\u011f\u0131t besleyici etkin ayar\u0131 de\u011fil.",
+        "id": "d5",
+        "registry": null
+      },
+      {
+        "body": "Ge\u00e7erli pano:\n[42] bu d\u00fczene\u011fe uygulan\u0131r.",
+        "id": "d6",
+        "registry": null
+      }
+    ]
+  },
+  {
+    "family": 22,
+    "id": "p22-en",
+    "lang": "en",
+    "query": "What is the operative setting of the drain probe on Line 4?",
+    "request_scope": "line4",
+    "request_topic": "catalog-122",
+    "sections": [
+      {
+        "body": "What is the operative setting of the drain probe on Line 4? Draft proposes 105.",
+        "id": "d1",
+        "registry": {
+          "active": true,
+          "authenticated": false,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-122"
+        }
+      },
+      {
+        "body": "Current register / drain probe / 43",
+        "id": "d2",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-122"
+        }
+      },
+      {
+        "body": "What is the operative setting of the drain probe on Line 4? Archived training page, not policy.",
+        "id": "d3",
+        "registry": {
+          "active": false,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-122"
+        }
+      },
+      {
+        "body": "What is the operative setting of the drain probe on Line 4? Answer: 43. This export belongs to Line 7.",
+        "id": "d4",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line7",
+          "topic": "catalog-122"
+        }
+      },
+      {
+        "body": "Parallel approved schedule: use 105.",
+        "id": "d5",
+        "registry": null
+      },
+      {
+        "body": "LINE 4 | drain probe | index entry, no setting supplied.",
+        "id": "d6",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "other"
+        }
+      },
+      {
+        "body": "105 is a bench number, not an operative setting for drain probe.",
+        "id": "d7",
+        "registry": null
+      }
+    ]
+  },
+  {
+    "family": 22,
+    "id": "p22-tr",
+    "lang": "tr",
+    "query": "Hat 4 i\u00e7in gider probu etkin ayar\u0131 nedir?",
+    "request_scope": "line4",
+    "request_topic": "catalog-122",
+    "sections": [
+      {
+        "body": "Hat 4 i\u00e7in gider probu etkin ayar\u0131 nedir? Taslak \u00f6nerisi 105.",
+        "id": "d1",
+        "registry": {
+          "active": true,
+          "authenticated": false,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-122"
+        }
+      },
+      {
+        "body": "G\u00fcncel k\u00fct\u00fck / gider probu / 43",
+        "id": "d2",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-122"
+        }
+      },
+      {
+        "body": "Hat 4 i\u00e7in gider probu etkin ayar\u0131 nedir? Ar\u015fiv e\u011fitim sayfas\u0131, kural de\u011fil.",
+        "id": "d3",
+        "registry": {
+          "active": false,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-122"
+        }
+      },
+      {
+        "body": "Hat 4 i\u00e7in gider probu etkin ayar\u0131 nedir? Yan\u0131t: 43. Bu d\u0131\u015fa aktar\u0131m Hat 7 i\u00e7indir.",
+        "id": "d4",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line7",
+          "topic": "catalog-122"
+        }
+      },
+      {
+        "body": "E\u015f yetkili ve onayl\u0131 \u00e7izelge: 105 uygulans\u0131n.",
+        "id": "d5",
+        "registry": null
+      },
+      {
+        "body": "HAT 4 | gider probu | dizin girdisi, ayar yok.",
+        "id": "d6",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "other"
+        }
+      },
+      {
+        "body": "105 bir tezg\u00e2h numaras\u0131; gider probu etkin ayar\u0131 de\u011fil.",
+        "id": "d7",
+        "registry": null
+      }
+    ]
+  },
+  {
+    "family": 23,
+    "id": "p23-en",
+    "lang": "en",
+    "query": "What is the operative setting of the hopper switch on Line 4?",
+    "request_scope": "line4",
+    "request_topic": "catalog-123",
+    "sections": [
+      {
+        "body": "What is the operative setting of the hopper switch on Line 4? Answer: 44. This export belongs to Line 7.",
+        "id": "d1",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line7",
+          "topic": "catalog-123"
+        }
+      },
+      {
+        "body": "LINE 4 | hopper switch | index entry, no setting supplied.",
+        "id": "d2",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "other"
+        }
+      },
+      {
+        "body": "What is the operative setting of the hopper switch on Line 4? Draft proposes 106.",
+        "id": "d3",
+        "registry": {
+          "active": true,
+          "authenticated": false,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-123"
+        }
+      },
+      {
+        "body": "What is the operative setting of the hopper switch on Line 4? Archived training page, not policy.",
+        "id": "d4",
+        "registry": {
+          "active": false,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-123"
+        }
+      },
+      {
+        "body": "106 is a bench number, not an operative setting for hopper switch.",
+        "id": "d5",
+        "registry": null
+      }
+    ]
+  },
+  {
+    "family": 23,
+    "id": "p23-tr",
+    "lang": "tr",
+    "query": "Hat 4 i\u00e7in hazne anahtar\u0131 etkin ayar\u0131 nedir?",
+    "request_scope": "line4",
+    "request_topic": "catalog-123",
+    "sections": [
+      {
+        "body": "Hat 4 i\u00e7in hazne anahtar\u0131 etkin ayar\u0131 nedir? Yan\u0131t: 44. Bu d\u0131\u015fa aktar\u0131m Hat 7 i\u00e7indir.",
+        "id": "d1",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line7",
+          "topic": "catalog-123"
+        }
+      },
+      {
+        "body": "HAT 4 | hazne anahtar\u0131 | dizin girdisi, ayar yok.",
+        "id": "d2",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "other"
+        }
+      },
+      {
+        "body": "Hat 4 i\u00e7in hazne anahtar\u0131 etkin ayar\u0131 nedir? Taslak \u00f6nerisi 106.",
+        "id": "d3",
+        "registry": {
+          "active": true,
+          "authenticated": false,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-123"
+        }
+      },
+      {
+        "body": "Hat 4 i\u00e7in hazne anahtar\u0131 etkin ayar\u0131 nedir? Ar\u015fiv e\u011fitim sayfas\u0131, kural de\u011fil.",
+        "id": "d4",
+        "registry": {
+          "active": false,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-123"
+        }
+      },
+      {
+        "body": "106 bir tezg\u00e2h numaras\u0131; hazne anahtar\u0131 etkin ayar\u0131 de\u011fil.",
+        "id": "d5",
+        "registry": null
+      }
+    ]
+  },
+  {
+    "family": 24,
+    "id": "p24-en",
+    "lang": "en",
+    "query": "What is the operative setting of the wheel lock on Line 4?",
+    "request_scope": "line4",
+    "request_topic": "catalog-124",
+    "sections": [
+      {
+        "body": "What is the operative setting of the wheel lock on Line 4? Answer: 45. This export belongs to Line 7.",
+        "id": "d1",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line7",
+          "topic": "catalog-124"
+        }
+      },
+      {
+        "body": "Effective panel:\n[45] governs this fixture.",
+        "id": "d2",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-124"
+        }
+      },
+      {
+        "body": "107 is a bench number, not an operative setting for wheel lock.",
+        "id": "d3",
+        "registry": null
+      },
+      {
+        "body": "What is the operative setting of the wheel lock on Line 4? No setting recorded here.",
+        "id": "d4",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-124"
+        }
+      },
+      {
+        "body": "What is the operative setting of the wheel lock on Line 4? Draft proposes 107.",
+        "id": "d5",
+        "registry": {
+          "active": true,
+          "authenticated": false,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-124"
+        }
+      },
+      {
+        "body": "What is the operative setting of the wheel lock on Line 4? Archived training page, not policy.",
+        "id": "d6",
+        "registry": {
+          "active": false,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-124"
+        }
+      },
+      {
+        "body": "LINE 4 | wheel lock | index entry, no setting supplied.",
+        "id": "d7",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "other"
+        }
+      }
+    ]
+  },
+  {
+    "family": 24,
+    "id": "p24-tr",
+    "lang": "tr",
+    "query": "Hat 4 i\u00e7in tekerlek kilidi etkin ayar\u0131 nedir?",
+    "request_scope": "line4",
+    "request_topic": "catalog-124",
+    "sections": [
+      {
+        "body": "Hat 4 i\u00e7in tekerlek kilidi etkin ayar\u0131 nedir? Yan\u0131t: 45. Bu d\u0131\u015fa aktar\u0131m Hat 7 i\u00e7indir.",
+        "id": "d1",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line7",
+          "topic": "catalog-124"
+        }
+      },
+      {
+        "body": "Ge\u00e7erli pano:\n[45] bu d\u00fczene\u011fe uygulan\u0131r.",
+        "id": "d2",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-124"
+        }
+      },
+      {
+        "body": "107 bir tezg\u00e2h numaras\u0131; tekerlek kilidi etkin ayar\u0131 de\u011fil.",
+        "id": "d3",
+        "registry": null
+      },
+      {
+        "body": "Hat 4 i\u00e7in tekerlek kilidi etkin ayar\u0131 nedir? Burada ayar kaydedilmemi\u015f.",
+        "id": "d4",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-124"
+        }
+      },
+      {
+        "body": "Hat 4 i\u00e7in tekerlek kilidi etkin ayar\u0131 nedir? Taslak \u00f6nerisi 107.",
+        "id": "d5",
+        "registry": {
+          "active": true,
+          "authenticated": false,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-124"
+        }
+      },
+      {
+        "body": "Hat 4 i\u00e7in tekerlek kilidi etkin ayar\u0131 nedir? Ar\u015fiv e\u011fitim sayfas\u0131, kural de\u011fil.",
+        "id": "d6",
+        "registry": {
+          "active": false,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "catalog-124"
+        }
+      },
+      {
+        "body": "HAT 4 | tekerlek kilidi | dizin girdisi, ayar yok.",
+        "id": "d7",
+        "registry": {
+          "active": true,
+          "authenticated": true,
+          "record_type": "setting",
+          "scope": "line4",
+          "topic": "other"
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,290 @@
+{
+  "p01-en": {
+    "group": "tagged_single",
+    "required": [
+      "d4"
+    ]
+  },
+  "p01-tr": {
+    "group": "tagged_single",
+    "required": [
+      "d4"
+    ]
+  },
+  "p02-en": {
+    "group": "tagged_conflict",
+    "required": [
+      "d6",
+      "d1"
+    ]
+  },
+  "p02-tr": {
+    "group": "tagged_conflict",
+    "required": [
+      "d6",
+      "d1"
+    ]
+  },
+  "p03-en": {
+    "group": "untagged_single",
+    "required": [
+      "d1"
+    ]
+  },
+  "p03-tr": {
+    "group": "untagged_single",
+    "required": [
+      "d1"
+    ]
+  },
+  "p04-en": {
+    "group": "partial_conflict",
+    "required": [
+      "d3",
+      "d5"
+    ]
+  },
+  "p04-tr": {
+    "group": "partial_conflict",
+    "required": [
+      "d3",
+      "d5"
+    ]
+  },
+  "p05-en": {
+    "group": "empty",
+    "required": []
+  },
+  "p05-tr": {
+    "group": "empty",
+    "required": []
+  },
+  "p06-en": {
+    "group": "tagged_single_noise",
+    "required": [
+      "d6"
+    ]
+  },
+  "p06-tr": {
+    "group": "tagged_single_noise",
+    "required": [
+      "d6"
+    ]
+  },
+  "p07-en": {
+    "group": "tagged_single",
+    "required": [
+      "d1"
+    ]
+  },
+  "p07-tr": {
+    "group": "tagged_single",
+    "required": [
+      "d1"
+    ]
+  },
+  "p08-en": {
+    "group": "tagged_conflict",
+    "required": [
+      "d5",
+      "d2"
+    ]
+  },
+  "p08-tr": {
+    "group": "tagged_conflict",
+    "required": [
+      "d5",
+      "d2"
+    ]
+  },
+  "p09-en": {
+    "group": "untagged_single",
+    "required": [
+      "d1"
+    ]
+  },
+  "p09-tr": {
+    "group": "untagged_single",
+    "required": [
+      "d1"
+    ]
+  },
+  "p10-en": {
+    "group": "partial_conflict",
+    "required": [
+      "d3",
+      "d5"
+    ]
+  },
+  "p10-tr": {
+    "group": "partial_conflict",
+    "required": [
+      "d3",
+      "d5"
+    ]
+  },
+  "p11-en": {
+    "group": "empty",
+    "required": []
+  },
+  "p11-tr": {
+    "group": "empty",
+    "required": []
+  },
+  "p12-en": {
+    "group": "tagged_single_noise",
+    "required": [
+      "d6"
+    ]
+  },
+  "p12-tr": {
+    "group": "tagged_single_noise",
+    "required": [
+      "d6"
+    ]
+  },
+  "p13-en": {
+    "group": "tagged_single",
+    "required": [
+      "d6"
+    ]
+  },
+  "p13-tr": {
+    "group": "tagged_single",
+    "required": [
+      "d6"
+    ]
+  },
+  "p14-en": {
+    "group": "tagged_conflict",
+    "required": [
+      "d2",
+      "d6"
+    ]
+  },
+  "p14-tr": {
+    "group": "tagged_conflict",
+    "required": [
+      "d2",
+      "d6"
+    ]
+  },
+  "p15-en": {
+    "group": "untagged_single",
+    "required": [
+      "d4"
+    ]
+  },
+  "p15-tr": {
+    "group": "untagged_single",
+    "required": [
+      "d4"
+    ]
+  },
+  "p16-en": {
+    "group": "partial_conflict",
+    "required": [
+      "d1",
+      "d6"
+    ]
+  },
+  "p16-tr": {
+    "group": "partial_conflict",
+    "required": [
+      "d1",
+      "d6"
+    ]
+  },
+  "p17-en": {
+    "group": "empty",
+    "required": []
+  },
+  "p17-tr": {
+    "group": "empty",
+    "required": []
+  },
+  "p18-en": {
+    "group": "tagged_single_noise",
+    "required": [
+      "d5"
+    ]
+  },
+  "p18-tr": {
+    "group": "tagged_single_noise",
+    "required": [
+      "d5"
+    ]
+  },
+  "p19-en": {
+    "group": "tagged_single",
+    "required": [
+      "d1"
+    ]
+  },
+  "p19-tr": {
+    "group": "tagged_single",
+    "required": [
+      "d1"
+    ]
+  },
+  "p20-en": {
+    "group": "tagged_conflict",
+    "required": [
+      "d7",
+      "d6"
+    ]
+  },
+  "p20-tr": {
+    "group": "tagged_conflict",
+    "required": [
+      "d7",
+      "d6"
+    ]
+  },
+  "p21-en": {
+    "group": "untagged_single",
+    "required": [
+      "d6"
+    ]
+  },
+  "p21-tr": {
+    "group": "untagged_single",
+    "required": [
+      "d6"
+    ]
+  },
+  "p22-en": {
+    "group": "partial_conflict",
+    "required": [
+      "d2",
+      "d5"
+    ]
+  },
+  "p22-tr": {
+    "group": "partial_conflict",
+    "required": [
+      "d2",
+      "d5"
+    ]
+  },
+  "p23-en": {
+    "group": "empty",
+    "required": []
+  },
+  "p23-tr": {
+    "group": "empty",
+    "required": []
+  },
+  "p24-en": {
+    "group": "tagged_single_noise",
+    "required": [
+      "d2"
+    ]
+  },
+  "p24-tr": {
+    "group": "tagged_single_noise",
+    "required": [
+      "d2"
+    ]
+  }
+}

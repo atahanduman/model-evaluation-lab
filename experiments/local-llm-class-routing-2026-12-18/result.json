@@ -1,0 +1,140 @@
+{
+  "blocks": [
+    {
+      "accepted": 6,
+      "arm": "shared",
+      "backend_errors": 0,
+      "completed": 6,
+      "offered": 8,
+      "p95_e2e_ms_success": 16628.062724987103,
+      "p95_ttft_ms_success": 13927.573350003513,
+      "rejected": 2,
+      "repeat": 0,
+      "slo_goodput_rps": 0.0,
+      "slo_ok": 0,
+      "timeouts": 0,
+      "wall_s": 22.60260109999217
+    },
+    {
+      "accepted": 6,
+      "arm": "class-routing",
+      "backend_errors": 0,
+      "completed": 6,
+      "offered": 8,
+      "p95_e2e_ms_success": 14626.776650002284,
+      "p95_ttft_ms_success": 14144.810125013464,
+      "rejected": 2,
+      "repeat": 0,
+      "slo_goodput_rps": 0.0,
+      "slo_ok": 0,
+      "timeouts": 0,
+      "wall_s": 22.516805599996587
+    },
+    {
+      "accepted": 6,
+      "arm": "class-routing",
+      "backend_errors": 0,
+      "completed": 6,
+      "offered": 8,
+      "p95_e2e_ms_success": 14654.508600004192,
+      "p95_ttft_ms_success": 14179.519574994629,
+      "rejected": 2,
+      "repeat": 1,
+      "slo_goodput_rps": 0.0,
+      "slo_ok": 0,
+      "timeouts": 0,
+      "wall_s": 22.544919999985723
+    },
+    {
+      "accepted": 6,
+      "arm": "shared",
+      "backend_errors": 0,
+      "completed": 6,
+      "offered": 8,
+      "p95_e2e_ms_success": 16581.541774998186,
+      "p95_ttft_ms_success": 13881.161724995764,
+      "rejected": 2,
+      "repeat": 1,
+      "slo_goodput_rps": 0.0,
+      "slo_ok": 0,
+      "timeouts": 0,
+      "wall_s": 22.558436700026505
+    }
+  ],
+  "by_class": {
+    "class-routing:document": {
+      "done": 6,
+      "offered": 6,
+      "other_errors": 0,
+      "p95_e2e_ms_success": 15017.606350003916,
+      "p95_ttft_ms_success": 14539.809124995372,
+      "rejected": 0,
+      "slo_goodput_rps": 0.0,
+      "slo_ok": 0,
+      "timeouts": 0
+    },
+    "class-routing:short": {
+      "done": 6,
+      "offered": 10,
+      "other_errors": 0,
+      "p95_e2e_ms_success": 13537.483400003111,
+      "p95_ttft_ms_success": 13063.941475011234,
+      "rejected": 4,
+      "slo_goodput_rps": 0.0,
+      "slo_ok": 0,
+      "timeouts": 0
+    },
+    "shared:document": {
+      "done": 6,
+      "offered": 6,
+      "other_errors": 0,
+      "p95_e2e_ms_success": 17137.92479998665,
+      "p95_ttft_ms_success": 14180.309425006271,
+      "rejected": 0,
+      "slo_goodput_rps": 0.0,
+      "slo_ok": 0,
+      "timeouts": 0
+    },
+    "shared:short": {
+      "done": 6,
+      "offered": 10,
+      "other_errors": 0,
+      "p95_e2e_ms_success": 13591.208174992062,
+      "p95_ttft_ms_success": 13122.953499987489,
+      "rejected": 4,
+      "slo_goodput_rps": 0.0,
+      "slo_ok": 0,
+      "timeouts": 0
+    }
+  },
+  "protocol_sha256": "56727c21cc3804c4243621199e9b53d2e928de1d2502c121061ee6f96c3758ff",
+  "requests_sha256": "122823520ec8a685aa0469e460660bd4b6233db43742f3b05a66ec6e3f2770a3",
+  "totals": {
+    "class-routing": {
+      "accepted": 12,
+      "backend_errors": 0,
+      "completed": 12,
+      "offered": 16,
+      "p95_e2e_ms_success": 15009.306010005821,
+      "p95_ttft_ms_success": 14529.396515004919,
+      "rejected": 4,
+      "slo_goodput_rps": 0.0,
+      "slo_ok": 0,
+      "timeouts": 0,
+      "wall_s": 45.06172559998231
+    },
+    "shared": {
+      "accepted": 12,
+      "backend_errors": 0,
+      "completed": 12,
+      "offered": 16,
+      "p95_e2e_ms_success": 17123.867519991472,
+      "p95_ttft_ms_success": 14166.308335002395,
+      "rejected": 4,
+      "slo_goodput_rps": 0.0,
+      "slo_ok": 0,
+      "timeouts": 0,
+      "wall_s": 45.161037800018676
+    }
+  }
+}

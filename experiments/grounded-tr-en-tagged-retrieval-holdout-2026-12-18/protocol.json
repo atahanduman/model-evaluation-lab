@@ -1,0 +1,9 @@
+{
+  "arms": [
+    "blind top3",
+    "same BM25 restricted then top3",
+    "same BM25 restricted then emit all"
+  ],
+  "design": "48 synthetic requests, 24 paired families, 4 per stratum; scopes and metadata authored with intended truth but independent of answer presence: includes untagged gold, tagged no-answer. No actual auth, tags represent preverified registry metadata. No authority resolution, abstention decision, model or performance.",
+  "primary": "all-required candidate recall and extra candidate load at request and family level; no recall for empty. All-peers may exceed three."
+}
