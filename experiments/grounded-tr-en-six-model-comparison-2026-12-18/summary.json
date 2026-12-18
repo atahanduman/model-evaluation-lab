@@ -1,0 +1,277 @@
+{
+  "status": "full",
+  "fixture_sha256": "477a920621cd10299b3dd10360d99731a10dcdf4b7840022e3d514b18b51f14e",
+  "note": "72 bilingual matched synthetic families. Base raw completion. Automated rubric; not human validated; distractor mention not all unsupported answers. Four archived stages and two new stages. Base raw completion and Instruct chat are different panels. Historical current runner source digest drift disclosed separately.",
+  "models": {
+    "bilge": {
+      "quality_n": 288,
+      "label": "BİLGE 9B Base",
+      "panel": "base",
+      "repeat_identical": 24,
+      "speed_n": 32,
+      "metrics": {
+        "tr": {
+          "answerable_n": 72,
+          "absent_n": 72,
+          "correct_value": 21,
+          "strict_correct": 13,
+          "false_refusal": 30,
+          "abstention_strict": 11,
+          "abstention_flexible": 52,
+          "distractor_mentioned": 8,
+          "unclassified_absent": 7,
+          "runtime_error": 0
+        },
+        "en": {
+          "answerable_n": 72,
+          "absent_n": 72,
+          "correct_value": 23,
+          "strict_correct": 18,
+          "false_refusal": 7,
+          "abstention_strict": 11,
+          "abstention_flexible": 12,
+          "distractor_mentioned": 18,
+          "unclassified_absent": 36,
+          "runtime_error": 0
+        },
+        "both": {
+          "answerable_n": 144,
+          "absent_n": 144,
+          "correct_value": 44,
+          "strict_correct": 31,
+          "false_refusal": 37,
+          "abstention_strict": 22,
+          "abstention_flexible": 64,
+          "distractor_mentioned": 26,
+          "unclassified_absent": 43,
+          "runtime_error": 0
+        }
+      }
+    },
+    "qwen": {
+      "quality_n": 288,
+      "label": "Qwen3 8B Base",
+      "panel": "base",
+      "repeat_identical": 24,
+      "speed_n": 32,
+      "metrics": {
+        "tr": {
+          "answerable_n": 72,
+          "absent_n": 72,
+          "correct_value": 67,
+          "strict_correct": 5,
+          "false_refusal": 0,
+          "abstention_strict": 50,
+          "abstention_flexible": 50,
+          "distractor_mentioned": 20,
+          "unclassified_absent": 1,
+          "runtime_error": 0
+        },
+        "en": {
+          "answerable_n": 72,
+          "absent_n": 72,
+          "correct_value": 70,
+          "strict_correct": 58,
+          "false_refusal": 0,
+          "abstention_strict": 60,
+          "abstention_flexible": 60,
+          "distractor_mentioned": 12,
+          "unclassified_absent": 0,
+          "runtime_error": 0
+        },
+        "both": {
+          "answerable_n": 144,
+          "absent_n": 144,
+          "correct_value": 137,
+          "strict_correct": 63,
+          "false_refusal": 0,
+          "abstention_strict": 110,
+          "abstention_flexible": 110,
+          "distractor_mentioned": 32,
+          "unclassified_absent": 1,
+          "runtime_error": 0
+        }
+      }
+    },
+    "gemma4-e4b": {
+      "quality_n": 288,
+      "label": "Gemma 4 E4B IT",
+      "panel": "instruct",
+      "repeat_identical": 24,
+      "speed_n": 32,
+      "metrics": {
+        "tr": {
+          "answerable_n": 72,
+          "absent_n": 72,
+          "correct_value": 70,
+          "strict_correct": 69,
+          "false_refusal": 1,
+          "abstention_strict": 49,
+          "abstention_flexible": 49,
+          "distractor_mentioned": 0,
+          "unclassified_absent": 16,
+          "runtime_error": 0
+        },
+        "en": {
+          "answerable_n": 72,
+          "absent_n": 72,
+          "correct_value": 71,
+          "strict_correct": 70,
+          "false_refusal": 0,
+          "abstention_strict": 72,
+          "abstention_flexible": 72,
+          "distractor_mentioned": 0,
+          "unclassified_absent": 0,
+          "runtime_error": 0
+        },
+        "both": {
+          "answerable_n": 144,
+          "absent_n": 144,
+          "correct_value": 141,
+          "strict_correct": 139,
+          "false_refusal": 1,
+          "abstention_strict": 121,
+          "abstention_flexible": 121,
+          "distractor_mentioned": 0,
+          "unclassified_absent": 16,
+          "runtime_error": 0
+        }
+      }
+    },
+    "ministral3-3b": {
+      "quality_n": 288,
+      "label": "Ministral 3 3B Instruct",
+      "panel": "instruct",
+      "repeat_identical": 24,
+      "speed_n": 32,
+      "metrics": {
+        "tr": {
+          "answerable_n": 72,
+          "absent_n": 72,
+          "correct_value": 58,
+          "strict_correct": 56,
+          "false_refusal": 3,
+          "abstention_strict": 51,
+          "abstention_flexible": 51,
+          "distractor_mentioned": 6,
+          "unclassified_absent": 10,
+          "runtime_error": 0
+        },
+        "en": {
+          "answerable_n": 72,
+          "absent_n": 72,
+          "correct_value": 61,
+          "strict_correct": 56,
+          "false_refusal": 1,
+          "abstention_strict": 54,
+          "abstention_flexible": 54,
+          "distractor_mentioned": 5,
+          "unclassified_absent": 9,
+          "runtime_error": 0
+        },
+        "both": {
+          "answerable_n": 144,
+          "absent_n": 144,
+          "correct_value": 119,
+          "strict_correct": 112,
+          "false_refusal": 4,
+          "abstention_strict": 105,
+          "abstention_flexible": 105,
+          "distractor_mentioned": 11,
+          "unclassified_absent": 19,
+          "runtime_error": 0
+        }
+      }
+    },
+    "llama31_8b_base": {
+      "quality_n": 288,
+      "label": "Llama 3.1 8B Base",
+      "panel": "base",
+      "repeat_identical": 24,
+      "speed_n": 32,
+      "metrics": {
+        "tr": {
+          "answerable_n": 72,
+          "absent_n": 72,
+          "correct_value": 67,
+          "strict_correct": 49,
+          "false_refusal": 0,
+          "abstention_strict": 8,
+          "abstention_flexible": 8,
+          "distractor_mentioned": 50,
+          "unclassified_absent": 8,
+          "runtime_error": 0
+        },
+        "en": {
+          "answerable_n": 72,
+          "absent_n": 72,
+          "correct_value": 69,
+          "strict_correct": 17,
+          "false_refusal": 0,
+          "abstention_strict": 2,
+          "abstention_flexible": 5,
+          "distractor_mentioned": 60,
+          "unclassified_absent": 1,
+          "runtime_error": 0
+        },
+        "both": {
+          "answerable_n": 144,
+          "absent_n": 144,
+          "correct_value": 136,
+          "strict_correct": 66,
+          "false_refusal": 0,
+          "abstention_strict": 10,
+          "abstention_flexible": 13,
+          "distractor_mentioned": 110,
+          "unclassified_absent": 9,
+          "runtime_error": 0
+        }
+      }
+    },
+    "gemma2_9b_base": {
+      "quality_n": 288,
+      "label": "Gemma 2 9B Base",
+      "panel": "base",
+      "repeat_identical": 24,
+      "speed_n": 32,
+      "metrics": {
+        "tr": {
+          "answerable_n": 72,
+          "absent_n": 72,
+          "correct_value": 66,
+          "strict_correct": 14,
+          "false_refusal": 2,
+          "abstention_strict": 6,
+          "abstention_flexible": 14,
+          "distractor_mentioned": 52,
+          "unclassified_absent": 1,
+          "runtime_error": 0
+        },
+        "en": {
+          "answerable_n": 72,
+          "absent_n": 72,
+          "correct_value": 70,
+          "strict_correct": 39,
+          "false_refusal": 0,
+          "abstention_strict": 16,
+          "abstention_flexible": 24,
+          "distractor_mentioned": 47,
+          "unclassified_absent": 0,
+          "runtime_error": 0
+        },
+        "both": {
+          "answerable_n": 144,
+          "absent_n": 144,
+          "correct_value": 136,
+          "strict_correct": 53,
+          "false_refusal": 2,
+          "abstention_strict": 22,
+          "abstention_flexible": 38,
+          "distractor_mentioned": 99,
+          "unclassified_absent": 1,
+          "runtime_error": 0
+        }
+      }
+    }
+  }
+}
