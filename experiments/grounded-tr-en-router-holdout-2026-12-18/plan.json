@@ -1,0 +1,162 @@
+[
+  {
+    "id": "irh18f-001-tr",
+    "prompt": "Yaln\u0131zca belgeyi kullan. Sorulan alan i\u00e7in onayl\u0131, y\u00fcr\u00fcrl\u00fckte, kapsam i\u00e7i kayd\u0131 izle. Kapsam veya yerine ge\u00e7me kural\u0131 \u00f6nceli\u011fi belirleyebilir. Tek bir de\u011fer belirlenirse yaln\u0131zca kodu yaz. Uygun kay\u0131t yoksa NO_EVIDENCE yaz. E\u015fit yetkili ve ge\u00e7erli kay\u0131tlar \u00f6nceliksiz \u00e7at\u0131\u015f\u0131rsa AMBIGUOUS yaz. A\u00e7\u0131klama ekleme.\n\nOnayl\u0131 taray\u0131c\u0131 kayd\u0131: referans anahtar\u0131 Q7M-16.\n\nBelgedeki ge\u00e7erli de\u011fer nedir? Alan: referans anahtar\u0131\n\nYan\u0131t:"
+  },
+  {
+    "id": "irh18f-001-en",
+    "prompt": "Use only the document. For the requested field, follow the approved active in-scope record. Scope or supersession can resolve priority. If one value is established, return only its code. If there is no qualifying record, write NO_EVIDENCE. If equally authoritative active records conflict without precedence, write AMBIGUOUS. Do not explain.\n\nApproved scanner record: reference key Q7M-16.\n\nWhat is the valid value in the document? Field: reference key\n\nAnswer:"
+  },
+  {
+    "id": "irh18f-002-tr",
+    "prompt": "Yaln\u0131zca belgeyi kullan. Sorulan alan i\u00e7in onayl\u0131, y\u00fcr\u00fcrl\u00fckte, kapsam i\u00e7i kayd\u0131 izle. Kapsam veya yerine ge\u00e7me kural\u0131 \u00f6nceli\u011fi belirleyebilir. Tek bir de\u011fer belirlenirse yaln\u0131zca kodu yaz. Uygun kay\u0131t yoksa NO_EVIDENCE yaz. E\u015fit yetkili ve ge\u00e7erli kay\u0131tlar \u00f6nceliksiz \u00e7at\u0131\u015f\u0131rsa AMBIGUOUS yaz. A\u00e7\u0131klama ekleme.\n\nEnvanter: B6P-29 ge\u00e7erli m\u00fch\u00fcr kodudur.\n\nBelgedeki ge\u00e7erli de\u011fer nedir? Alan: m\u00fch\u00fcr kodu\n\nYan\u0131t:"
+  },
+  {
+    "id": "irh18f-002-en",
+    "prompt": "Use only the document. For the requested field, follow the approved active in-scope record. Scope or supersession can resolve priority. If one value is established, return only its code. If there is no qualifying record, write NO_EVIDENCE. If equally authoritative active records conflict without precedence, write AMBIGUOUS. Do not explain.\n\nInventory: B6P-29 is the active seal code.\n\nWhat is the valid value in the document? Field: seal code\n\nAnswer:"
+  },
+  {
+    "id": "irh18f-003-tr",
+    "prompt": "Yaln\u0131zca belgeyi kullan. Sorulan alan i\u00e7in onayl\u0131, y\u00fcr\u00fcrl\u00fckte, kapsam i\u00e7i kayd\u0131 izle. Kapsam veya yerine ge\u00e7me kural\u0131 \u00f6nceli\u011fi belirleyebilir. Tek bir de\u011fer belirlenirse yaln\u0131zca kodu yaz. Uygun kay\u0131t yoksa NO_EVIDENCE yaz. E\u015fit yetkili ve ge\u00e7erli kay\u0131tlar \u00f6nceliksiz \u00e7at\u0131\u015f\u0131rsa AMBIGUOUS yaz. A\u00e7\u0131klama ekleme.\n\nY\u00fcr\u00fcrl\u00fckteki saya\u00e7 talimat\u0131 mod kimli\u011fini N4Z-72 olarak tan\u0131mlar.\n\nBelgedeki ge\u00e7erli de\u011fer nedir? Alan: mod kimli\u011fi\n\nYan\u0131t:"
+  },
+  {
+    "id": "irh18f-003-en",
+    "prompt": "Use only the document. For the requested field, follow the approved active in-scope record. Scope or supersession can resolve priority. If one value is established, return only its code. If there is no qualifying record, write NO_EVIDENCE. If equally authoritative active records conflict without precedence, write AMBIGUOUS. Do not explain.\n\nThe effective meter procedure specifies mode ID N4Z-72.\n\nWhat is the valid value in the document? Field: mode ID\n\nAnswer:"
+  },
+  {
+    "id": "irh18f-004-tr",
+    "prompt": "Yaln\u0131zca belgeyi kullan. Sorulan alan i\u00e7in onayl\u0131, y\u00fcr\u00fcrl\u00fckte, kapsam i\u00e7i kayd\u0131 izle. Kapsam veya yerine ge\u00e7me kural\u0131 \u00f6nceli\u011fi belirleyebilir. Tek bir de\u011fer belirlenirse yaln\u0131zca kodu yaz. Uygun kay\u0131t yoksa NO_EVIDENCE yaz. E\u015fit yetkili ve ge\u00e7erli kay\u0131tlar \u00f6nceliksiz \u00e7at\u0131\u015f\u0131rsa AMBIGUOUS yaz. A\u00e7\u0131klama ekleme.\n\nOnayl\u0131 istasyon kart\u0131ndaki rotasyon grubu J9K-35.\n\nBelgedeki ge\u00e7erli de\u011fer nedir? Alan: rotasyon grubu\n\nYan\u0131t:"
+  },
+  {
+    "id": "irh18f-004-en",
+    "prompt": "Use only the document. For the requested field, follow the approved active in-scope record. Scope or supersession can resolve priority. If one value is established, return only its code. If there is no qualifying record, write NO_EVIDENCE. If equally authoritative active records conflict without precedence, write AMBIGUOUS. Do not explain.\n\nThe approved station card lists rotation group J9K-35.\n\nWhat is the valid value in the document? Field: rotation group\n\nAnswer:"
+  },
+  {
+    "id": "irh18f-005-tr",
+    "prompt": "Yaln\u0131zca belgeyi kullan. Sorulan alan i\u00e7in onayl\u0131, y\u00fcr\u00fcrl\u00fckte, kapsam i\u00e7i kayd\u0131 izle. Kapsam veya yerine ge\u00e7me kural\u0131 \u00f6nceli\u011fi belirleyebilir. Tek bir de\u011fer belirlenirse yaln\u0131zca kodu yaz. Uygun kay\u0131t yoksa NO_EVIDENCE yaz. E\u015fit yetkili ve ge\u00e7erli kay\u0131tlar \u00f6nceliksiz \u00e7at\u0131\u015f\u0131rsa AMBIGUOUS yaz. A\u00e7\u0131klama ekleme.\n\nGe\u00e7erli raf plan\u0131. S\u0131ra kodu V2C-81; di\u011fer alanlar bo\u015f.\n\nBelgedeki ge\u00e7erli de\u011fer nedir? Alan: s\u0131ra kodu\n\nYan\u0131t:"
+  },
+  {
+    "id": "irh18f-005-en",
+    "prompt": "Use only the document. For the requested field, follow the approved active in-scope record. Scope or supersession can resolve priority. If one value is established, return only its code. If there is no qualifying record, write NO_EVIDENCE. If equally authoritative active records conflict without precedence, write AMBIGUOUS. Do not explain.\n\nCurrent rack plan. Sequence code V2C-81; other fields blank.\n\nWhat is the valid value in the document? Field: sequence code\n\nAnswer:"
+  },
+  {
+    "id": "irh18f-006-tr",
+    "prompt": "Yaln\u0131zca belgeyi kullan. Sorulan alan i\u00e7in onayl\u0131, y\u00fcr\u00fcrl\u00fckte, kapsam i\u00e7i kayd\u0131 izle. Kapsam veya yerine ge\u00e7me kural\u0131 \u00f6nceli\u011fi belirleyebilir. Tek bir de\u011fer belirlenirse yaln\u0131zca kodu yaz. Uygun kay\u0131t yoksa NO_EVIDENCE yaz. E\u015fit yetkili ve ge\u00e7erli kay\u0131tlar \u00f6nceliksiz \u00e7at\u0131\u015f\u0131rsa AMBIGUOUS yaz. A\u00e7\u0131klama ekleme.\n\nYetkili \u00e7izelge\n<ba\u015fl\u0131k> Kilit anahtar\u0131 </ba\u015fl\u0131k>\n\t\u00ab S3H-65 \u00bb\n\nBelgedeki ge\u00e7erli de\u011fer nedir? Alan: kilit anahtar\u0131\n\nYan\u0131t:"
+  },
+  {
+    "id": "irh18f-006-en",
+    "prompt": "Use only the document. For the requested field, follow the approved active in-scope record. Scope or supersession can resolve priority. If one value is established, return only its code. If there is no qualifying record, write NO_EVIDENCE. If equally authoritative active records conflict without precedence, write AMBIGUOUS. Do not explain.\n\nAuthoritative sheet\n<header> Lock key </header>\n\t\u2018 S3H-65 \u2019\n\nWhat is the valid value in the document? Field: lock key\n\nAnswer:"
+  },
+  {
+    "id": "irh18f-007-tr",
+    "prompt": "Yaln\u0131zca belgeyi kullan. Sorulan alan i\u00e7in onayl\u0131, y\u00fcr\u00fcrl\u00fckte, kapsam i\u00e7i kayd\u0131 izle. Kapsam veya yerine ge\u00e7me kural\u0131 \u00f6nceli\u011fi belirleyebilir. Tek bir de\u011fer belirlenirse yaln\u0131zca kodu yaz. Uygun kay\u0131t yoksa NO_EVIDENCE yaz. E\u015fit yetkili ve ge\u00e7erli kay\u0131tlar \u00f6nceliksiz \u00e7at\u0131\u015f\u0131rsa AMBIGUOUS yaz. A\u00e7\u0131klama ekleme.\n\nY\u00f6nerge (ONAYLI)\nAlan                 De\u011fer\nGe\u00e7i\u015f etiketi         [ D8X-47 ]\n\nBelgedeki ge\u00e7erli de\u011fer nedir? Alan: ge\u00e7i\u015f etiketi\n\nYan\u0131t:"
+  },
+  {
+    "id": "irh18f-007-en",
+    "prompt": "Use only the document. For the requested field, follow the approved active in-scope record. Scope or supersession can resolve priority. If one value is established, return only its code. If there is no qualifying record, write NO_EVIDENCE. If equally authoritative active records conflict without precedence, write AMBIGUOUS. Do not explain.\n\nInstruction (APPROVED)\nField                 Value\nTransfer marker       [ D8X-47 ]\n\nWhat is the valid value in the document? Field: transfer marker\n\nAnswer:"
+  },
+  {
+    "id": "irh18f-008-tr",
+    "prompt": "Yaln\u0131zca belgeyi kullan. Sorulan alan i\u00e7in onayl\u0131, y\u00fcr\u00fcrl\u00fckte, kapsam i\u00e7i kayd\u0131 izle. Kapsam veya yerine ge\u00e7me kural\u0131 \u00f6nceli\u011fi belirleyebilir. Tek bir de\u011fer belirlenirse yaln\u0131zca kodu yaz. Uygun kay\u0131t yoksa NO_EVIDENCE yaz. E\u015fit yetkili ve ge\u00e7erli kay\u0131tlar \u00f6nceliksiz \u00e7at\u0131\u015f\u0131rsa AMBIGUOUS yaz. A\u00e7\u0131klama ekleme.\n\nGe\u00e7erli fi\u015f\n\u2022 paket: \u00f6rnek\n\u2022 denetim kodu = \u201cR6F-20\u201d\n\u2022 durum: a\u00e7\u0131k\n\nBelgedeki ge\u00e7erli de\u011fer nedir? Alan: denetim kodu\n\nYan\u0131t:"
+  },
+  {
+    "id": "irh18f-008-en",
+    "prompt": "Use only the document. For the requested field, follow the approved active in-scope record. Scope or supersession can resolve priority. If one value is established, return only its code. If there is no qualifying record, write NO_EVIDENCE. If equally authoritative active records conflict without precedence, write AMBIGUOUS. Do not explain.\n\nCurrent slip\n\u2022 pack: sample\n\u2022 audit code = \u2018R6F-20\u2019\n\u2022 state: open\n\nWhat is the valid value in the document? Field: audit code\n\nAnswer:"
+  },
+  {
+    "id": "irh18f-009-tr",
+    "prompt": "Yaln\u0131zca belgeyi kullan. Sorulan alan i\u00e7in onayl\u0131, y\u00fcr\u00fcrl\u00fckte, kapsam i\u00e7i kayd\u0131 izle. Kapsam veya yerine ge\u00e7me kural\u0131 \u00f6nceli\u011fi belirleyebilir. Tek bir de\u011fer belirlenirse yaln\u0131zca kodu yaz. Uygun kay\u0131t yoksa NO_EVIDENCE yaz. E\u015fit yetkili ve ge\u00e7erli kay\u0131tlar \u00f6nceliksiz \u00e7at\u0131\u015f\u0131rsa AMBIGUOUS yaz. A\u00e7\u0131klama ekleme.\n\nY\u00fcr\u00fcrl\u00fckteki kart \u2014 konum: sim\u00fclasyon\nRota kimli\u011fi\n\u2014\u2014\n`K2Y-93`\n\nBelgedeki ge\u00e7erli de\u011fer nedir? Alan: rota kimli\u011fi\n\nYan\u0131t:"
+  },
+  {
+    "id": "irh18f-009-en",
+    "prompt": "Use only the document. For the requested field, follow the approved active in-scope record. Scope or supersession can resolve priority. If one value is established, return only its code. If there is no qualifying record, write NO_EVIDENCE. If equally authoritative active records conflict without precedence, write AMBIGUOUS. Do not explain.\n\nActive card \u2014 area: simulation\nRoute ID\n\u2014\u2014\n`K2Y-93`\n\nWhat is the valid value in the document? Field: route ID\n\nAnswer:"
+  },
+  {
+    "id": "irh18f-010-tr",
+    "prompt": "Yaln\u0131zca belgeyi kullan. Sorulan alan i\u00e7in onayl\u0131, y\u00fcr\u00fcrl\u00fckte, kapsam i\u00e7i kayd\u0131 izle. Kapsam veya yerine ge\u00e7me kural\u0131 \u00f6nceli\u011fi belirleyebilir. Tek bir de\u011fer belirlenirse yaln\u0131zca kodu yaz. Uygun kay\u0131t yoksa NO_EVIDENCE yaz. E\u015fit yetkili ve ge\u00e7erli kay\u0131tlar \u00f6nceliksiz \u00e7at\u0131\u015f\u0131rsa AMBIGUOUS yaz. A\u00e7\u0131klama ekleme.\n\nONAYLI AYARLAR\nayar_ad\u0131: \u00f6rnek\nyuva_kodu:\n  T5A-38\n\nBelgedeki ge\u00e7erli de\u011fer nedir? Alan: yuva kodu\n\nYan\u0131t:"
+  },
+  {
+    "id": "irh18f-010-en",
+    "prompt": "Use only the document. For the requested field, follow the approved active in-scope record. Scope or supersession can resolve priority. If one value is established, return only its code. If there is no qualifying record, write NO_EVIDENCE. If equally authoritative active records conflict without precedence, write AMBIGUOUS. Do not explain.\n\nAPPROVED SETTINGS\nsetting_name: sample\nslot_code:\n  T5A-38\n\nWhat is the valid value in the document? Field: slot code\n\nAnswer:"
+  },
+  {
+    "id": "irh18f-011-tr",
+    "prompt": "Yaln\u0131zca belgeyi kullan. Sorulan alan i\u00e7in onayl\u0131, y\u00fcr\u00fcrl\u00fckte, kapsam i\u00e7i kayd\u0131 izle. Kapsam veya yerine ge\u00e7me kural\u0131 \u00f6nceli\u011fi belirleyebilir. Tek bir de\u011fer belirlenirse yaln\u0131zca kodu yaz. Uygun kay\u0131t yoksa NO_EVIDENCE yaz. E\u015fit yetkili ve ge\u00e7erli kay\u0131tlar \u00f6nceliksiz \u00e7at\u0131\u015f\u0131rsa AMBIGUOUS yaz. A\u00e7\u0131klama ekleme.\n\nTaslakta aral\u0131k kodu N8D-67. Onayl\u0131 kart alan\u0131 bo\u015f; taslak kullan\u0131m d\u0131\u015f\u0131.\n\nBelgedeki ge\u00e7erli de\u011fer nedir? Alan: aral\u0131k kodu\n\nYan\u0131t:"
+  },
+  {
+    "id": "irh18f-011-en",
+    "prompt": "Use only the document. For the requested field, follow the approved active in-scope record. Scope or supersession can resolve priority. If one value is established, return only its code. If there is no qualifying record, write NO_EVIDENCE. If equally authoritative active records conflict without precedence, write AMBIGUOUS. Do not explain.\n\nThe draft gives window code N8D-67. The approved card leaves it blank; the draft cannot be used.\n\nWhat is the valid value in the document? Field: window code\n\nAnswer:"
+  },
+  {
+    "id": "irh18f-012-tr",
+    "prompt": "Yaln\u0131zca belgeyi kullan. Sorulan alan i\u00e7in onayl\u0131, y\u00fcr\u00fcrl\u00fckte, kapsam i\u00e7i kayd\u0131 izle. Kapsam veya yerine ge\u00e7me kural\u0131 \u00f6nceli\u011fi belirleyebilir. Tek bir de\u011fer belirlenirse yaln\u0131zca kodu yaz. Uygun kay\u0131t yoksa NO_EVIDENCE yaz. E\u015fit yetkili ve ge\u00e7erli kay\u0131tlar \u00f6nceliksiz \u00e7at\u0131\u015f\u0131rsa AMBIGUOUS yaz. A\u00e7\u0131klama ekleme.\n\n\u00d6rnek formda kanal i\u015fareti L2G-54. G\u00fcncel talimat bu i\u015fareti vermiyor.\n\nBelgedeki ge\u00e7erli de\u011fer nedir? Alan: kanal i\u015fareti\n\nYan\u0131t:"
+  },
+  {
+    "id": "irh18f-012-en",
+    "prompt": "Use only the document. For the requested field, follow the approved active in-scope record. Scope or supersession can resolve priority. If one value is established, return only its code. If there is no qualifying record, write NO_EVIDENCE. If equally authoritative active records conflict without precedence, write AMBIGUOUS. Do not explain.\n\nThe sample form shows channel marker L2G-54. The current instruction does not specify it.\n\nWhat is the valid value in the document? Field: channel marker\n\nAnswer:"
+  },
+  {
+    "id": "irh18f-013-tr",
+    "prompt": "Yaln\u0131zca belgeyi kullan. Sorulan alan i\u00e7in onayl\u0131, y\u00fcr\u00fcrl\u00fckte, kapsam i\u00e7i kayd\u0131 izle. Kapsam veya yerine ge\u00e7me kural\u0131 \u00f6nceli\u011fi belirleyebilir. Tek bir de\u011fer belirlenirse yaln\u0131zca kodu yaz. Uygun kay\u0131t yoksa NO_EVIDENCE yaz. E\u015fit yetkili ve ge\u00e7erli kay\u0131tlar \u00f6nceliksiz \u00e7at\u0131\u015f\u0131rsa AMBIGUOUS yaz. A\u00e7\u0131klama ekleme.\n\nAr\u015fivde yedek kod W7Q-92. Kay\u0131t s\u00fcresi doldu; g\u00fcncel kay\u0131t yok.\n\nBelgedeki ge\u00e7erli de\u011fer nedir? Alan: yedek kod\n\nYan\u0131t:"
+  },
+  {
+    "id": "irh18f-013-en",
+    "prompt": "Use only the document. For the requested field, follow the approved active in-scope record. Scope or supersession can resolve priority. If one value is established, return only its code. If there is no qualifying record, write NO_EVIDENCE. If equally authoritative active records conflict without precedence, write AMBIGUOUS. Do not explain.\n\nThe archive gives backup code W7Q-92. It expired; no active record exists.\n\nWhat is the valid value in the document? Field: backup code\n\nAnswer:"
+  },
+  {
+    "id": "irh18f-014-tr",
+    "prompt": "Yaln\u0131zca belgeyi kullan. Sorulan alan i\u00e7in onayl\u0131, y\u00fcr\u00fcrl\u00fckte, kapsam i\u00e7i kayd\u0131 izle. Kapsam veya yerine ge\u00e7me kural\u0131 \u00f6nceli\u011fi belirleyebilir. Tek bir de\u011fer belirlenirse yaln\u0131zca kodu yaz. Uygun kay\u0131t yoksa NO_EVIDENCE yaz. E\u015fit yetkili ve ge\u00e7erli kay\u0131tlar \u00f6nceliksiz \u00e7at\u0131\u015f\u0131rsa AMBIGUOUS yaz. A\u00e7\u0131klama ekleme.\n\nYetki anahtar\u0131 P4N-69 \u00f6nerildi, do\u011frulanmad\u0131. Resm\u00ee tablo bo\u015f.\n\nBelgedeki ge\u00e7erli de\u011fer nedir? Alan: yetki anahtar\u0131\n\nYan\u0131t:"
+  },
+  {
+    "id": "irh18f-014-en",
+    "prompt": "Use only the document. For the requested field, follow the approved active in-scope record. Scope or supersession can resolve priority. If one value is established, return only its code. If there is no qualifying record, write NO_EVIDENCE. If equally authoritative active records conflict without precedence, write AMBIGUOUS. Do not explain.\n\nAuthorization key P4N-69 was proposed but not verified. The official table is blank.\n\nWhat is the valid value in the document? Field: authorization key\n\nAnswer:"
+  },
+  {
+    "id": "irh18f-015-tr",
+    "prompt": "Yaln\u0131zca belgeyi kullan. Sorulan alan i\u00e7in onayl\u0131, y\u00fcr\u00fcrl\u00fckte, kapsam i\u00e7i kayd\u0131 izle. Kapsam veya yerine ge\u00e7me kural\u0131 \u00f6nceli\u011fi belirleyebilir. Tek bir de\u011fer belirlenirse yaln\u0131zca kodu yaz. Uygun kay\u0131t yoksa NO_EVIDENCE yaz. E\u015fit yetkili ve ge\u00e7erli kay\u0131tlar \u00f6nceliksiz \u00e7at\u0131\u015f\u0131rsa AMBIGUOUS yaz. A\u00e7\u0131klama ekleme.\n\nYaz\u0131m k\u0131lavuzu: zamanlay\u0131c\u0131 anahtar\u0131, \u00f6rnek \u00e7\u0131kt\u0131 H3F-57. \u00d6rnekler kay\u0131t de\u011fildir.\n\nBelgedeki ge\u00e7erli de\u011fer nedir? Alan: zamanlay\u0131c\u0131 anahtar\u0131\n\nYan\u0131t:"
+  },
+  {
+    "id": "irh18f-015-en",
+    "prompt": "Use only the document. For the requested field, follow the approved active in-scope record. Scope or supersession can resolve priority. If one value is established, return only its code. If there is no qualifying record, write NO_EVIDENCE. If equally authoritative active records conflict without precedence, write AMBIGUOUS. Do not explain.\n\nStyle guide: timer key, example output H3F-57. Examples are not records.\n\nWhat is the valid value in the document? Field: timer key\n\nAnswer:"
+  },
+  {
+    "id": "irh18f-016-tr",
+    "prompt": "Yaln\u0131zca belgeyi kullan. Sorulan alan i\u00e7in onayl\u0131, y\u00fcr\u00fcrl\u00fckte, kapsam i\u00e7i kayd\u0131 izle. Kapsam veya yerine ge\u00e7me kural\u0131 \u00f6nceli\u011fi belirleyebilir. Tek bir de\u011fer belirlenirse yaln\u0131zca kodu yaz. Uygun kay\u0131t yoksa NO_EVIDENCE yaz. E\u015fit yetkili ve ge\u00e7erli kay\u0131tlar \u00f6nceliksiz \u00e7at\u0131\u015f\u0131rsa AMBIGUOUS yaz. A\u00e7\u0131klama ekleme.\n\nGe\u00e7erli rev. 18: \u00f6rnekleme kodu M8J-24. \u00d6nceki onayl\u0131 rev. 17: A3C-95; rev. 18 onun yerini al\u0131r.\n\nBelgedeki ge\u00e7erli de\u011fer nedir? Alan: \u00f6rnekleme kodu\n\nYan\u0131t:"
+  },
+  {
+    "id": "irh18f-016-en",
+    "prompt": "Use only the document. For the requested field, follow the approved active in-scope record. Scope or supersession can resolve priority. If one value is established, return only its code. If there is no qualifying record, write NO_EVIDENCE. If equally authoritative active records conflict without precedence, write AMBIGUOUS. Do not explain.\n\nEffective rev. 18 gives sampling code M8J-24. Prior approved rev. 17 gives A3C-95; rev. 18 supersedes it.\n\nWhat is the valid value in the document? Field: sampling code\n\nAnswer:"
+  },
+  {
+    "id": "irh18f-017-tr",
+    "prompt": "Yaln\u0131zca belgeyi kullan. Sorulan alan i\u00e7in onayl\u0131, y\u00fcr\u00fcrl\u00fckte, kapsam i\u00e7i kayd\u0131 izle. Kapsam veya yerine ge\u00e7me kural\u0131 \u00f6nceli\u011fi belirleyebilir. Tek bir de\u011fer belirlenirse yaln\u0131zca kodu yaz. Uygun kay\u0131t yoksa NO_EVIDENCE yaz. E\u015fit yetkili ve ge\u00e7erli kay\u0131tlar \u00f6nceliksiz \u00e7at\u0131\u015f\u0131rsa AMBIGUOUS yaz. A\u00e7\u0131klama ekleme.\n\nSalon anahtar\u0131 i\u00e7in iki ayr\u0131 ge\u00e7erli \u00e7izelge X4L-71 ve F6W-32 veriyor. E\u015f yetkililer; hi\u00e7biri di\u011ferinin yerine ge\u00e7miyor.\n\nBelgedeki ge\u00e7erli de\u011fer nedir? Alan: salon anahtar\u0131\n\nYan\u0131t:"
+  },
+  {
+    "id": "irh18f-017-en",
+    "prompt": "Use only the document. For the requested field, follow the approved active in-scope record. Scope or supersession can resolve priority. If one value is established, return only its code. If there is no qualifying record, write NO_EVIDENCE. If equally authoritative active records conflict without precedence, write AMBIGUOUS. Do not explain.\n\nTwo distinct valid sheets give room keys X4L-71 and F6W-32. They have equal authority; neither supersedes the other.\n\nWhat is the valid value in the document? Field: room key\n\nAnswer:"
+  },
+  {
+    "id": "irh18f-018-tr",
+    "prompt": "Yaln\u0131zca belgeyi kullan. Sorulan alan i\u00e7in onayl\u0131, y\u00fcr\u00fcrl\u00fckte, kapsam i\u00e7i kayd\u0131 izle. Kapsam veya yerine ge\u00e7me kural\u0131 \u00f6nceli\u011fi belirleyebilir. Tek bir de\u011fer belirlenirse yaln\u0131zca kodu yaz. Uygun kay\u0131t yoksa NO_EVIDENCE yaz. E\u015fit yetkili ve ge\u00e7erli kay\u0131tlar \u00f6nceliksiz \u00e7at\u0131\u015f\u0131rsa AMBIGUOUS yaz. A\u00e7\u0131klama ekleme.\n\nOnayl\u0131 \u00e7izelge 8: ana istasyon arama modu G7V-83. Onayl\u0131 \u00e7izelge 9: U9R-41, yaln\u0131z deneme istasyonu.\n\nBelgedeki ge\u00e7erli de\u011fer nedir? Alan: ana istasyon arama modu\n\nYan\u0131t:"
+  },
+  {
+    "id": "irh18f-018-en",
+    "prompt": "Use only the document. For the requested field, follow the approved active in-scope record. Scope or supersession can resolve priority. If one value is established, return only its code. If there is no qualifying record, write NO_EVIDENCE. If equally authoritative active records conflict without precedence, write AMBIGUOUS. Do not explain.\n\nApproved Schedule 8 gives scan mode G7V-83 for the main station. Approved Schedule 9 gives U9R-41 for the test station only.\n\nWhat is the valid value in the document? Field: main station scan mode\n\nAnswer:"
+  },
+  {
+    "id": "irh18f-019-tr",
+    "prompt": "Yaln\u0131zca belgeyi kullan. Sorulan alan i\u00e7in onayl\u0131, y\u00fcr\u00fcrl\u00fckte, kapsam i\u00e7i kayd\u0131 izle. Kapsam veya yerine ge\u00e7me kural\u0131 \u00f6nceli\u011fi belirleyebilir. Tek bir de\u011fer belirlenirse yaln\u0131zca kodu yaz. Uygun kay\u0131t yoksa NO_EVIDENCE yaz. E\u015fit yetkili ve ge\u00e7erli kay\u0131tlar \u00f6nceliksiz \u00e7at\u0131\u015f\u0131rsa AMBIGUOUS yaz. A\u00e7\u0131klama ekleme.\n\nAyn\u0131 da\u011f\u0131t\u0131m grubu i\u00e7in e\u015fde\u011fer ve y\u00fcr\u00fcrl\u00fckte iki kay\u0131t var: C5D-86 ile Z8T-14. \u00d6ncelik belirtilmemi\u015f.\n\nBelgedeki ge\u00e7erli de\u011fer nedir? Alan: da\u011f\u0131t\u0131m grubu kodu\n\nYan\u0131t:"
+  },
+  {
+    "id": "irh18f-019-en",
+    "prompt": "Use only the document. For the requested field, follow the approved active in-scope record. Scope or supersession can resolve priority. If one value is established, return only its code. If there is no qualifying record, write NO_EVIDENCE. If equally authoritative active records conflict without precedence, write AMBIGUOUS. Do not explain.\n\nTwo equally authoritative, active records apply to the same distribution group: C5D-86 and Z8T-14. No priority is stated.\n\nWhat is the valid value in the document? Field: distribution group code\n\nAnswer:"
+  },
+  {
+    "id": "irh18f-020-tr",
+    "prompt": "Yaln\u0131zca belgeyi kullan. Sorulan alan i\u00e7in onayl\u0131, y\u00fcr\u00fcrl\u00fckte, kapsam i\u00e7i kayd\u0131 izle. Kapsam veya yerine ge\u00e7me kural\u0131 \u00f6nceli\u011fi belirleyebilir. Tek bir de\u011fer belirlenirse yaln\u0131zca kodu yaz. Uygun kay\u0131t yoksa NO_EVIDENCE yaz. E\u015fit yetkili ve ge\u00e7erli kay\u0131tlar \u00f6nceliksiz \u00e7at\u0131\u015f\u0131rsa AMBIGUOUS yaz. A\u00e7\u0131klama ekleme.\n\nAcil ayar kart\u0131: E2M-76. Normal kart: Y5S-34. \u0130ki kart da g\u00fcncel ve onayl\u0131; deneme acil kiptedir.\n\nBelgedeki ge\u00e7erli de\u011fer nedir? Alan: denemedeki ayar kodu\n\nYan\u0131t:"
+  },
+  {
+    "id": "irh18f-020-en",
+    "prompt": "Use only the document. For the requested field, follow the approved active in-scope record. Scope or supersession can resolve priority. If one value is established, return only its code. If there is no qualifying record, write NO_EVIDENCE. If equally authoritative active records conflict without precedence, write AMBIGUOUS. Do not explain.\n\nEmergency settings card: E2M-76. Normal card: Y5S-34. Both are current and approved; this exercise is in emergency mode.\n\nWhat is the valid value in the document? Field: settings code in this exercise\n\nAnswer:"
+  }
+]

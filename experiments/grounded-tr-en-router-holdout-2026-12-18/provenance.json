@@ -1,0 +1,30 @@
+{
+  "model": "Qwen3 8B Base Q4_K_M EOS aligned",
+  "engine_commit": "5303dd9",
+  "hardware": "RX 6700 XT, Vulkan",
+  "context": 3072,
+  "threads": 2,
+  "slots": 1,
+  "params": {
+    "stream": true,
+    "temperature": 0,
+    "seed": 42,
+    "cache_prompt": false,
+    "n_predict": 48,
+    "stop": [
+      "\n"
+    ]
+  },
+  "model_source": {
+    "repo": "Antigma/Qwen3-8B-Base-GGUF",
+    "revision": "39e3e606b9f228715a5663ac9f538d9c47efa81c",
+    "original_sha256": "194c2d00e5cfb9b6e3685ed1a818fffa959b6518333b678982f59add80d60d4b",
+    "local_sha256": "b73a309ec4905cb438ebe2346464146c0ee15899a796a17d80e4aabe8442d883"
+  },
+  "raw_unpublished_sha256": "4f01b0bfc89305b198bfe3debb8fdac19b0086fd83caba900c055626b076038d",
+  "fixtures_sha256": "3427d0b2765097b13dfaeabd1073b0016e96cfc6a8979d49294018d5159e743b",
+  "gold_sha256": "533bd4def614d252030813cfcb304f24d7b4e75ae98f585116eee84963f38033",
+  "frozen_protocol_sha256": "be7ea53e8b819ce05704effc118e8729eebe2b4ab7aa8171b32daacedc942d1e",
+  "plan_sha256": "19372d11ab214f135ba9e39ff1e91eed6d4f9fd6c7d50c07db56ac5d1694e6ec",
+  "original_router_sha256": "281abd56d7ac623b2909f143d3fe7d49961cffee27ddca800d3c5a8bab9ec3b9"
+}

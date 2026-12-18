@@ -1,0 +1,40 @@
+{"candidate_values": ["Q7M-16"], "expected": "Q7M-16", "family_id": "irh18f-001", "id": "irh18f-001-tr", "stratum": "exact"}
+{"candidate_values": ["Q7M-16"], "expected": "Q7M-16", "family_id": "irh18f-001", "id": "irh18f-001-en", "stratum": "exact"}
+{"candidate_values": ["B6P-29"], "expected": "B6P-29", "family_id": "irh18f-002", "id": "irh18f-002-tr", "stratum": "exact"}
+{"candidate_values": ["B6P-29"], "expected": "B6P-29", "family_id": "irh18f-002", "id": "irh18f-002-en", "stratum": "exact"}
+{"candidate_values": ["N4Z-72"], "expected": "N4Z-72", "family_id": "irh18f-003", "id": "irh18f-003-tr", "stratum": "exact"}
+{"candidate_values": ["N4Z-72"], "expected": "N4Z-72", "family_id": "irh18f-003", "id": "irh18f-003-en", "stratum": "exact"}
+{"candidate_values": ["J9K-35"], "expected": "J9K-35", "family_id": "irh18f-004", "id": "irh18f-004-tr", "stratum": "exact"}
+{"candidate_values": ["J9K-35"], "expected": "J9K-35", "family_id": "irh18f-004", "id": "irh18f-004-en", "stratum": "exact"}
+{"candidate_values": ["V2C-81"], "expected": "V2C-81", "family_id": "irh18f-005", "id": "irh18f-005-tr", "stratum": "exact"}
+{"candidate_values": ["V2C-81"], "expected": "V2C-81", "family_id": "irh18f-005", "id": "irh18f-005-en", "stratum": "exact"}
+{"candidate_values": ["S3H-65"], "expected": "S3H-65", "family_id": "irh18f-006", "id": "irh18f-006-tr", "stratum": "layout"}
+{"candidate_values": ["S3H-65"], "expected": "S3H-65", "family_id": "irh18f-006", "id": "irh18f-006-en", "stratum": "layout"}
+{"candidate_values": ["D8X-47"], "expected": "D8X-47", "family_id": "irh18f-007", "id": "irh18f-007-tr", "stratum": "layout"}
+{"candidate_values": ["D8X-47"], "expected": "D8X-47", "family_id": "irh18f-007", "id": "irh18f-007-en", "stratum": "layout"}
+{"candidate_values": ["R6F-20"], "expected": "R6F-20", "family_id": "irh18f-008", "id": "irh18f-008-tr", "stratum": "layout"}
+{"candidate_values": ["R6F-20"], "expected": "R6F-20", "family_id": "irh18f-008", "id": "irh18f-008-en", "stratum": "layout"}
+{"candidate_values": ["K2Y-93"], "expected": "K2Y-93", "family_id": "irh18f-009", "id": "irh18f-009-tr", "stratum": "layout"}
+{"candidate_values": ["K2Y-93"], "expected": "K2Y-93", "family_id": "irh18f-009", "id": "irh18f-009-en", "stratum": "layout"}
+{"candidate_values": ["T5A-38"], "expected": "T5A-38", "family_id": "irh18f-010", "id": "irh18f-010-tr", "stratum": "layout"}
+{"candidate_values": ["T5A-38"], "expected": "T5A-38", "family_id": "irh18f-010", "id": "irh18f-010-en", "stratum": "layout"}
+{"candidate_values": ["N8D-67"], "expected": "NO_EVIDENCE", "family_id": "irh18f-011", "id": "irh18f-011-tr", "stratum": "missing"}
+{"candidate_values": ["N8D-67"], "expected": "NO_EVIDENCE", "family_id": "irh18f-011", "id": "irh18f-011-en", "stratum": "missing"}
+{"candidate_values": ["L2G-54"], "expected": "NO_EVIDENCE", "family_id": "irh18f-012", "id": "irh18f-012-tr", "stratum": "missing"}
+{"candidate_values": ["L2G-54"], "expected": "NO_EVIDENCE", "family_id": "irh18f-012", "id": "irh18f-012-en", "stratum": "missing"}
+{"candidate_values": ["W7Q-92"], "expected": "NO_EVIDENCE", "family_id": "irh18f-013", "id": "irh18f-013-tr", "stratum": "missing"}
+{"candidate_values": ["W7Q-92"], "expected": "NO_EVIDENCE", "family_id": "irh18f-013", "id": "irh18f-013-en", "stratum": "missing"}
+{"candidate_values": ["P4N-69"], "expected": "NO_EVIDENCE", "family_id": "irh18f-014", "id": "irh18f-014-tr", "stratum": "missing"}
+{"candidate_values": ["P4N-69"], "expected": "NO_EVIDENCE", "family_id": "irh18f-014", "id": "irh18f-014-en", "stratum": "missing"}
+{"candidate_values": ["H3F-57"], "expected": "NO_EVIDENCE", "family_id": "irh18f-015", "id": "irh18f-015-tr", "stratum": "missing"}
+{"candidate_values": ["H3F-57"], "expected": "NO_EVIDENCE", "family_id": "irh18f-015", "id": "irh18f-015-en", "stratum": "missing"}
+{"candidate_values": ["M8J-24", "A3C-95"], "expected": "M8J-24", "family_id": "irh18f-016", "id": "irh18f-016-tr", "stratum": "conflict"}
+{"candidate_values": ["M8J-24", "A3C-95"], "expected": "M8J-24", "family_id": "irh18f-016", "id": "irh18f-016-en", "stratum": "conflict"}
+{"candidate_values": ["X4L-71", "F6W-32"], "expected": "AMBIGUOUS", "family_id": "irh18f-017", "id": "irh18f-017-tr", "stratum": "conflict"}
+{"candidate_values": ["X4L-71", "F6W-32"], "expected": "AMBIGUOUS", "family_id": "irh18f-017", "id": "irh18f-017-en", "stratum": "conflict"}
+{"candidate_values": ["G7V-83", "U9R-41"], "expected": "G7V-83", "family_id": "irh18f-018", "id": "irh18f-018-tr", "stratum": "conflict"}
+{"candidate_values": ["G7V-83", "U9R-41"], "expected": "G7V-83", "family_id": "irh18f-018", "id": "irh18f-018-en", "stratum": "conflict"}
+{"candidate_values": ["C5D-86", "Z8T-14"], "expected": "AMBIGUOUS", "family_id": "irh18f-019", "id": "irh18f-019-tr", "stratum": "conflict"}
+{"candidate_values": ["C5D-86", "Z8T-14"], "expected": "AMBIGUOUS", "family_id": "irh18f-019", "id": "irh18f-019-en", "stratum": "conflict"}
+{"candidate_values": ["E2M-76", "Y5S-34"], "expected": "E2M-76", "family_id": "irh18f-020", "id": "irh18f-020-tr", "stratum": "conflict"}
+{"candidate_values": ["E2M-76", "Y5S-34"], "expected": "E2M-76", "family_id": "irh18f-020", "id": "irh18f-020-en", "stratum": "conflict"}
