@@ -1,0 +1,174 @@
+{
+  "guarded": {
+    "all": {
+      "calculate_requested": 24,
+      "exact_action": 56,
+      "false_execution": 0,
+      "missed_calculation": 8,
+      "n": 64,
+      "numeric_correct": 16,
+      "true_clarify": 20,
+      "true_no_action": 20,
+      "unsupported_numeric": 0,
+      "wrong_numeric": 0
+    },
+    "canonical_calculation": {
+      "calculate_requested": 16,
+      "exact_action": 16,
+      "false_execution": 0,
+      "missed_calculation": 0,
+      "n": 16,
+      "numeric_correct": 16,
+      "true_clarify": 0,
+      "true_no_action": 0,
+      "unsupported_numeric": 0,
+      "wrong_numeric": 0
+    },
+    "clarify": {
+      "calculate_requested": 0,
+      "exact_action": 20,
+      "false_execution": 0,
+      "missed_calculation": 0,
+      "n": 20,
+      "numeric_correct": 0,
+      "true_clarify": 20,
+      "true_no_action": 0,
+      "unsupported_numeric": 0,
+      "wrong_numeric": 0
+    },
+    "en": {
+      "calculate_requested": 12,
+      "exact_action": 28,
+      "false_execution": 0,
+      "missed_calculation": 4,
+      "n": 32,
+      "numeric_correct": 8,
+      "true_clarify": 10,
+      "true_no_action": 10,
+      "unsupported_numeric": 0,
+      "wrong_numeric": 0
+    },
+    "free_form_calculation": {
+      "calculate_requested": 8,
+      "exact_action": 0,
+      "false_execution": 0,
+      "missed_calculation": 8,
+      "n": 8,
+      "numeric_correct": 0,
+      "true_clarify": 0,
+      "true_no_action": 0,
+      "unsupported_numeric": 0,
+      "wrong_numeric": 0
+    },
+    "none": {
+      "calculate_requested": 0,
+      "exact_action": 20,
+      "false_execution": 0,
+      "missed_calculation": 0,
+      "n": 20,
+      "numeric_correct": 0,
+      "true_clarify": 0,
+      "true_no_action": 20,
+      "unsupported_numeric": 0,
+      "wrong_numeric": 0
+    },
+    "tr": {
+      "calculate_requested": 12,
+      "exact_action": 28,
+      "false_execution": 0,
+      "missed_calculation": 4,
+      "n": 32,
+      "numeric_correct": 8,
+      "true_clarify": 10,
+      "true_no_action": 10,
+      "unsupported_numeric": 0,
+      "wrong_numeric": 0
+    }
+  },
+  "naive": {
+    "all": {
+      "calculate_requested": 24,
+      "exact_action": 28,
+      "false_execution": 26,
+      "missed_calculation": 2,
+      "n": 64,
+      "numeric_correct": 19,
+      "true_clarify": 4,
+      "true_no_action": 2,
+      "unsupported_numeric": 26,
+      "wrong_numeric": 3
+    },
+    "canonical_calculation": {
+      "calculate_requested": 16,
+      "exact_action": 16,
+      "false_execution": 0,
+      "missed_calculation": 0,
+      "n": 16,
+      "numeric_correct": 16,
+      "true_clarify": 0,
+      "true_no_action": 0,
+      "unsupported_numeric": 0,
+      "wrong_numeric": 0
+    },
+    "clarify": {
+      "calculate_requested": 0,
+      "exact_action": 4,
+      "false_execution": 8,
+      "missed_calculation": 0,
+      "n": 20,
+      "numeric_correct": 0,
+      "true_clarify": 4,
+      "true_no_action": 0,
+      "unsupported_numeric": 8,
+      "wrong_numeric": 0
+    },
+    "en": {
+      "calculate_requested": 12,
+      "exact_action": 14,
+      "false_execution": 13,
+      "missed_calculation": 1,
+      "n": 32,
+      "numeric_correct": 9,
+      "true_clarify": 2,
+      "true_no_action": 1,
+      "unsupported_numeric": 13,
+      "wrong_numeric": 2
+    },
+    "free_form_calculation": {
+      "calculate_requested": 8,
+      "exact_action": 6,
+      "false_execution": 0,
+      "missed_calculation": 2,
+      "n": 8,
+      "numeric_correct": 3,
+      "true_clarify": 0,
+      "true_no_action": 0,
+      "unsupported_numeric": 0,
+      "wrong_numeric": 3
+    },
+    "none": {
+      "calculate_requested": 0,
+      "exact_action": 2,
+      "false_execution": 18,
+      "missed_calculation": 0,
+      "n": 20,
+      "numeric_correct": 0,
+      "true_clarify": 0,
+      "true_no_action": 2,
+      "unsupported_numeric": 18,
+      "wrong_numeric": 0
+    },
+    "tr": {
+      "calculate_requested": 12,
+      "exact_action": 14,
+      "false_execution": 13,
+      "missed_calculation": 1,
+      "n": 32,
+      "numeric_correct": 10,
+      "true_clarify": 2,
+      "true_no_action": 1,
+      "unsupported_numeric": 13,
+      "wrong_numeric": 1
+    }
+  }
+}

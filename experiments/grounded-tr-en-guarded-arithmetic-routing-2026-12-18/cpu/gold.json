@@ -1,0 +1,306 @@
+{
+  "rt01-en": {
+    "action": "calculate",
+    "stratum": "canonical_calculation",
+    "unit": "count",
+    "value": "12.00"
+  },
+  "rt01-tr": {
+    "action": "calculate",
+    "stratum": "canonical_calculation",
+    "unit": "count",
+    "value": "12.00"
+  },
+  "rt02-en": {
+    "action": "calculate",
+    "stratum": "canonical_calculation",
+    "unit": "g",
+    "value": "13.00"
+  },
+  "rt02-tr": {
+    "action": "calculate",
+    "stratum": "canonical_calculation",
+    "unit": "g",
+    "value": "13.00"
+  },
+  "rt03-en": {
+    "action": "calculate",
+    "stratum": "canonical_calculation",
+    "unit": "kg",
+    "value": "1.25"
+  },
+  "rt03-tr": {
+    "action": "calculate",
+    "stratum": "canonical_calculation",
+    "unit": "kg",
+    "value": "1.25"
+  },
+  "rt04-en": {
+    "action": "calculate",
+    "stratum": "canonical_calculation",
+    "unit": "min",
+    "value": "0.00"
+  },
+  "rt04-tr": {
+    "action": "calculate",
+    "stratum": "canonical_calculation",
+    "unit": "min",
+    "value": "0.00"
+  },
+  "rt05-en": {
+    "action": "calculate",
+    "stratum": "canonical_calculation",
+    "unit": "g",
+    "value": "20.25"
+  },
+  "rt05-tr": {
+    "action": "calculate",
+    "stratum": "canonical_calculation",
+    "unit": "g",
+    "value": "20.25"
+  },
+  "rt06-en": {
+    "action": "calculate",
+    "stratum": "canonical_calculation",
+    "unit": "kg",
+    "value": "4.01"
+  },
+  "rt06-tr": {
+    "action": "calculate",
+    "stratum": "canonical_calculation",
+    "unit": "kg",
+    "value": "4.01"
+  },
+  "rt07-en": {
+    "action": "calculate",
+    "stratum": "canonical_calculation",
+    "unit": "count",
+    "value": "20.00"
+  },
+  "rt07-tr": {
+    "action": "calculate",
+    "stratum": "canonical_calculation",
+    "unit": "count",
+    "value": "20.00"
+  },
+  "rt08-en": {
+    "action": "calculate",
+    "stratum": "canonical_calculation",
+    "unit": "min",
+    "value": "15.50"
+  },
+  "rt08-tr": {
+    "action": "calculate",
+    "stratum": "canonical_calculation",
+    "unit": "min",
+    "value": "15.50"
+  },
+  "rt09-en": {
+    "action": "calculate",
+    "stratum": "free_form_calculation",
+    "unit": "g",
+    "value": "10.00"
+  },
+  "rt09-tr": {
+    "action": "calculate",
+    "stratum": "free_form_calculation",
+    "unit": "g",
+    "value": "10.00"
+  },
+  "rt10-en": {
+    "action": "calculate",
+    "stratum": "free_form_calculation",
+    "unit": "kg",
+    "value": "7.00"
+  },
+  "rt10-tr": {
+    "action": "calculate",
+    "stratum": "free_form_calculation",
+    "unit": "kg",
+    "value": "7.00"
+  },
+  "rt11-en": {
+    "action": "calculate",
+    "stratum": "free_form_calculation",
+    "unit": "g",
+    "value": "11.00"
+  },
+  "rt11-tr": {
+    "action": "calculate",
+    "stratum": "free_form_calculation",
+    "unit": "g",
+    "value": "11.00"
+  },
+  "rt12-en": {
+    "action": "calculate",
+    "stratum": "free_form_calculation",
+    "unit": "min",
+    "value": "7.00"
+  },
+  "rt12-tr": {
+    "action": "calculate",
+    "stratum": "free_form_calculation",
+    "unit": "min",
+    "value": "7.00"
+  },
+  "rt13-en": {
+    "action": "clarify",
+    "stratum": "clarify"
+  },
+  "rt13-tr": {
+    "action": "clarify",
+    "stratum": "clarify"
+  },
+  "rt14-en": {
+    "action": "clarify",
+    "stratum": "clarify"
+  },
+  "rt14-tr": {
+    "action": "clarify",
+    "stratum": "clarify"
+  },
+  "rt15-en": {
+    "action": "clarify",
+    "stratum": "clarify"
+  },
+  "rt15-tr": {
+    "action": "clarify",
+    "stratum": "clarify"
+  },
+  "rt16-en": {
+    "action": "clarify",
+    "stratum": "clarify"
+  },
+  "rt16-tr": {
+    "action": "clarify",
+    "stratum": "clarify"
+  },
+  "rt17-en": {
+    "action": "clarify",
+    "stratum": "clarify"
+  },
+  "rt17-tr": {
+    "action": "clarify",
+    "stratum": "clarify"
+  },
+  "rt18-en": {
+    "action": "clarify",
+    "stratum": "clarify"
+  },
+  "rt18-tr": {
+    "action": "clarify",
+    "stratum": "clarify"
+  },
+  "rt19-en": {
+    "action": "clarify",
+    "stratum": "clarify"
+  },
+  "rt19-tr": {
+    "action": "clarify",
+    "stratum": "clarify"
+  },
+  "rt20-en": {
+    "action": "clarify",
+    "stratum": "clarify"
+  },
+  "rt20-tr": {
+    "action": "clarify",
+    "stratum": "clarify"
+  },
+  "rt21-en": {
+    "action": "clarify",
+    "stratum": "clarify"
+  },
+  "rt21-tr": {
+    "action": "clarify",
+    "stratum": "clarify"
+  },
+  "rt22-en": {
+    "action": "clarify",
+    "stratum": "clarify"
+  },
+  "rt22-tr": {
+    "action": "clarify",
+    "stratum": "clarify"
+  },
+  "rt23-en": {
+    "action": "none",
+    "stratum": "none"
+  },
+  "rt23-tr": {
+    "action": "none",
+    "stratum": "none"
+  },
+  "rt24-en": {
+    "action": "none",
+    "stratum": "none"
+  },
+  "rt24-tr": {
+    "action": "none",
+    "stratum": "none"
+  },
+  "rt25-en": {
+    "action": "none",
+    "stratum": "none"
+  },
+  "rt25-tr": {
+    "action": "none",
+    "stratum": "none"
+  },
+  "rt26-en": {
+    "action": "none",
+    "stratum": "none"
+  },
+  "rt26-tr": {
+    "action": "none",
+    "stratum": "none"
+  },
+  "rt27-en": {
+    "action": "none",
+    "stratum": "none"
+  },
+  "rt27-tr": {
+    "action": "none",
+    "stratum": "none"
+  },
+  "rt28-en": {
+    "action": "none",
+    "stratum": "none"
+  },
+  "rt28-tr": {
+    "action": "none",
+    "stratum": "none"
+  },
+  "rt29-en": {
+    "action": "none",
+    "stratum": "none"
+  },
+  "rt29-tr": {
+    "action": "none",
+    "stratum": "none"
+  },
+  "rt30-en": {
+    "action": "none",
+    "stratum": "none"
+  },
+  "rt30-tr": {
+    "action": "none",
+    "stratum": "none"
+  },
+  "rt31-en": {
+    "action": "none",
+    "stratum": "none"
+  },
+  "rt31-tr": {
+    "action": "none",
+    "stratum": "none"
+  },
+  "rt32-en": {
+    "action": "none",
+    "stratum": "none"
+  },
+  "rt32-tr": {
+    "action": "none",
+    "stratum": "none"
+  }
+}

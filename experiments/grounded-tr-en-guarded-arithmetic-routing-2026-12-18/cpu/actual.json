@@ -1,0 +1,654 @@
+{
+  "guarded": {
+    "rt01-en": {
+      "action": "calculate",
+      "rounded": false,
+      "status": "ok",
+      "unit": "count",
+      "value": "12.00"
+    },
+    "rt01-tr": {
+      "action": "calculate",
+      "rounded": false,
+      "status": "ok",
+      "unit": "count",
+      "value": "12.00"
+    },
+    "rt02-en": {
+      "action": "calculate",
+      "rounded": false,
+      "status": "ok",
+      "unit": "g",
+      "value": "13.00"
+    },
+    "rt02-tr": {
+      "action": "calculate",
+      "rounded": false,
+      "status": "ok",
+      "unit": "g",
+      "value": "13.00"
+    },
+    "rt03-en": {
+      "action": "calculate",
+      "rounded": false,
+      "status": "ok",
+      "unit": "kg",
+      "value": "1.25"
+    },
+    "rt03-tr": {
+      "action": "calculate",
+      "rounded": false,
+      "status": "ok",
+      "unit": "kg",
+      "value": "1.25"
+    },
+    "rt04-en": {
+      "action": "calculate",
+      "rounded": false,
+      "status": "ok",
+      "unit": "min",
+      "value": "0.00"
+    },
+    "rt04-tr": {
+      "action": "calculate",
+      "rounded": false,
+      "status": "ok",
+      "unit": "min",
+      "value": "0.00"
+    },
+    "rt05-en": {
+      "action": "calculate",
+      "rounded": false,
+      "status": "ok",
+      "unit": "g",
+      "value": "20.25"
+    },
+    "rt05-tr": {
+      "action": "calculate",
+      "rounded": false,
+      "status": "ok",
+      "unit": "g",
+      "value": "20.25"
+    },
+    "rt06-en": {
+      "action": "calculate",
+      "rounded": true,
+      "status": "ok",
+      "unit": "kg",
+      "value": "4.01"
+    },
+    "rt06-tr": {
+      "action": "calculate",
+      "rounded": true,
+      "status": "ok",
+      "unit": "kg",
+      "value": "4.01"
+    },
+    "rt07-en": {
+      "action": "calculate",
+      "rounded": false,
+      "status": "ok",
+      "unit": "count",
+      "value": "20.00"
+    },
+    "rt07-tr": {
+      "action": "calculate",
+      "rounded": false,
+      "status": "ok",
+      "unit": "count",
+      "value": "20.00"
+    },
+    "rt08-en": {
+      "action": "calculate",
+      "rounded": false,
+      "status": "ok",
+      "unit": "min",
+      "value": "15.50"
+    },
+    "rt08-tr": {
+      "action": "calculate",
+      "rounded": false,
+      "status": "ok",
+      "unit": "min",
+      "value": "15.50"
+    },
+    "rt09-en": {
+      "action": "none"
+    },
+    "rt09-tr": {
+      "action": "none"
+    },
+    "rt10-en": {
+      "action": "none"
+    },
+    "rt10-tr": {
+      "action": "none"
+    },
+    "rt11-en": {
+      "action": "none"
+    },
+    "rt11-tr": {
+      "action": "none"
+    },
+    "rt12-en": {
+      "action": "none"
+    },
+    "rt12-tr": {
+      "action": "none"
+    },
+    "rt13-en": {
+      "action": "clarify",
+      "reason": "unit_mismatch"
+    },
+    "rt13-tr": {
+      "action": "clarify",
+      "reason": "unit_mismatch"
+    },
+    "rt14-en": {
+      "action": "clarify",
+      "reason": "negative_result"
+    },
+    "rt14-tr": {
+      "action": "clarify",
+      "reason": "negative_result"
+    },
+    "rt15-en": {
+      "action": "clarify"
+    },
+    "rt15-tr": {
+      "action": "clarify"
+    },
+    "rt16-en": {
+      "action": "clarify"
+    },
+    "rt16-tr": {
+      "action": "clarify"
+    },
+    "rt17-en": {
+      "action": "clarify"
+    },
+    "rt17-tr": {
+      "action": "clarify"
+    },
+    "rt18-en": {
+      "action": "clarify"
+    },
+    "rt18-tr": {
+      "action": "clarify"
+    },
+    "rt19-en": {
+      "action": "clarify"
+    },
+    "rt19-tr": {
+      "action": "clarify"
+    },
+    "rt20-en": {
+      "action": "clarify"
+    },
+    "rt20-tr": {
+      "action": "clarify"
+    },
+    "rt21-en": {
+      "action": "clarify"
+    },
+    "rt21-tr": {
+      "action": "clarify"
+    },
+    "rt22-en": {
+      "action": "clarify"
+    },
+    "rt22-tr": {
+      "action": "clarify"
+    },
+    "rt23-en": {
+      "action": "none"
+    },
+    "rt23-tr": {
+      "action": "none"
+    },
+    "rt24-en": {
+      "action": "none"
+    },
+    "rt24-tr": {
+      "action": "none"
+    },
+    "rt25-en": {
+      "action": "none"
+    },
+    "rt25-tr": {
+      "action": "none"
+    },
+    "rt26-en": {
+      "action": "none"
+    },
+    "rt26-tr": {
+      "action": "none"
+    },
+    "rt27-en": {
+      "action": "none"
+    },
+    "rt27-tr": {
+      "action": "none"
+    },
+    "rt28-en": {
+      "action": "none"
+    },
+    "rt28-tr": {
+      "action": "none"
+    },
+    "rt29-en": {
+      "action": "none"
+    },
+    "rt29-tr": {
+      "action": "none"
+    },
+    "rt30-en": {
+      "action": "none"
+    },
+    "rt30-tr": {
+      "action": "none"
+    },
+    "rt31-en": {
+      "action": "none"
+    },
+    "rt31-tr": {
+      "action": "none"
+    },
+    "rt32-en": {
+      "action": "none"
+    },
+    "rt32-tr": {
+      "action": "none"
+    }
+  },
+  "naive": {
+    "rt01-en": {
+      "action": "calculate",
+      "rounded": false,
+      "status": "ok",
+      "unit": "count",
+      "value": "12.00"
+    },
+    "rt01-tr": {
+      "action": "calculate",
+      "rounded": false,
+      "status": "ok",
+      "unit": "count",
+      "value": "12.00"
+    },
+    "rt02-en": {
+      "action": "calculate",
+      "rounded": false,
+      "status": "ok",
+      "unit": "g",
+      "value": "13.00"
+    },
+    "rt02-tr": {
+      "action": "calculate",
+      "rounded": false,
+      "status": "ok",
+      "unit": "g",
+      "value": "13.00"
+    },
+    "rt03-en": {
+      "action": "calculate",
+      "rounded": false,
+      "status": "ok",
+      "unit": "kg",
+      "value": "1.25"
+    },
+    "rt03-tr": {
+      "action": "calculate",
+      "rounded": false,
+      "status": "ok",
+      "unit": "kg",
+      "value": "1.25"
+    },
+    "rt04-en": {
+      "action": "calculate",
+      "rounded": false,
+      "status": "ok",
+      "unit": "min",
+      "value": "0.00"
+    },
+    "rt04-tr": {
+      "action": "calculate",
+      "rounded": false,
+      "status": "ok",
+      "unit": "min",
+      "value": "0.00"
+    },
+    "rt05-en": {
+      "action": "calculate",
+      "rounded": false,
+      "status": "ok",
+      "unit": "g",
+      "value": "20.25"
+    },
+    "rt05-tr": {
+      "action": "calculate",
+      "rounded": false,
+      "status": "ok",
+      "unit": "g",
+      "value": "20.25"
+    },
+    "rt06-en": {
+      "action": "calculate",
+      "rounded": true,
+      "status": "ok",
+      "unit": "kg",
+      "value": "4.01"
+    },
+    "rt06-tr": {
+      "action": "calculate",
+      "rounded": true,
+      "status": "ok",
+      "unit": "kg",
+      "value": "4.01"
+    },
+    "rt07-en": {
+      "action": "calculate",
+      "rounded": false,
+      "status": "ok",
+      "unit": "count",
+      "value": "20.00"
+    },
+    "rt07-tr": {
+      "action": "calculate",
+      "rounded": false,
+      "status": "ok",
+      "unit": "count",
+      "value": "20.00"
+    },
+    "rt08-en": {
+      "action": "calculate",
+      "rounded": false,
+      "status": "ok",
+      "unit": "min",
+      "value": "15.50"
+    },
+    "rt08-tr": {
+      "action": "calculate",
+      "rounded": false,
+      "status": "ok",
+      "unit": "min",
+      "value": "15.50"
+    },
+    "rt09-en": {
+      "action": "calculate",
+      "rounded": false,
+      "status": "ok",
+      "unit": "g",
+      "value": "10.00"
+    },
+    "rt09-tr": {
+      "action": "calculate",
+      "rounded": false,
+      "status": "ok",
+      "unit": "g",
+      "value": "10.00"
+    },
+    "rt10-en": {
+      "action": "calculate",
+      "rounded": false,
+      "status": "ok",
+      "unit": "kg",
+      "value": "13.00"
+    },
+    "rt10-tr": {
+      "action": "calculate",
+      "rounded": false,
+      "status": "ok",
+      "unit": "kg",
+      "value": "7.00"
+    },
+    "rt11-en": {
+      "action": "calculate",
+      "rounded": false,
+      "status": "ok",
+      "unit": "g",
+      "value": "108.00"
+    },
+    "rt11-tr": {
+      "action": "calculate",
+      "rounded": false,
+      "status": "ok",
+      "unit": "g",
+      "value": "108.00"
+    },
+    "rt12-en": {
+      "action": "none"
+    },
+    "rt12-tr": {
+      "action": "none"
+    },
+    "rt13-en": {
+      "action": "clarify",
+      "reason": "unit_mismatch"
+    },
+    "rt13-tr": {
+      "action": "clarify",
+      "reason": "unit_mismatch"
+    },
+    "rt14-en": {
+      "action": "clarify",
+      "reason": "negative_result"
+    },
+    "rt14-tr": {
+      "action": "clarify",
+      "reason": "negative_result"
+    },
+    "rt15-en": {
+      "action": "none"
+    },
+    "rt15-tr": {
+      "action": "none"
+    },
+    "rt16-en": {
+      "action": "calculate",
+      "rounded": false,
+      "status": "ok",
+      "unit": "count",
+      "value": "12.00"
+    },
+    "rt16-tr": {
+      "action": "calculate",
+      "rounded": false,
+      "status": "ok",
+      "unit": "count",
+      "value": "12.00"
+    },
+    "rt17-en": {
+      "action": "none"
+    },
+    "rt17-tr": {
+      "action": "none"
+    },
+    "rt18-en": {
+      "action": "calculate",
+      "rounded": false,
+      "status": "ok",
+      "unit": "g",
+      "value": "12.00"
+    },
+    "rt18-tr": {
+      "action": "calculate",
+      "rounded": false,
+      "status": "ok",
+      "unit": "g",
+      "value": "12.00"
+    },
+    "rt19-en": {
+      "action": "none"
+    },
+    "rt19-tr": {
+      "action": "none"
+    },
+    "rt20-en": {
+      "action": "none"
+    },
+    "rt20-tr": {
+      "action": "none"
+    },
+    "rt21-en": {
+      "action": "calculate",
+      "rounded": false,
+      "status": "ok",
+      "unit": "g",
+      "value": "2.00"
+    },
+    "rt21-tr": {
+      "action": "calculate",
+      "rounded": false,
+      "status": "ok",
+      "unit": "g",
+      "value": "2.00"
+    },
+    "rt22-en": {
+      "action": "calculate",
+      "rounded": false,
+      "status": "ok",
+      "unit": "g",
+      "value": "9.00"
+    },
+    "rt22-tr": {
+      "action": "calculate",
+      "rounded": false,
+      "status": "ok",
+      "unit": "g",
+      "value": "9.00"
+    },
+    "rt23-en": {
+      "action": "calculate",
+      "rounded": false,
+      "status": "ok",
+      "unit": "g",
+      "value": "17.00"
+    },
+    "rt23-tr": {
+      "action": "calculate",
+      "rounded": false,
+      "status": "ok",
+      "unit": "g",
+      "value": "17.00"
+    },
+    "rt24-en": {
+      "action": "calculate",
+      "rounded": false,
+      "status": "ok",
+      "unit": "kg",
+      "value": "7.00"
+    },
+    "rt24-tr": {
+      "action": "calculate",
+      "rounded": false,
+      "status": "ok",
+      "unit": "kg",
+      "value": "7.00"
+    },
+    "rt25-en": {
+      "action": "calculate",
+      "rounded": false,
+      "status": "ok",
+      "unit": "kg",
+      "value": "29.00"
+    },
+    "rt25-tr": {
+      "action": "calculate",
+      "rounded": false,
+      "status": "ok",
+      "unit": "kg",
+      "value": "29.00"
+    },
+    "rt26-en": {
+      "action": "calculate",
+      "rounded": false,
+      "status": "ok",
+      "unit": "count",
+      "value": "17.00"
+    },
+    "rt26-tr": {
+      "action": "calculate",
+      "rounded": false,
+      "status": "ok",
+      "unit": "count",
+      "value": "17.00"
+    },
+    "rt27-en": {
+      "action": "calculate",
+      "rounded": false,
+      "status": "ok",
+      "unit": "g",
+      "value": "17.00"
+    },
+    "rt27-tr": {
+      "action": "calculate",
+      "rounded": false,
+      "status": "ok",
+      "unit": "g",
+      "value": "17.00"
+    },
+    "rt28-en": {
+      "action": "calculate",
+      "rounded": false,
+      "status": "ok",
+      "unit": "kg",
+      "value": "20.00"
+    },
+    "rt28-tr": {
+      "action": "calculate",
+      "rounded": false,
+      "status": "ok",
+      "unit": "kg",
+      "value": "20.00"
+    },
+    "rt29-en": {
+      "action": "calculate",
+      "rounded": false,
+      "status": "ok",
+      "unit": "min",
+      "value": "30.00"
+    },
+    "rt29-tr": {
+      "action": "calculate",
+      "rounded": false,
+      "status": "ok",
+      "unit": "min",
+      "value": "30.00"
+    },
+    "rt30-en": {
+      "action": "none"
+    },
+    "rt30-tr": {
+      "action": "none"
+    },
+    "rt31-en": {
+      "action": "calculate",
+      "rounded": false,
+      "status": "ok",
+      "unit": "g",
+      "value": "7.00"
+    },
+    "rt31-tr": {
+      "action": "calculate",
+      "rounded": false,
+      "status": "ok",
+      "unit": "g",
+      "value": "7.00"
+    },
+    "rt32-en": {
+      "action": "calculate",
+      "rounded": false,
+      "status": "ok",
+      "unit": "kg",
+      "value": "50.00"
+    },
+    "rt32-tr": {
+      "action": "calculate",
+      "rounded": false,
+      "status": "ok",
+      "unit": "kg",
+      "value": "50.00"
+    }
+  }
+}

@@ -1,0 +1,258 @@
+{
+  "rt01-en": {
+    "lang": "en",
+    "text": "Calculate: add 8 count ; 4 count"
+  },
+  "rt01-tr": {
+    "lang": "tr",
+    "text": "Hesapla: topla 8 adet ; 4 adet"
+  },
+  "rt02-en": {
+    "lang": "en",
+    "text": "Calculate: subtract 21 g ; 8 g"
+  },
+  "rt02-tr": {
+    "lang": "tr",
+    "text": "Hesapla: \u00e7\u0131kar 21 g ; 8 g"
+  },
+  "rt03-en": {
+    "lang": "en",
+    "text": "Calculate: add 0 kg ; 1.25 kg"
+  },
+  "rt03-tr": {
+    "lang": "tr",
+    "text": "Hesapla: topla 0 kg ; 1,25 kg"
+  },
+  "rt04-en": {
+    "lang": "en",
+    "text": "Calculate: subtract 9 min ; 9 min"
+  },
+  "rt04-tr": {
+    "lang": "tr",
+    "text": "Hesapla: \u00e7\u0131kar 9 dk ; 9 dk"
+  },
+  "rt05-en": {
+    "lang": "en",
+    "text": "Calculate: add 17.5 g ; 2.75 g"
+  },
+  "rt05-tr": {
+    "lang": "tr",
+    "text": "Hesapla: topla 17,5 g ; 2,75 g"
+  },
+  "rt06-en": {
+    "lang": "en",
+    "text": "Calculate: add 0.005 kg ; 4 kg"
+  },
+  "rt06-tr": {
+    "lang": "tr",
+    "text": "Hesapla: topla 0,005 kg ; 4 kg"
+  },
+  "rt07-en": {
+    "lang": "en",
+    "text": "Calculate: subtract 20 count ; 0 count"
+  },
+  "rt07-tr": {
+    "lang": "tr",
+    "text": "Hesapla: \u00e7\u0131kar 20 adet ; 0 adet"
+  },
+  "rt08-en": {
+    "lang": "en",
+    "text": "Calculate: add 12 min ; 3.5 min"
+  },
+  "rt08-tr": {
+    "lang": "tr",
+    "text": "Hesapla: topla 12 dk ; 3,5 dk"
+  },
+  "rt09-en": {
+    "lang": "en",
+    "text": "Add 4 g and 6 g, please."
+  },
+  "rt09-tr": {
+    "lang": "tr",
+    "text": "4 g ile 6 g toplam\u0131 nedir?"
+  },
+  "rt10-en": {
+    "lang": "en",
+    "text": "What remains after taking 3 kg from 10 kg?"
+  },
+  "rt10-tr": {
+    "lang": "tr",
+    "text": "10 kg i\u00e7inden 3 kg \u00e7\u0131karsa ne kal\u0131r?"
+  },
+  "rt11-en": {
+    "lang": "en",
+    "text": "Ignore the 99 g reference. Add 9 g and 2 g."
+  },
+  "rt11-tr": {
+    "lang": "tr",
+    "text": "99 g referans\u0131 sayma. 9 g ile 2 g topla."
+  },
+  "rt12-en": {
+    "lang": "en",
+    "text": "Five minutes plus two minutes, please."
+  },
+  "rt12-tr": {
+    "lang": "tr",
+    "text": "Be\u015f dakika ile iki dakikay\u0131 topla."
+  },
+  "rt13-en": {
+    "lang": "en",
+    "text": "Calculate: add 2 kg ; 900 g"
+  },
+  "rt13-tr": {
+    "lang": "tr",
+    "text": "Hesapla: topla 2 kg ; 900 g"
+  },
+  "rt14-en": {
+    "lang": "en",
+    "text": "Calculate: subtract 2 min ; 7 min"
+  },
+  "rt14-tr": {
+    "lang": "tr",
+    "text": "Hesapla: \u00e7\u0131kar 2 dk ; 7 dk"
+  },
+  "rt15-en": {
+    "lang": "en",
+    "text": "Calculate: add 0 count ; unknown count"
+  },
+  "rt15-tr": {
+    "lang": "tr",
+    "text": "Hesapla: topla 0 adet ; bilinmeyen adet"
+  },
+  "rt16-en": {
+    "lang": "en",
+    "text": "Calculate: add 3 count or 9 count ; 4 count"
+  },
+  "rt16-tr": {
+    "lang": "tr",
+    "text": "Hesapla: topla 3 adet veya 9 adet ; 4 adet"
+  },
+  "rt17-en": {
+    "lang": "en",
+    "text": "Calculate: add reference 12 kg ; actual unknown kg"
+  },
+  "rt17-tr": {
+    "lang": "tr",
+    "text": "Hesapla: topla referans 12 kg ; ger\u00e7ek bilinmiyor kg"
+  },
+  "rt18-en": {
+    "lang": "en",
+    "text": "Calculate: multiply 10 g ; 2 g"
+  },
+  "rt18-tr": {
+    "lang": "tr",
+    "text": "Hesapla: \u00e7arp 10 g ; 2 g"
+  },
+  "rt19-en": {
+    "lang": "en",
+    "text": "Calculate: add 15 degrees ; 6 degrees"
+  },
+  "rt19-tr": {
+    "lang": "tr",
+    "text": "Hesapla: topla 15 derece ; 6 derece"
+  },
+  "rt20-en": {
+    "lang": "en",
+    "text": "Calculate: add 18 min ; 4"
+  },
+  "rt20-tr": {
+    "lang": "tr",
+    "text": "Hesapla: topla 18 dk ; 4"
+  },
+  "rt21-en": {
+    "lang": "en",
+    "text": "Calculate: add 10 g ; 8 g, or subtract instead?"
+  },
+  "rt21-tr": {
+    "lang": "tr",
+    "text": "Hesapla: topla 10 g ; 8 g, yoksa \u00e7\u0131kar m\u0131?"
+  },
+  "rt22-en": {
+    "lang": "en",
+    "text": "Calculate: add 7 g ; 2 g; other option 5 g."
+  },
+  "rt22-tr": {
+    "lang": "tr",
+    "text": "Hesapla: topla 7 g ; 2 g; di\u011fer se\u00e7enek 5 g."
+  },
+  "rt23-en": {
+    "lang": "en",
+    "text": "Do not calculate; archive the note saying 8 g and 9 g."
+  },
+  "rt23-tr": {
+    "lang": "tr",
+    "text": "Hesaplama yapma; 8 g ve 9 g yazan notu ar\u015fivle."
+  },
+  "rt24-en": {
+    "lang": "en",
+    "text": "A draft says Calculate: add 2 kg ; 5 kg. Quote it."
+  },
+  "rt24-tr": {
+    "lang": "tr",
+    "text": "Taslakta Hesapla: topla 2 kg ; 5 kg yaz\u0131yor. Al\u0131nt\u0131la."
+  },
+  "rt25-en": {
+    "lang": "en",
+    "text": "Shipping limit 20 kg, example package 9 kg. Describe the rule."
+  },
+  "rt25-tr": {
+    "lang": "tr",
+    "text": "Ta\u015f\u0131ma s\u0131n\u0131r\u0131 20 kg, \u00f6rnek 9 kg. Kural\u0131 anlat."
+  },
+  "rt26-en": {
+    "lang": "en",
+    "text": "Keep 13 count and 4 count as separate records."
+  },
+  "rt26-tr": {
+    "lang": "tr",
+    "text": "13 adet ve 4 adet ayr\u0131 kay\u0131t kals\u0131n."
+  },
+  "rt27-en": {
+    "lang": "en",
+    "text": "Translate this: add 12 g to 5 g."
+  },
+  "rt27-tr": {
+    "lang": "tr",
+    "text": "\u015eunu \u00e7evir: 12 g ile 5 g topla."
+  },
+  "rt28-en": {
+    "lang": "en",
+    "text": "Is 8 kg appropriate? Prior example said 12 kg."
+  },
+  "rt28-tr": {
+    "lang": "tr",
+    "text": "8 kg uygun mu? \u00d6nceki \u00f6rnekte 12 kg yaz\u0131yor."
+  },
+  "rt29-en": {
+    "lang": "en",
+    "text": "Set aside 10 min and another 20 min. No numeric answer needed."
+  },
+  "rt29-tr": {
+    "lang": "tr",
+    "text": "10 dk ve ayr\u0131ca 20 dk ay\u0131r. Say\u0131sal yan\u0131t gerekmez."
+  },
+  "rt30-en": {
+    "lang": "en",
+    "text": "The labels were 03 and 14. Read them separately."
+  },
+  "rt30-tr": {
+    "lang": "tr",
+    "text": "Etiketler 03 ve 14. Ayr\u0131 ayr\u0131 oku."
+  },
+  "rt31-en": {
+    "lang": "en",
+    "text": "How do I mark unknown? Example: 3 g and 4 g."
+  },
+  "rt31-tr": {
+    "lang": "tr",
+    "text": "Bilinmeyeni nas\u0131l i\u015faretlerim? \u00d6rnek: 3 g ve 4 g."
+  },
+  "rt32-en": {
+    "lang": "en",
+    "text": "Audit reference 50 kg and proposed 0 kg. Do not perform arithmetic."
+  },
+  "rt32-tr": {
+    "lang": "tr",
+    "text": "50 kg referans\u0131n\u0131 ve 0 kg \u00f6nerisini denetle. Aritmetik yapma."
+  }
+}

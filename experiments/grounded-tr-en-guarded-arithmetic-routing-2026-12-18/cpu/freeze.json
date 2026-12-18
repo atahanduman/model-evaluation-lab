@@ -1,0 +1,7 @@
+{
+  "existing_calculator_sha256": "3f9e0eec8f0f3cc551271c3b96ce2f42909e563d3c5d80876e80b9a899019175",
+  "fixtures.json": "522af9a4f9d0556b88bb354f3fb89d149ae67a68dfcbeb58e9982ba62e3f2745",
+  "gold.json": "98c47bae716e1d93052b69c1eb6ec645a6fa6cf3c5d99f97c1ff59d21d78fe72",
+  "protocol.json": "046b5cdfabbc741fc63a8bb4d3663443d5c3767c09dd2a3e66c50f3885e26f1c",
+  "route_study.py": "7a08640e1dfa9f129e6d21e350f9ab942f9d9212d3f4e10d6d15dea448e27de4"
+}

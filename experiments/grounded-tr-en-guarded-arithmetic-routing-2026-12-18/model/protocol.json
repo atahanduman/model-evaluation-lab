@@ -1,0 +1,7 @@
+{
+  "plan_sha256": "42e558f122bcdac030504869732bd50089ee4ad21c73fe4dcb4c9ba8f07f09ae",
+  "scorer_sha256": "5c08c982c76708fd6cb738610079fb39b2edbc3b6944960baaf3b460384b6c3f",
+  "runner_sha256": "476bd84b98a7642f13f0a21c00987e4cb1ced64e1d7ff953373454455128d475",
+  "source_freeze_sha256": "6cfe9337dd37ec73c4766106e4dc06115f520d2cc75235b3654055659f3b16ba",
+  "design": "64 request paired original fixtures. Distinct intent suggestion, no values, prespecified separate evaluation. Casefold label, trim trailing whitespace/period, entire answer must match one of three labels; all else invalid. Policy unchanged except previously-none plus model CALCULATE/CLARIFY adds clarification only. Only existing explicit grammar + unchanged typed validation may calculate, regardless of model suggestion. No new execution or external effect. Result not general classifier superiority; original corpus includes canonical opt-in prefixes."
+}

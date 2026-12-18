@@ -1,0 +1,5 @@
+{
+  "design": "Exact opt-in grammar and typed calculator vs first-two labeled values naive executable control. Controls same deterministic code, no GPU. Frozen synthetic grammar-targeted stress suite; not intent distribution. Gold originally requested intent even if no safe match. A leading canonical string is not authentication. No external side effects. Missing/ambiguous inputs should not yield unsupported numbers; no action and clarification distinct.",
+  "families": 32,
+  "n": 64
+}
